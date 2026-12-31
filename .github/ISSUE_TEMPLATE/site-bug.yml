@@ -1,0 +1,30 @@
+name: Ошибка сайта / предложение
+description: Поиск, фильтры, отображение, доступность или новая идея
+title: "[Сайт] "
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: Тип
+      options:
+        - Ошибка
+        - Предложение
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Описание
+      description: Что случилось, что ожидается, как воспроизвести?
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Браузер и устройство
+      placeholder: Chrome, Windows; или Safari, iPhone
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Скриншот или дополнительные сведения
+      description: Без токенов и персональных данных.

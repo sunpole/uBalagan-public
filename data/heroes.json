@@ -1,0 +1,651 @@
+{
+  "as_of": "2026-12-31",
+  "source": "https://dotaantiques.com/heroes",
+  "official_source": "https://www.dota2.com/cosmicchaos?l=russian",
+  "interpretation": "Обычные пулы лавки по страницам каждого героя, не ограничение всех потенциальных улучшений.",
+  "heroes": [
+    {
+      "name": "Arc Warden",
+      "source": "https://dotaantiques.com/heroes/arc-warden/antiques",
+      "attribute": "Universal",
+      "attack": "Ranged",
+      "available_relics": [
+        "Apex",
+        "Trident",
+        "Ballista",
+        "Book of the Dead",
+        "Watcher's Gaze",
+        "Spell Prism",
+        "Treads of Ermacor",
+        "Paladin Sword",
+        "Force Boots",
+        "Prince's Knife",
+        "Timeless Relic",
+        "Khanda"
+      ]
+    },
+    {
+      "name": "Axe",
+      "source": "https://dotaantiques.com/heroes/axe/antiques",
+      "attribute": "Strength",
+      "attack": "Melee",
+      "available_relics": [
+        "Vermillion Robe",
+        "Arcanist's Armor",
+        "Apex",
+        "Penta-Edged Sword",
+        "Giant's Ring",
+        "Elven Tunic",
+        "Spell Prism",
+        "Treads of Ermacor",
+        "Havoc Hammer",
+        "Paladin Sword",
+        "Timeless Relic",
+        "Minotaur Horn"
+      ]
+    },
+    {
+      "name": "Bex & Bogg",
+      "source": "https://dotaantiques.com/heroes/bex-bogg/antiques",
+      "attribute": "Intelligence",
+      "attack": "Ranged",
+      "available_relics": [
+        "Vermillion Robe",
+        "Devil's Will",
+        "Arcanist's Armor",
+        "Apex",
+        "Trident",
+        "Book of the Dead",
+        "Trickster Cloak",
+        "Wand of the Brine",
+        "Spell Prism",
+        "Treads of Ermacor",
+        "Havoc Hammer",
+        "Paladin Sword",
+        "Force Boots",
+        "Timeless Relic"
+      ]
+    },
+    {
+      "name": "Crystal Maiden",
+      "source": "https://dotaantiques.com/heroes/crystal-maiden/antiques",
+      "attribute": "Intelligence",
+      "attack": "Ranged",
+      "available_relics": [
+        "Devil's Will",
+        "Arcanist's Armor",
+        "Apex",
+        "Book of the Dead",
+        "Trickster Cloak",
+        "Telescope",
+        "Wand of the Brine",
+        "Spell Prism",
+        "Paladin Sword",
+        "Force Boots",
+        "Timeless Relic"
+      ]
+    },
+    {
+      "name": "Dark Seer",
+      "source": "https://dotaantiques.com/heroes/dark-seer/antiques",
+      "attribute": "Intelligence",
+      "attack": "Melee",
+      "available_relics": [
+        "Arcanist's Armor",
+        "Apex",
+        "Book of the Dead",
+        "Trickster Cloak",
+        "Giant's Ring",
+        "Wand of the Brine",
+        "Spell Prism",
+        "Treads of Ermacor",
+        "Havoc Hammer",
+        "Paladin Sword",
+        "Force Boots",
+        "Timeless Relic",
+        "Minotaur Horn"
+      ]
+    },
+    {
+      "name": "Dawnbreaker",
+      "source": "https://dotaantiques.com/heroes/dawnbreaker/antiques",
+      "attribute": "Strength",
+      "attack": "Melee",
+      "available_relics": [
+        "Vermillion Robe",
+        "Arcanist's Armor",
+        "Apex",
+        "Penta-Edged Sword",
+        "Vindicator's Axe",
+        "Watcher's Gaze",
+        "Giant's Ring",
+        "Elven Tunic",
+        "Spell Prism",
+        "Treads of Ermacor",
+        "Havoc Hammer",
+        "Paladin Sword",
+        "Timeless Relic",
+        "Minotaur Horn"
+      ]
+    },
+    {
+      "name": "Dazzle",
+      "source": "https://dotaantiques.com/heroes/dazzle/antiques",
+      "attribute": "Universal",
+      "attack": "Ranged",
+      "available_relics": [
+        "Arcanist's Armor",
+        "Apex",
+        "Trident",
+        "Book of the Dead",
+        "Watcher's Gaze",
+        "Trickster Cloak",
+        "Telescope",
+        "Wand of the Brine",
+        "Spell Prism",
+        "Treads of Ermacor",
+        "Force Boots",
+        "Timeless Relic"
+      ]
+    },
+    {
+      "name": "Gyrocopter",
+      "source": "https://dotaantiques.com/heroes/gyrocopter/antiques",
+      "attribute": "Agility",
+      "attack": "Ranged",
+      "available_relics": [
+        "Apex",
+        "Ballista",
+        "Vindicator's Axe",
+        "Watcher's Gaze",
+        "Slippers of the Abyss",
+        "Elven Tunic",
+        "Spell Prism",
+        "Treads of Ermacor",
+        "Paladin Sword",
+        "Prince's Knife",
+        "Timeless Relic"
+      ]
+    },
+    {
+      "name": "Hoodwink",
+      "source": "https://dotaantiques.com/heroes/hoodwink/antiques",
+      "attribute": "Agility",
+      "attack": "Ranged",
+      "available_relics": [
+        "Apex",
+        "Ballista",
+        "Book of the Dead",
+        "Watcher's Gaze",
+        "Trickster Cloak",
+        "Telescope",
+        "Wand of the Brine",
+        "Spell Prism",
+        "Treads of Ermacor",
+        "Force Boots",
+        "Prince's Knife",
+        "Timeless Relic",
+        "Khanda"
+      ]
+    },
+    {
+      "name": "Invoker",
+      "source": "https://dotaantiques.com/heroes/invoker/antiques",
+      "attribute": "Intelligence",
+      "attack": "Ranged",
+      "available_relics": [
+        "Devil's Will",
+        "Apex",
+        "Trident",
+        "Ballista",
+        "Book of the Dead",
+        "Telescope",
+        "Spell Prism",
+        "Treads of Ermacor",
+        "Paladin Sword",
+        "Force Boots",
+        "Timeless Relic"
+      ]
+    },
+    {
+      "name": "Keeper of the Light",
+      "source": "https://dotaantiques.com/heroes/keeper-of-the-light/antiques",
+      "attribute": "Intelligence",
+      "attack": "Ranged",
+      "available_relics": [
+        "Devil's Will",
+        "Arcanist's Armor",
+        "Apex",
+        "Trident",
+        "Book of the Dead",
+        "Trickster Cloak",
+        "Telescope",
+        "Wand of the Brine",
+        "Spell Prism",
+        "Paladin Sword",
+        "Force Boots",
+        "Timeless Relic"
+      ]
+    },
+    {
+      "name": "Kez",
+      "source": "https://dotaantiques.com/heroes/kez/antiques",
+      "attribute": "Agility",
+      "attack": "Melee",
+      "available_relics": [
+        "Apex",
+        "Trident",
+        "Penta-Edged Sword",
+        "Vindicator's Axe",
+        "Watcher's Gaze",
+        "Slippers of the Abyss",
+        "Elven Tunic",
+        "Spell Prism",
+        "Treads of Ermacor",
+        "Paladin Sword",
+        "Prince's Knife"
+      ]
+    },
+    {
+      "name": "Kunkka",
+      "source": "https://dotaantiques.com/heroes/kunkka/antiques",
+      "attribute": "Strength",
+      "attack": "Melee",
+      "available_relics": [
+        "Vermillion Robe",
+        "Apex",
+        "Penta-Edged Sword",
+        "Watcher's Gaze",
+        "Slippers of the Abyss",
+        "Giant's Ring",
+        "Spell Prism",
+        "Treads of Ermacor",
+        "Havoc Hammer",
+        "Paladin Sword",
+        "Timeless Relic",
+        "Minotaur Horn"
+      ]
+    },
+    {
+      "name": "Largo",
+      "source": "https://dotaantiques.com/heroes/largo/antiques",
+      "attribute": "Strength",
+      "attack": "Melee",
+      "available_relics": [
+        "Vermillion Robe",
+        "Arcanist's Armor",
+        "Apex",
+        "Book of the Dead",
+        "Trickster Cloak",
+        "Giant's Ring",
+        "Telescope",
+        "Wand of the Brine",
+        "Spell Prism",
+        "Havoc Hammer",
+        "Paladin Sword",
+        "Force Boots",
+        "Timeless Relic",
+        "Khanda"
+      ]
+    },
+    {
+      "name": "Legion Commander",
+      "source": "https://dotaantiques.com/heroes/legion-commander/antiques",
+      "attribute": "Strength",
+      "attack": "Melee",
+      "available_relics": [
+        "Vermillion Robe",
+        "Arcanist's Armor",
+        "Apex",
+        "Penta-Edged Sword",
+        "Vindicator's Axe",
+        "Watcher's Gaze",
+        "Slippers of the Abyss",
+        "Giant's Ring",
+        "Elven Tunic",
+        "Spell Prism",
+        "Treads of Ermacor",
+        "Havoc Hammer",
+        "Paladin Sword",
+        "Minotaur Horn"
+      ]
+    },
+    {
+      "name": "Lina",
+      "source": "https://dotaantiques.com/heroes/lina/antiques",
+      "attribute": "Intelligence",
+      "attack": "Ranged",
+      "available_relics": [
+        "Devil's Will",
+        "Apex",
+        "Ballista",
+        "Book of the Dead",
+        "Vindicator's Axe",
+        "Slippers of the Abyss",
+        "Telescope",
+        "Elven Tunic",
+        "Wand of the Brine",
+        "Spell Prism",
+        "Treads of Ermacor",
+        "Paladin Sword",
+        "Force Boots",
+        "Timeless Relic",
+        "Khanda"
+      ]
+    },
+    {
+      "name": "Marci",
+      "source": "https://dotaantiques.com/heroes/marci/antiques",
+      "attribute": "Universal",
+      "attack": "Melee",
+      "available_relics": [
+        "Vermillion Robe",
+        "Arcanist's Armor",
+        "Apex",
+        "Penta-Edged Sword",
+        "Vindicator's Axe",
+        "Slippers of the Abyss",
+        "Giant's Ring",
+        "Elven Tunic",
+        "Spell Prism",
+        "Treads of Ermacor",
+        "Paladin Sword",
+        "Prince's Knife",
+        "Minotaur Horn"
+      ]
+    },
+    {
+      "name": "Mars",
+      "source": "https://dotaantiques.com/heroes/mars/antiques",
+      "attribute": "Strength",
+      "attack": "Melee",
+      "available_relics": [
+        "Vermillion Robe",
+        "Arcanist's Armor",
+        "Apex",
+        "Penta-Edged Sword",
+        "Giant's Ring",
+        "Elven Tunic",
+        "Spell Prism",
+        "Treads of Ermacor",
+        "Havoc Hammer",
+        "Paladin Sword",
+        "Timeless Relic",
+        "Minotaur Horn"
+      ]
+    },
+    {
+      "name": "Mirana",
+      "source": "https://dotaantiques.com/heroes/mirana/antiques",
+      "attribute": "Agility",
+      "attack": "Ranged",
+      "available_relics": [
+        "Apex",
+        "Trident",
+        "Ballista",
+        "Vindicator's Axe",
+        "Trickster Cloak",
+        "Slippers of the Abyss",
+        "Elven Tunic",
+        "Spell Prism",
+        "Treads of Ermacor",
+        "Paladin Sword",
+        "Force Boots",
+        "Timeless Relic"
+      ]
+    },
+    {
+      "name": "Muerta",
+      "source": "https://dotaantiques.com/heroes/muerta/antiques",
+      "attribute": "Intelligence",
+      "attack": "Ranged",
+      "available_relics": [
+        "Apex",
+        "Ballista",
+        "Book of the Dead",
+        "Vindicator's Axe",
+        "Slippers of the Abyss",
+        "Telescope",
+        "Wand of the Brine",
+        "Spell Prism",
+        "Treads of Ermacor",
+        "Paladin Sword",
+        "Prince's Knife",
+        "Timeless Relic"
+      ]
+    },
+    {
+      "name": "Oracle",
+      "source": "https://dotaantiques.com/heroes/oracle/antiques",
+      "attribute": "Intelligence",
+      "attack": "Ranged",
+      "available_relics": [
+        "Devil's Will",
+        "Arcanist's Armor",
+        "Apex",
+        "Trident",
+        "Book of the Dead",
+        "Trickster Cloak",
+        "Telescope",
+        "Wand of the Brine",
+        "Spell Prism",
+        "Paladin Sword",
+        "Force Boots",
+        "Timeless Relic",
+        "Khanda"
+      ]
+    },
+    {
+      "name": "Snapfire",
+      "source": "https://dotaantiques.com/heroes/snapfire/antiques",
+      "attribute": "Universal",
+      "attack": "Ranged",
+      "available_relics": [
+        "Apex",
+        "Ballista",
+        "Book of the Dead",
+        "Vindicator's Axe",
+        "Watcher's Gaze",
+        "Trickster Cloak",
+        "Slippers of the Abyss",
+        "Giant's Ring",
+        "Telescope",
+        "Wand of the Brine",
+        "Spell Prism",
+        "Treads of Ermacor",
+        "Havoc Hammer",
+        "Paladin Sword",
+        "Force Boots",
+        "Timeless Relic"
+      ]
+    },
+    {
+      "name": "Sniper",
+      "source": "https://dotaantiques.com/heroes/sniper/antiques",
+      "attribute": "Agility",
+      "attack": "Ranged",
+      "available_relics": [
+        "Apex",
+        "Ballista",
+        "Vindicator's Axe",
+        "Watcher's Gaze",
+        "Slippers of the Abyss",
+        "Telescope",
+        "Elven Tunic",
+        "Spell Prism",
+        "Treads of Ermacor",
+        "Paladin Sword",
+        "Timeless Relic",
+        "Khanda"
+      ]
+    },
+    {
+      "name": "Spirit Breaker",
+      "source": "https://dotaantiques.com/heroes/spirit-breaker/antiques",
+      "attribute": "Strength",
+      "attack": "Melee",
+      "available_relics": [
+        "Vermillion Robe",
+        "Arcanist's Armor",
+        "Apex",
+        "Trident",
+        "Vindicator's Axe",
+        "Trickster Cloak",
+        "Slippers of the Abyss",
+        "Giant's Ring",
+        "Elven Tunic",
+        "Spell Prism",
+        "Havoc Hammer",
+        "Paladin Sword",
+        "Prince's Knife",
+        "Timeless Relic",
+        "Minotaur Horn"
+      ]
+    },
+    {
+      "name": "Techies",
+      "source": "https://dotaantiques.com/heroes/techies/antiques",
+      "attribute": "Universal",
+      "attack": "Ranged",
+      "available_relics": [
+        "Devil's Will",
+        "Arcanist's Armor",
+        "Apex",
+        "Trident",
+        "Book of the Dead",
+        "Trickster Cloak",
+        "Giant's Ring",
+        "Telescope",
+        "Wand of the Brine",
+        "Spell Prism",
+        "Havoc Hammer",
+        "Force Boots",
+        "Timeless Relic"
+      ]
+    },
+    {
+      "name": "Timbersaw",
+      "source": "https://dotaantiques.com/heroes/timbersaw/antiques",
+      "attribute": "Strength",
+      "attack": "Melee",
+      "available_relics": [
+        "Vermillion Robe",
+        "Devil's Will",
+        "Arcanist's Armor",
+        "Apex",
+        "Book of the Dead",
+        "Trickster Cloak",
+        "Giant's Ring",
+        "Spell Prism",
+        "Havoc Hammer",
+        "Paladin Sword",
+        "Force Boots",
+        "Timeless Relic",
+        "Minotaur Horn"
+      ]
+    },
+    {
+      "name": "Troll Warlord",
+      "source": "https://dotaantiques.com/heroes/troll-warlord/antiques",
+      "attribute": "Agility",
+      "attack": "Ranged",
+      "available_relics": [
+        "Apex",
+        "Ballista",
+        "Penta-Edged Sword",
+        "Vindicator's Axe",
+        "Watcher's Gaze",
+        "Slippers of the Abyss",
+        "Giant's Ring",
+        "Elven Tunic",
+        "Spell Prism",
+        "Treads of Ermacor",
+        "Paladin Sword",
+        "Prince's Knife"
+      ]
+    },
+    {
+      "name": "Ursa",
+      "source": "https://dotaantiques.com/heroes/ursa/antiques",
+      "attribute": "Agility",
+      "attack": "Melee",
+      "available_relics": [
+        "Apex",
+        "Penta-Edged Sword",
+        "Vindicator's Axe",
+        "Watcher's Gaze",
+        "Slippers of the Abyss",
+        "Giant's Ring",
+        "Elven Tunic",
+        "Spell Prism",
+        "Treads of Ermacor",
+        "Paladin Sword",
+        "Prince's Knife"
+      ]
+    },
+    {
+      "name": "Venomancer",
+      "source": "https://dotaantiques.com/heroes/venomancer/antiques",
+      "attribute": "Universal",
+      "attack": "Ranged",
+      "available_relics": [
+        "Vermillion Robe",
+        "Apex",
+        "Trident",
+        "Ballista",
+        "Book of the Dead",
+        "Vindicator's Axe",
+        "Trickster Cloak",
+        "Slippers of the Abyss",
+        "Giant's Ring",
+        "Telescope",
+        "Wand of the Brine",
+        "Spell Prism",
+        "Paladin Sword",
+        "Force Boots",
+        "Prince's Knife",
+        "Timeless Relic"
+      ]
+    },
+    {
+      "name": "Void Spirit",
+      "source": "https://dotaantiques.com/heroes/void-spirit/antiques",
+      "attribute": "Universal",
+      "attack": "Melee",
+      "available_relics": [
+        "Devil's Will",
+        "Apex",
+        "Trident",
+        "Book of the Dead",
+        "Vindicator's Axe",
+        "Slippers of the Abyss",
+        "Elven Tunic",
+        "Wand of the Brine",
+        "Spell Prism",
+        "Treads of Ermacor",
+        "Paladin Sword",
+        "Prince's Knife",
+        "Timeless Relic"
+      ]
+    },
+    {
+      "name": "Windranger",
+      "source": "https://dotaantiques.com/heroes/windranger/antiques",
+      "attribute": "Universal",
+      "attack": "Ranged",
+      "available_relics": [
+        "Apex",
+        "Trident",
+        "Ballista",
+        "Vindicator's Axe",
+        "Watcher's Gaze",
+        "Trickster Cloak",
+        "Elven Tunic",
+        "Spell Prism",
+        "Treads of Ermacor",
+        "Paladin Sword",
+        "Prince's Knife"
+      ]
+    }
+  ]
+}

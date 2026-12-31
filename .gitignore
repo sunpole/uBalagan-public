@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+node_modules/
+*.local.json
+.env
+.env.*
+data/progress.json
+test-results/

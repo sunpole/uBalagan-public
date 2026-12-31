@@ -1,0 +1,37 @@
+name: Ошибка в данных
+description: Неточный рецепт, цена, иконка или пул героя
+title: "[Данные] "
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Категория
+      options:
+        - Рецепт
+        - Цена
+        - Иконка
+        - Пул героя
+        - Описание
+    validations:
+      required: true
+  - type: input
+    id: item
+    attributes:
+      label: Предмет или герой
+      placeholder: Force Boots
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Что сейчас указано и как должно быть?
+      description: Укажите фактическое состояние и исправление.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Подтверждение
+      description: Ссылка на источник или скриншот без личных данных; дата/версия игры.
+    validations:
+      required: true

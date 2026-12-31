@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Полные рецепты реликвий Балагана безумия Dota 2, поиск по компонентам и героям. Независимый открытый справочник.">
+  <meta name="theme-color" content="#110f18">
+  <meta name="referrer" content="no-referrer">
+  <title>uBalagan — справочник реликвий</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="module" src="assets/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#catalog">Перейти к каталогу</a>
+  <header class="masthead">
+    <div class="mast-inner">
+      <a class="wordmark" href="./" aria-label="uBalagan, главная"><span class="mark">u</span><span>Balagan</span><span class="wordmark-dot">.</span></a>
+      <span class="mast-sep"></span>
+      <span class="mast-caption">Справочник<br>Балагана безумия</span>
+      <nav class="headlinks" aria-label="Ссылки проекта">
+        <a href="https://www.dota2.com/cosmicchaos?l=russian" target="_blank" rel="noopener noreferrer">Событие Dota 2 ↗</a>
+        <a href="https://github.com/sunpole/uBalagan-public" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <button id="feedback-open" class="quiet-button" type="button">Сообщить об ошибке</button>
+      </nav>
+    </div>
+  </header>
+  <main id="catalog" class="layout">
+    <section class="catalog-intro" aria-labelledby="page-title">
+      <div>
+        <h1 id="page-title">Что собрать?</h1>
+        <p>Найди предмет, его составляющие или героя. Раскрой рецепт вплоть до покупки в лавке.</p>
+      </div>
+      <div class="snapshot"><span>Снимок данных</span><strong id="date">31.12.2026</strong></div>
+    </section>
+    <div class="workspace">
+      <section class="index-pane" aria-label="Каталог">
+        <div class="index-top">
+          <label for="query" class="search-label">Поиск по каталогу</label>
+          <div class="search-wrap">
+            <input id="query" type="search" placeholder="Ballista, Force Staff, Kunkka…" autocomplete="off" spellcheck="false">
+            <button type="button" id="clear-search" class="clear-search" aria-label="Очистить поиск" hidden>×</button>
+          </div>
+          <div id="tabs" class="tabs" role="group" aria-label="Раздел каталога">
+            <button data-tab="relic" aria-pressed="true">Реликвии <span id="count-relic"></span></button>
+            <button data-tab="component" aria-pressed="false">Заготовки <span id="count-component"></span></button>
+            <button data-tab="parts" aria-pressed="false">Компоненты <span id="count-parts"></span></button>
+            <button data-tab="heroes" aria-pressed="false">Герои <span id="count-heroes"></span></button>
+          </div>
+          <div class="filters">
+            <label id="hero-filter-label">Герой<select id="hero-filter"><option value="">Все герои</option></select></label>
+            <label>Сортировка<select id="sort"><option value="name">Название А–Я</option><option value="price">Цена по возрастанию</option><option value="price-desc">Цена по убыванию</option></select></label>
+          </div>
+          <div class="result-bar"><span id="results-count" role="status" aria-live="polite">Загрузка каталога…</span><label class="check"><input type="checkbox" id="unopened"> Не отмеченные</label></div>
+        </div>
+        <div id="results" class="results" aria-label="Результаты поиска"></div>
+      </section>
+      <section id="detail" class="detail-pane" aria-label="Карточка выбранного предмета" tabindex="-1">
+        <div class="center-state"><p>Загружаем рецепты…</p></div>
+      </section>
+    </div>
+    <section class="source-strip">
+      <div><h2>О данных</h2><p>Независимый фанатский справочник. Не связан с Valve. Цены и составы относятся к режиму события, не обычной игре. Проверяйте спорные значения в клиенте.</p></div>
+      <div class="source-links"><a href="https://www.dota2.com/cosmicchaos?l=russian" target="_blank" rel="noopener noreferrer">Официальное описание события ↗</a><a href="https://dotaantiques.com/antiques" target="_blank" rel="noopener noreferrer">Справочник рецептов режима ↗</a><a href="https://github.com/sunpole/uBalagan-public/blob/main/docs/sources.md" target="_blank" rel="noopener noreferrer">Происхождение данных и ограничения ↗</a></div>
+    </section>
+  </main>
+  <footer><span>uBalagan • открытый проект</span><span>Личный прогресс хранится только в браузере.</span><a href="https://github.com/sunpole/uBalagan-public/blob/main/LICENSE">MIT (код и авторские материалы)</a></footer>
+  <dialog id="feedback" aria-labelledby="feedback-title">
+    <form id="feedback-form">
+      <div class="dialog-top"><h2 id="feedback-title">Сообщить об ошибке</h2><button type="button" id="feedback-close" class="close" aria-label="Закрыть">×</button></div>
+      <p>Подготовим черновик GitHub Issue. Перед публикацией ты сможешь проверить его и приложить скриншот. Учетная запись GitHub необходима.</p>
+      <label>Тип ошибки<select name="category"><option>Рецепт или стоимость</option><option>Иконка</option><option>Доступность герою</option><option>Сайт и поиск</option><option>Другое</option></select></label>
+      <label>Предмет или герой<input name="subject" required maxlength="120" placeholder="Например, Force Boots"></label>
+      <label>Что не так и как исправить<textarea name="description" required maxlength="2000" rows="5" placeholder="Укажи, что показывается в игре и в справочнике"></textarea></label>
+      <label>Ссылка на подтверждение (необязательно)<input name="source" type="url" maxlength="500" placeholder="https://…"></label>
+      <p class="muted">Не прикладывайте персональные данные, токены или закрытые скриншоты.</p>
+      <div class="dialog-actions"><button type="button" class="secondary" id="feedback-cancel">Отмена</button><button class="primary" type="submit">Перейти в GitHub ↗</button></div>
+    </form>
+  </dialog>
+  <noscript><p>Для интерактивного каталога нужен JavaScript. <a href="https://github.com/sunpole/uBalagan-public/blob/main/docs/recipes.md">Открыть обычный список рецептов.</a></p></noscript>
+</body>
+</html>

@@ -1,0 +1,1886 @@
+{
+  "as_of": "2026-12-31",
+  "source": "https://dotaantiques.com/antiques",
+  "items": [
+    {
+      "name": "Watcher's Gaze",
+      "kind": "relic",
+      "recipe_gold": 1500,
+      "total_gold": 5975,
+      "alternatives": [
+        [
+          "Desolator",
+          "Helm of Iron Will"
+        ]
+      ],
+      "effect_ru": "Снижение брони атаками; накапливаемый урон; активное окаменение.",
+      "image_url": "https://media.esports.gg/uploads/2026/12/watchers-gaze-antique-dota-2-midway-of-madness.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://esports.gg/guides/dota-2/midway-of-madness-dota-2-antiques/"
+    },
+    {
+      "name": "Penta-Edged Sword",
+      "kind": "relic",
+      "recipe_gold": 1500,
+      "total_gold": 6500,
+      "alternatives": [
+        [
+          "Broom Handle",
+          "Broadsword",
+          "Sacred Relic"
+        ]
+      ],
+      "effect_ru": "Урон, броня и дальность ближней атаки; периодическая критическая атака с замедлением.",
+      "image_url": "https://dotaantiques.com/images/items/penta-edged-sword.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Prince's Knife",
+      "kind": "relic",
+      "recipe_gold": 750,
+      "total_gold": 4700,
+      "alternatives": [
+        [
+          "Falcon Blade",
+          "Mage Slayer"
+        ]
+      ],
+      "effect_ru": "Периодическое превращение цели атаки; атаки наносят дополнительный урон и снижают урон заклинаний врага.",
+      "image_url": "https://dotaantiques.com/images/items/prince-s-knife.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Khanda",
+      "kind": "relic",
+      "recipe_gold": 0,
+      "total_gold": 4600,
+      "alternatives": [
+        [
+          "Phylactery",
+          "Crystalys"
+        ]
+      ],
+      "effect_ru": "Дополнительный магический урон целевых способностей; возможен критический эффект.",
+      "image_url": "https://dotaantiques.com/images/items/khanda.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Ballista",
+      "kind": "relic",
+      "recipe_gold": 1800,
+      "total_gold": 6500,
+      "alternatives": [
+        [
+          "Enchanted Quiver",
+          "Dragon Lance"
+        ]
+      ],
+      "effect_ru": "Дальность дистанционной атаки, отталкивание цели и дополнительный магический урон.",
+      "image_url": "https://dotaantiques.com/images/items/ballista.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Paladin Sword",
+      "kind": "relic",
+      "recipe_gold": 1000,
+      "total_gold": 4950,
+      "alternatives": [
+        [
+          "Sange",
+          "Vampire Fangs"
+        ]
+      ],
+      "effect_ru": "Урон и сила, вампиризм атак и заклинаний, усиление лечения.",
+      "image_url": "https://dotaantiques.com/images/items/paladin-sword.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Vindicator's Axe",
+      "kind": "relic",
+      "recipe_gold": 250,
+      "total_gold": 6250,
+      "alternatives": [
+        [
+          "Mask of Madness",
+          "Demon Edge",
+          "Yasha"
+        ]
+      ],
+      "effect_ru": "Ускорение атак с самобезмолвием; дополнительный урон при безмолвии и броня при оглушении.",
+      "image_url": "https://dotaantiques.com/images/items/vindicator-s-axe.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Arcanist's Armor",
+      "kind": "relic",
+      "recipe_gold": 1500,
+      "total_gold": 8250,
+      "alternatives": [
+        [
+          "Consecrated Wraps",
+          "Pipe of Insight",
+          "Buckler"
+        ]
+      ],
+      "effect_ru": "Командные защитные барьеры, броня, сопротивление магии и отражение части урона.",
+      "image_url": "https://dotaantiques.com/images/items/arcanist-s-armor.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Vermillion Robe",
+      "kind": "relic",
+      "recipe_gold": 1000,
+      "total_gold": 9425,
+      "alternatives": [
+        [
+          "Radiance",
+          "Crimson Guard"
+        ]
+      ],
+      "effect_ru": "Периодический магический урон вокруг героя; активная защита группы и урон по площади.",
+      "image_url": "https://dotaantiques.com/images/items/vermillion-robe.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Minotaur Horn",
+      "kind": "relic",
+      "recipe_gold": 0,
+      "total_gold": 3925,
+      "alternatives": [
+        [
+          "Sange",
+          "Vanguard",
+          "Wind Lace"
+        ]
+      ],
+      "effect_ru": "Разбег к цели с оглушением и временной невосприимчивостью к эффектам.",
+      "image_url": "https://dotaantiques.com/images/items/minotaur-horn.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Giant's Ring",
+      "kind": "relic",
+      "recipe_gold": 1200,
+      "total_gold": 5700,
+      "alternatives": [
+        [
+          "Ring of Health",
+          "Reaver",
+          "Ogre Axe"
+        ]
+      ],
+      "effect_ru": "Увеличивает размеры героя; соприкосновение с врагами наносит магический урон от силы.",
+      "image_url": "https://dotaantiques.com/images/items/giant-s-ring.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Trickster Cloak",
+      "kind": "relic",
+      "recipe_gold": 1200,
+      "total_gold": 5925,
+      "alternatives": [
+        [
+          "Solar Crest",
+          "Glimmer Cape"
+        ]
+      ],
+      "effect_ru": "Барьер, ускорение и невидимость для владельца и выбранного союзника.",
+      "image_url": "https://dotaantiques.com/images/items/trickster-cloak.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Elven Tunic",
+      "kind": "relic",
+      "recipe_gold": 500,
+      "total_gold": 5500,
+      "alternatives": [
+        [
+          "Pelt of the Old Wolf",
+          "Hyperstone",
+          "Talisman of Evasion"
+        ]
+      ],
+      "effect_ru": "Уклонение, броня, скорость движения и атак.",
+      "image_url": "https://dotaantiques.com/images/items/elven-tunic.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Spell Prism",
+      "kind": "relic",
+      "recipe_gold": 600,
+      "total_gold": 5400,
+      "alternatives": [
+        [
+          "Quickening Charm",
+          "Ultimate Orb"
+        ]
+      ],
+      "effect_ru": "Характеристики, восстановление и сокращение перезарядок на 20%.",
+      "image_url": "https://dotaantiques.com/images/items/spell-prism.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Havoc Hammer",
+      "kind": "relic",
+      "recipe_gold": 0,
+      "total_gold": 5300,
+      "alternatives": [
+        [
+          "Reaver",
+          "Chasm Stone",
+          "Mithril Hammer"
+        ]
+      ],
+      "effect_ru": "Притягивает врагов; магический урон масштабируется от силы.",
+      "image_url": "https://dotaantiques.com/images/items/havoc-hammer.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Devil's Will",
+      "kind": "relic",
+      "recipe_gold": 1100,
+      "total_gold": 8500,
+      "alternatives": [
+        [
+          "Dagon (Level 5)"
+        ]
+      ],
+      "effect_ru": "Целевой магический удар, усиливающийся при убийстве капитанов. Esports.gg уточняет Dagon 5-го уровня.",
+      "image_url": "https://dotaantiques.com/images/items/devil-s-will.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Book of the Dead",
+      "kind": "relic",
+      "recipe_gold": 1250,
+      "total_gold": 6450,
+      "alternatives": [
+        [
+          "Necronomicon (Level 3)"
+        ]
+      ],
+      "effect_ru": "Призыв двух воинов и двух лучников. Esports.gg уточняет Necronomicon 3-го уровня.",
+      "image_url": "https://dotaantiques.com/images/items/book-of-the-dead.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Wand of the Brine",
+      "kind": "relic",
+      "recipe_gold": 600,
+      "total_gold": 5500,
+      "alternatives": [
+        [
+          "Mystic Staff",
+          "Kaya"
+        ]
+      ],
+      "effect_ru": "Интеллект и усиление магии; временная неуязвимость и лечение союзника.",
+      "image_url": "https://dotaantiques.com/images/items/wand-of-the-brine.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Timeless Relic",
+      "kind": "relic",
+      "recipe_gold": 1000,
+      "total_gold": 4650,
+      "alternatives": [
+        [
+          "Fairy's Trinket",
+          "Mystic Staff"
+        ]
+      ],
+      "effect_ru": "Интеллект, здоровье, усиление урона заклинаний и длительности отрицательных эффектов.",
+      "image_url": "https://dotaantiques.com/images/items/timeless-relic.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Telescope",
+      "kind": "relic",
+      "recipe_gold": 0,
+      "total_gold": 5675,
+      "alternatives": [
+        [
+          "Keen Optic",
+          "Aether Lens",
+          "Ultimate Orb"
+        ]
+      ],
+      "effect_ru": "Увеличивает дальность заклинаний; аура дальности дистанционной атаки и заклинаний.",
+      "image_url": "https://dotaantiques.com/images/items/telescope.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Slippers of the Abyss",
+      "kind": "relic",
+      "recipe_gold": 1150,
+      "total_gold": 5800,
+      "alternatives": [
+        [
+          "Phase Boots",
+          "Mask of Madness",
+          "Talisman of Evasion"
+        ]
+      ],
+      "effect_ru": "Вампиризм, уклонение, урон; активное ускорение атак и движения.",
+      "image_url": "https://dotaantiques.com/images/items/slippers-of-the-abyss.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Force Boots",
+      "kind": "relic",
+      "recipe_gold": 0,
+      "total_gold": 4800,
+      "alternatives": [
+        [
+          "Boots of Speed",
+          "Force Staff",
+          "Aether Lens"
+        ]
+      ],
+      "effect_ru": "Ускорение движения, дальность заклинаний; толчок цели с очищением союзника.",
+      "image_url": "https://dotaantiques.com/images/items/force-boots.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Trident",
+      "kind": "relic",
+      "recipe_gold": 1000,
+      "total_gold": 7000,
+      "alternatives": [
+        [
+          "Kaya",
+          "Sange",
+          "Yasha"
+        ],
+        [
+          "Kaya and Sange",
+          "Yasha"
+        ],
+        [
+          "Sange and Yasha",
+          "Kaya"
+        ],
+        [
+          "Yasha and Kaya",
+          "Sange"
+        ]
+      ],
+      "effect_ru": "Универсальные атрибуты и бонусы урона, скорости, лечения и магии.",
+      "image_url": "https://dotaantiques.com/images/items/trident.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Apex",
+      "kind": "relic",
+      "recipe_gold": 3000,
+      "total_gold": 7800,
+      "alternatives": [
+        [
+          "Vambrace",
+          "Reaver"
+        ],
+        [
+          "Vambrace",
+          "Mystic Staff"
+        ],
+        [
+          "Vambrace",
+          "Eaglesong"
+        ]
+      ],
+      "effect_ru": "Переключение атрибутов, +75 к основному атрибуту или +40 ко всем у универсальных героев.",
+      "image_url": "https://dotaantiques.com/images/items/apex.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Treads of Ermacor",
+      "kind": "relic",
+      "recipe_gold": 2000,
+      "total_gold": 5400,
+      "alternatives": [
+        [
+          "Power Treads",
+          "Vambrace"
+        ]
+      ],
+      "effect_ru": "Ботинки с переключением атрибута и соответствующими дополнительными бонусами.",
+      "image_url": "https://dotaantiques.com/images/items/treads-of-ermacor.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Quickening Charm",
+      "kind": "component",
+      "recipe_gold": 600,
+      "total_gold": 2000,
+      "alternatives": [
+        [
+          "Perseverance"
+        ]
+      ],
+      "effect_ru": "Сокращение перезарядок на 12%, восстановление.",
+      "image_url": "https://dotaantiques.com/images/items/quickening-charm.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Fairy's Trinket",
+      "kind": "component",
+      "recipe_gold": 460,
+      "total_gold": 850,
+      "alternatives": [
+        [
+          "Fluffy Hat",
+          "Mantle of Intelligence"
+        ]
+      ],
+      "effect_ru": "Здоровье, интеллект, усиление магии и экономия маны.",
+      "image_url": "https://dotaantiques.com/images/items/fairy-s-trinket.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Enchanted Quiver",
+      "kind": "component",
+      "recipe_gold": 700,
+      "total_gold": 2700,
+      "alternatives": [
+        [
+          "Broadsword",
+          "Staff of Wizardry"
+        ]
+      ],
+      "effect_ru": "Периодическая усиленная дальняя атака с магическим уроном.",
+      "image_url": "https://dotaantiques.com/images/items/enchanted-quiver.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Broom Handle",
+      "kind": "component",
+      "recipe_gold": 325,
+      "total_gold": 600,
+      "alternatives": [
+        [
+          "Ring of Protection",
+          "Quelling Blade"
+        ]
+      ],
+      "effect_ru": "Броня, урон и дальность ближней атаки.",
+      "image_url": "https://dotaantiques.com/images/items/broom-handle.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Vampire Fangs",
+      "kind": "component",
+      "recipe_gold": 300,
+      "total_gold": 1850,
+      "alternatives": [
+        [
+          "Morbid Mask",
+          "Voodoo Mask"
+        ]
+      ],
+      "effect_ru": "Вампиризм атак и заклинаний.",
+      "image_url": "https://dotaantiques.com/images/items/vampire-fangs.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Vambrace",
+      "kind": "component",
+      "recipe_gold": 990,
+      "total_gold": 2000,
+      "alternatives": [
+        [
+          "Bracer",
+          "Bracer"
+        ],
+        [
+          "Null Talisman",
+          "Null Talisman"
+        ],
+        [
+          "Wraith Band",
+          "Wraith Band"
+        ]
+      ],
+      "effect_ru": "Переключение атрибута; дополнительная защита, скорость атак или восстановление.",
+      "image_url": "https://dotaantiques.com/images/items/vambrace.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Pelt of the Old Wolf",
+      "kind": "component",
+      "recipe_gold": 0,
+      "total_gold": 1700,
+      "alternatives": [
+        [
+          "Wind Lace",
+          "Ring of Protection",
+          "Talisman of Evasion"
+        ]
+      ],
+      "effect_ru": "Броня, скорость движения и уклонение.",
+      "image_url": "https://dotaantiques.com/images/items/pelt-of-the-old-wolf.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Keen Optic",
+      "kind": "component",
+      "recipe_gold": 200,
+      "total_gold": 600,
+      "alternatives": [
+        [
+          "Sage's Mask",
+          "Mantle of Intelligence"
+        ]
+      ],
+      "effect_ru": "Восстановление маны, интеллект, дальность заклинаний.",
+      "image_url": "https://dotaantiques.com/images/items/keen-optic.webp",
+      "image_access": "verified",
+      "source": "https://dotaantiques.com/antiques",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Imp Claw",
+      "kind": "extra",
+      "total_gold": 2300,
+      "recipe_gold": 500,
+      "recipe_gold_status": "derived",
+      "alternatives": [
+        [
+          "Claymore",
+          "Blades of Attack"
+        ]
+      ],
+      "effect_ru": "Вне обычных пулов героев. Состав из независимого каталога; доплата вычислена как разница опубликованных цен.",
+      "source": "https://dotaantiques.com/antiques",
+      "image_url": "https://dotaantiques.com/images/items/imp-claw.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Grove Bow",
+      "kind": "extra",
+      "total_gold": 2000,
+      "recipe_gold": 375,
+      "alternatives": [
+        [
+          "Blitz Knuckles",
+          "Band of Elvenskin",
+          "Sage's Mask"
+        ]
+      ],
+      "effect_ru": "Атаки снижают сопротивление магии цели. Не входит в обычный пул героев.",
+      "source": "https://dotaantiques.com/antiques/grove-bow",
+      "image_url": "https://dotaantiques.com/images/items/grove-bow.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    }
+  ],
+  "regular_items": [
+    {
+      "name": "Desolator",
+      "kind": "regular_component",
+      "total_gold": 3500,
+      "recipe_gold": 0,
+      "alternatives": [
+        [
+          "Mithril Hammer",
+          "Mithril Hammer",
+          "Orb of Blight"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/desolator.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Falcon Blade",
+      "kind": "regular_component",
+      "total_gold": 1125,
+      "recipe_gold": 250,
+      "alternatives": [
+        [
+          "Blades of Attack",
+          "Fluffy Hat",
+          "Sage's Mask"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/falcon-blade.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Mage Slayer",
+      "kind": "regular_component",
+      "total_gold": 3100,
+      "recipe_gold": 0,
+      "alternatives": [
+        [
+          "Perseverance",
+          "Cloak",
+          "Blades of Attack",
+          "Orb of Venom"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/mage-slayer.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Phylactery",
+      "kind": "regular_component",
+      "total_gold": 2600,
+      "recipe_gold": 200,
+      "alternatives": [
+        [
+          "Perseverance",
+          "Diadem"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/phylactery.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Crystalys",
+      "kind": "regular_component",
+      "total_gold": 2000,
+      "recipe_gold": 200,
+      "alternatives": [
+        [
+          "Claymore",
+          "Blades of Attack"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/crystalys.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Dragon Lance",
+      "kind": "regular_component",
+      "total_gold": 2000,
+      "recipe_gold": 550,
+      "alternatives": [
+        [
+          "Blade of Alacrity",
+          "Belt of Strength"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/dragon-lance.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Sange",
+      "kind": "regular_component",
+      "total_gold": 2000,
+      "recipe_gold": 550,
+      "alternatives": [
+        [
+          "Ogre Axe",
+          "Belt of Strength"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/sange.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Yasha",
+      "kind": "regular_component",
+      "total_gold": 2000,
+      "recipe_gold": 550,
+      "alternatives": [
+        [
+          "Blade of Alacrity",
+          "Band of Elvenskin"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/yasha.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Kaya",
+      "kind": "regular_component",
+      "total_gold": 2000,
+      "recipe_gold": 550,
+      "alternatives": [
+        [
+          "Staff of Wizardry",
+          "Robe of the Magi"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/kaya.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Mask of Madness",
+      "kind": "regular_component",
+      "total_gold": 1800,
+      "recipe_gold": 0,
+      "alternatives": [
+        [
+          "Morbid Mask",
+          "Quarterstaff"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/mask-of-madness.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Consecrated Wraps",
+      "kind": "regular_component",
+      "total_gold": 2600,
+      "recipe_gold": 700,
+      "alternatives": [
+        [
+          "Vitality Booster",
+          "Shawl",
+          "Crown"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/consecrated-wraps.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Pipe of Insight",
+      "kind": "regular_component",
+      "total_gold": 3725,
+      "recipe_gold": 675,
+      "alternatives": [
+        [
+          "Ring of Tarrasque",
+          "Cloak",
+          "Shawl"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/pipe-of-insight.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Buckler",
+      "kind": "regular_component",
+      "total_gold": 425,
+      "recipe_gold": 250,
+      "alternatives": [
+        [
+          "Ring of Protection"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/buckler.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Radiance",
+      "kind": "regular_component",
+      "total_gold": 4700,
+      "recipe_gold": 0,
+      "alternatives": [
+        [
+          "Sacred Relic",
+          "Talisman of Evasion"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/radiance.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Crimson Guard",
+      "kind": "regular_component",
+      "total_gold": 3725,
+      "recipe_gold": 625,
+      "alternatives": [
+        [
+          "Vanguard",
+          "Buckler",
+          "Helm of Iron Will"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/crimson-guard.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Vanguard",
+      "kind": "regular_component",
+      "total_gold": 1700,
+      "recipe_gold": 0,
+      "alternatives": [
+        [
+          "Vitality Booster",
+          "Ring of Health"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/vanguard.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Solar Crest",
+      "kind": "regular_component",
+      "total_gold": 2575,
+      "recipe_gold": 600,
+      "alternatives": [
+        [
+          "Pavise",
+          "Chainmail",
+          "Wind Lace"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/solar-crest.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Pavise",
+      "kind": "regular_component",
+      "total_gold": 1250,
+      "recipe_gold": 575,
+      "alternatives": [
+        [
+          "Wizard Hat",
+          "Fluffy Hat",
+          "Ring of Protection"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/pavise.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Glimmer Cape",
+      "kind": "regular_component",
+      "total_gold": 2150,
+      "recipe_gold": 800,
+      "alternatives": [
+        [
+          "Shadow Amulet",
+          "Shawl"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/glimmer-cape.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Aether Lens",
+      "kind": "regular_component",
+      "total_gold": 2100,
+      "recipe_gold": 600,
+      "alternatives": [
+        [
+          "Energy Booster",
+          "Void Stone"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/aether-lens.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Force Staff",
+      "kind": "regular_component",
+      "total_gold": 2200,
+      "recipe_gold": 950,
+      "alternatives": [
+        [
+          "Staff of Wizardry",
+          "Fluffy Hat"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/force-staff.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Phase Boots",
+      "kind": "regular_component",
+      "total_gold": 1450,
+      "recipe_gold": 0,
+      "alternatives": [
+        [
+          "Boots of Speed",
+          "Chainmail",
+          "Blades of Attack"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/phase-boots.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Power Treads",
+      "kind": "regular_component",
+      "total_gold": 1400,
+      "recipe_gold": 0,
+      "alternatives": [
+        [
+          "Boots of Speed",
+          "Gloves of Haste",
+          "Belt of Strength"
+        ],
+        [
+          "Boots of Speed",
+          "Gloves of Haste",
+          "Robe of the Magi"
+        ],
+        [
+          "Boots of Speed",
+          "Gloves of Haste",
+          "Band of Elvenskin"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/power-treads.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Perseverance",
+      "kind": "regular_component",
+      "total_gold": 1400,
+      "recipe_gold": 0,
+      "alternatives": [
+        [
+          "Ring of Health",
+          "Void Stone"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/perseverance.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Bracer",
+      "kind": "regular_component",
+      "total_gold": 505,
+      "recipe_gold": 210,
+      "alternatives": [
+        [
+          "Circlet",
+          "Gauntlets of Strength"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/bracer.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Null Talisman",
+      "kind": "regular_component",
+      "total_gold": 505,
+      "recipe_gold": 210,
+      "alternatives": [
+        [
+          "Circlet",
+          "Mantle of Intelligence"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/null-talisman.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Wraith Band",
+      "kind": "regular_component",
+      "total_gold": 505,
+      "recipe_gold": 210,
+      "alternatives": [
+        [
+          "Circlet",
+          "Slippers of Agility"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/wraith-band.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Kaya and Sange",
+      "kind": "regular_component",
+      "total_gold": 4000,
+      "recipe_gold": 0,
+      "alternatives": [
+        [
+          "Kaya",
+          "Sange"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/kaya-and-sange.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Sange and Yasha",
+      "kind": "regular_component",
+      "total_gold": 4000,
+      "recipe_gold": 0,
+      "alternatives": [
+        [
+          "Sange",
+          "Yasha"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/sange-and-yasha.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Yasha and Kaya",
+      "kind": "regular_component",
+      "total_gold": 4000,
+      "recipe_gold": 0,
+      "alternatives": [
+        [
+          "Yasha",
+          "Kaya"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/yasha-and-kaya.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Dagon (Level 1)",
+      "kind": "regular_component",
+      "total_gold": 3000,
+      "recipe_gold": 1100,
+      "alternatives": [
+        [
+          "Point Booster",
+          "Crown",
+          "Wizard Hat"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/dagon-level-1.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Dagon (Level 2)",
+      "kind": "regular_component",
+      "total_gold": 4100,
+      "recipe_gold": 1100,
+      "alternatives": [
+        [
+          "Dagon (Level 1)"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/dagon-level-2.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Dagon (Level 3)",
+      "kind": "regular_component",
+      "total_gold": 5200,
+      "recipe_gold": 1100,
+      "alternatives": [
+        [
+          "Dagon (Level 2)"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/dagon-level-3.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Dagon (Level 4)",
+      "kind": "regular_component",
+      "total_gold": 6300,
+      "recipe_gold": 1100,
+      "alternatives": [
+        [
+          "Dagon (Level 3)"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/dagon-level-4.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Dagon (Level 5)",
+      "kind": "regular_component",
+      "total_gold": 7400,
+      "recipe_gold": 1100,
+      "alternatives": [
+        [
+          "Dagon (Level 4)"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/dagon-level-5.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Necronomicon (Level 1)",
+      "kind": "regular_component",
+      "total_gold": 2700,
+      "recipe_gold": 1250,
+      "alternatives": [
+        [
+          "Staff of Wizardry",
+          "Belt of Strength"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/necronomicon-level-1.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Necronomicon (Level 2)",
+      "kind": "regular_component",
+      "total_gold": 3950,
+      "recipe_gold": 1250,
+      "alternatives": [
+        [
+          "Necronomicon (Level 1)"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/necronomicon-level-2.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Necronomicon (Level 3)",
+      "kind": "regular_component",
+      "total_gold": 5200,
+      "recipe_gold": 1250,
+      "alternatives": [
+        [
+          "Necronomicon (Level 2)"
+        ]
+      ],
+      "source": "https://dotaantiques.com/antiques",
+      "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
+      "image_url": "https://dotaantiques.com/images/items/necronomicon-level-3.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    }
+  ],
+  "regular_sources": [
+    "https://dotaantiques.com/antiques",
+    "https://midwaybuilds.me/items/buckler/",
+    "https://midwaybuilds.me/items/force-staff/",
+    "https://midwaybuilds.me/items/aether-lens/",
+    "https://midwaybuilds.me/items/pavise/",
+    "https://midwaybuilds.me/items/dagon/",
+    "https://midwaybuilds.me/items/necronomicon/"
+  ],
+  "base_items": [
+    {
+      "name": "Band of Elvenskin",
+      "kind": "base_shop_item",
+      "total_gold": 450,
+      "price_source": "https://dotaantiques.com/items/power-treads",
+      "image_url": "https://dotaantiques.com/images/items/band-of-elvenskin.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/power-treads"
+    },
+    {
+      "name": "Belt of Strength",
+      "kind": "base_shop_item",
+      "total_gold": 450,
+      "price_source": "https://dotaantiques.com/items/power-treads",
+      "image_url": "https://dotaantiques.com/images/items/belt-of-strength.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/power-treads"
+    },
+    {
+      "name": "Blade of Alacrity",
+      "kind": "base_shop_item",
+      "total_gold": 1000,
+      "price_source": "https://dotaantiques.com/items/yasha",
+      "image_url": "https://dotaantiques.com/images/items/blade-of-alacrity.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/yasha"
+    },
+    {
+      "name": "Blades of Attack",
+      "kind": "base_shop_item",
+      "total_gold": 450,
+      "price_source": "https://dotaantiques.com/items/crystalys",
+      "image_url": "https://dotaantiques.com/images/items/blades-of-attack.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/crystalys"
+    },
+    {
+      "name": "Blitz Knuckles",
+      "kind": "base_shop_item",
+      "total_gold": 1000,
+      "price_source": "https://dotaantiques.com/antiques/grove-bow",
+      "source": "https://dotaantiques.com/antiques/grove-bow",
+      "price_status": "published",
+      "image_url": "https://dotaantiques.com/images/items/blitz-knuckles.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Boots of Speed",
+      "kind": "base_shop_item",
+      "total_gold": 500,
+      "price_source": "https://dotaantiques.com/items/power-treads",
+      "image_url": "https://dotaantiques.com/images/items/boots-of-speed.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/power-treads"
+    },
+    {
+      "name": "Broadsword",
+      "kind": "base_shop_item",
+      "image_url": "https://dotaantiques.com/images/items/broadsword.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "total_gold": 1000,
+      "price_source": "https://dotaantiques.com/antiques/penta-edged-sword",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/antiques/penta-edged-sword"
+    },
+    {
+      "name": "Chainmail",
+      "kind": "base_shop_item",
+      "total_gold": 500,
+      "price_source": "https://dotaantiques.com/antiques",
+      "image_url": "https://dotaantiques.com/images/items/chainmail.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "published_snapshot",
+      "source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Chasm Stone",
+      "kind": "base_shop_item",
+      "image_url": "https://dotaantiques.com/images/items/chasm-stone.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "total_gold": 900,
+      "price_source": "https://dotaantiques.com/items/chasm-stone",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/chasm-stone"
+    },
+    {
+      "name": "Circlet",
+      "kind": "base_shop_item",
+      "total_gold": 155,
+      "price_source": "https://dotaantiques.com/items/wraith-band",
+      "image_url": "https://dotaantiques.com/images/items/circlet.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/wraith-band"
+    },
+    {
+      "name": "Claymore",
+      "kind": "base_shop_item",
+      "total_gold": 1350,
+      "price_source": "https://dotaantiques.com/items/crystalys",
+      "image_url": "https://dotaantiques.com/images/items/claymore.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/crystalys"
+    },
+    {
+      "name": "Cloak",
+      "kind": "base_shop_item",
+      "image_url": "https://dotaantiques.com/images/items/cloak.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "unknown",
+      "source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Crown",
+      "kind": "base_shop_item",
+      "total_gold": 450,
+      "price_source": "https://dotaantiques.com/antiques",
+      "image_url": "https://dotaantiques.com/images/items/crown.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "published_snapshot",
+      "source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Demon Edge",
+      "kind": "base_shop_item",
+      "image_url": "https://dotaantiques.com/images/items/demon-edge.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "total_gold": 2200,
+      "price_source": "https://dotaantiques.com/items/demon-edge",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/demon-edge"
+    },
+    {
+      "name": "Diadem",
+      "kind": "base_shop_item",
+      "image_url": "https://dotaantiques.com/images/items/diadem.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "unknown",
+      "source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Eaglesong",
+      "kind": "base_shop_item",
+      "image_url": "https://dotaantiques.com/images/items/eaglesong.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "total_gold": 2800,
+      "price_source": "https://dotaantiques.com/items/eaglesong",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/eaglesong"
+    },
+    {
+      "name": "Energy Booster",
+      "kind": "base_shop_item",
+      "image_url": "https://dotaantiques.com/images/items/energy-booster.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "unknown",
+      "source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Fluffy Hat",
+      "kind": "base_shop_item",
+      "image_url": "https://dotaantiques.com/images/items/fluffy-hat.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "unknown",
+      "source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Gauntlets of Strength",
+      "kind": "base_shop_item",
+      "total_gold": 140,
+      "price_source": "https://dotaantiques.com/items/bracer",
+      "image_url": "https://dotaantiques.com/images/items/gauntlets-of-strength.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/bracer"
+    },
+    {
+      "name": "Gloves of Haste",
+      "kind": "base_shop_item",
+      "total_gold": 450,
+      "price_source": "https://dotaantiques.com/items/power-treads",
+      "image_url": "https://dotaantiques.com/images/items/gloves-of-haste.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/power-treads"
+    },
+    {
+      "name": "Helm of Iron Will",
+      "kind": "base_shop_item",
+      "total_gold": 975,
+      "price_source": "https://dotaantiques.com/items/crimson-guard",
+      "image_url": "https://dotaantiques.com/images/items/helm-of-iron-will.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/crimson-guard"
+    },
+    {
+      "name": "Hyperstone",
+      "kind": "base_shop_item",
+      "image_url": "https://dotaantiques.com/images/items/hyperstone.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "total_gold": 2000,
+      "price_source": "https://dotaantiques.com/items/hyperstone",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/hyperstone"
+    },
+    {
+      "name": "Mantle of Intelligence",
+      "kind": "base_shop_item",
+      "total_gold": 140,
+      "price_source": "https://dotaantiques.com/items/null-talisman",
+      "image_url": "https://dotaantiques.com/images/items/mantle-of-intelligence.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/null-talisman"
+    },
+    {
+      "name": "Mithril Hammer",
+      "kind": "base_shop_item",
+      "total_gold": 1600,
+      "price_source": "https://dotaantiques.com/antiques",
+      "image_url": "https://dotaantiques.com/images/items/mithril-hammer.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "published_snapshot",
+      "source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Morbid Mask",
+      "kind": "base_shop_item",
+      "image_url": "https://dotaantiques.com/images/items/morbid-mask.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "total_gold": 900,
+      "price_source": "https://dotaantiques.com/antiques/vampire-fangs",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/antiques/vampire-fangs"
+    },
+    {
+      "name": "Mystic Staff",
+      "kind": "base_shop_item",
+      "image_url": "https://dotaantiques.com/images/items/mystic-staff.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "total_gold": 2800,
+      "price_source": "https://dotaantiques.com/items/mystic-staff",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/mystic-staff"
+    },
+    {
+      "name": "Ogre Axe",
+      "kind": "base_shop_item",
+      "total_gold": 1000,
+      "price_source": "https://dotaantiques.com/items/sange",
+      "image_url": "https://dotaantiques.com/images/items/ogre-axe.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/sange"
+    },
+    {
+      "name": "Orb of Blight",
+      "kind": "base_shop_item",
+      "image_url": "https://dotaantiques.com/images/items/orb-of-blight.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "unknown",
+      "source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Orb of Venom",
+      "kind": "base_shop_item",
+      "image_url": "https://dotaantiques.com/images/items/orb-of-venom.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "total_gold": 350,
+      "price_source": "https://dotaantiques.com/items/orb-of-venom",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/orb-of-venom"
+    },
+    {
+      "name": "Point Booster",
+      "kind": "base_shop_item",
+      "total_gold": 1200,
+      "price_source": "https://dotaantiques.com/antiques",
+      "image_url": "https://dotaantiques.com/images/items/point-booster.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "published_snapshot",
+      "source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Quarterstaff",
+      "kind": "base_shop_item",
+      "image_url": "https://dotaantiques.com/images/items/quarterstaff.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "unknown",
+      "source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Quelling Blade",
+      "kind": "base_shop_item",
+      "image_url": "https://dotaantiques.com/images/items/quelling-blade.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "total_gold": 100,
+      "price_source": "https://dotaantiques.com/antiques/broom-handle",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/antiques/broom-handle"
+    },
+    {
+      "name": "Reaver",
+      "kind": "base_shop_item",
+      "image_url": "https://dotaantiques.com/images/items/reaver.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "total_gold": 2800,
+      "price_source": "https://dotaantiques.com/items/reaver",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/reaver"
+    },
+    {
+      "name": "Ring of Health",
+      "kind": "base_shop_item",
+      "total_gold": 700,
+      "price_source": "https://dotaantiques.com/items/vanguard",
+      "image_url": "https://dotaantiques.com/images/items/ring-of-health.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/vanguard"
+    },
+    {
+      "name": "Ring of Protection",
+      "kind": "base_shop_item",
+      "total_gold": 175,
+      "price_source": "https://dotaantiques.com/antiques/broom-handle",
+      "image_url": "https://dotaantiques.com/images/items/ring-of-protection.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/antiques/broom-handle"
+    },
+    {
+      "name": "Ring of Tarrasque",
+      "kind": "base_shop_item",
+      "image_url": "https://dotaantiques.com/images/items/ring-of-tarrasque.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "total_gold": 1700,
+      "price_source": "https://dotaantiques.com/items/ring-of-tarrasque",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/ring-of-tarrasque"
+    },
+    {
+      "name": "Robe of the Magi",
+      "kind": "base_shop_item",
+      "total_gold": 450,
+      "price_source": "https://dotaantiques.com/items/power-treads",
+      "image_url": "https://dotaantiques.com/images/items/robe-of-the-magi.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/power-treads"
+    },
+    {
+      "name": "Sacred Relic",
+      "kind": "base_shop_item",
+      "total_gold": 3400,
+      "price_source": "https://dotaantiques.com/antiques/penta-edged-sword",
+      "image_url": "https://dotaantiques.com/images/items/sacred-relic.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/antiques/penta-edged-sword"
+    },
+    {
+      "name": "Sage's Mask",
+      "kind": "base_shop_item",
+      "image_url": "https://dotaantiques.com/images/items/sage-s-mask.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "total_gold": 175,
+      "price_source": "https://dotaantiques.com/antiques/grove-bow",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/antiques/grove-bow"
+    },
+    {
+      "name": "Shadow Amulet",
+      "kind": "base_shop_item",
+      "image_url": "https://dotaantiques.com/images/items/shadow-amulet.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "unknown",
+      "source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Shawl",
+      "kind": "base_shop_item",
+      "image_url": "https://dotaantiques.com/images/items/shawl.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "unknown",
+      "source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Slippers of Agility",
+      "kind": "base_shop_item",
+      "total_gold": 140,
+      "price_source": "https://dotaantiques.com/items/wraith-band",
+      "image_url": "https://dotaantiques.com/images/items/slippers-of-agility.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/wraith-band"
+    },
+    {
+      "name": "Staff of Wizardry",
+      "kind": "base_shop_item",
+      "total_gold": 1000,
+      "price_source": "https://dotaantiques.com/items/kaya",
+      "image_url": "https://dotaantiques.com/images/items/staff-of-wizardry.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/kaya"
+    },
+    {
+      "name": "Talisman of Evasion",
+      "kind": "base_shop_item",
+      "total_gold": 1300,
+      "price_source": "https://dotaantiques.com/items/radiance",
+      "image_url": "https://dotaantiques.com/images/items/talisman-of-evasion.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/radiance"
+    },
+    {
+      "name": "Ultimate Orb",
+      "kind": "base_shop_item",
+      "image_url": "https://dotaantiques.com/images/items/ultimate-orb.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "total_gold": 2800,
+      "price_source": "https://dotaantiques.com/items/ultimate-orb",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/ultimate-orb"
+    },
+    {
+      "name": "Vitality Booster",
+      "kind": "base_shop_item",
+      "total_gold": 1000,
+      "price_source": "https://dotaantiques.com/items/vanguard",
+      "image_url": "https://dotaantiques.com/images/items/vitality-booster.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/vanguard"
+    },
+    {
+      "name": "Void Stone",
+      "kind": "base_shop_item",
+      "image_url": "https://dotaantiques.com/images/items/void-stone.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "unknown",
+      "source": "https://dotaantiques.com/antiques"
+    },
+    {
+      "name": "Voodoo Mask",
+      "kind": "base_shop_item",
+      "image_url": "https://dotaantiques.com/images/items/voodoo-mask.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "total_gold": 650,
+      "price_source": "https://dotaantiques.com/antiques/vampire-fangs",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/antiques/vampire-fangs"
+    },
+    {
+      "name": "Wind Lace",
+      "kind": "base_shop_item",
+      "image_url": "https://dotaantiques.com/images/items/wind-lace.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "total_gold": 225,
+      "price_source": "https://dotaantiques.com/items/wind-lace",
+      "price_status": "published",
+      "source": "https://dotaantiques.com/items/wind-lace"
+    },
+    {
+      "name": "Wizard Hat",
+      "kind": "base_shop_item",
+      "image_url": "https://dotaantiques.com/images/items/wizard-hat.webp",
+      "image_access": "verified",
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_status": "unknown",
+      "source": "https://dotaantiques.com/antiques"
+    }
+  ],
+  "recipe_notes": "Данные режима события, не базовой Dota 2. Полные цены и первые варианты 70 из 71 исходных сборных узлов сверены по каталогу; Buckler по отдельной странице предмета. Варианты и доплаты сверены с индивидуальными справочниками. Цены неизвестных базовых покупок не выдуманы. Две дополнительные записи не входят в обычные пулы героев. Цена доплаты Imp Claw вычислена как разница общего итога и компонентов. Описания — краткие пересказы; сверять игру.",
+  "official_source": "https://www.dota2.com/cosmicchaos?l=russian",
+  "recipe_icon_url": "https://dotaantiques.com/images/items/recipe.webp",
+  "gold_icon_url": "https://dotaantiques.com/images/gold.webp",
+  "price_discrepancies": [
+    {
+      "name": "Prince's Knife",
+      "variant": 1,
+      "total": 4700,
+      "sum": 4975
+    },
+    {
+      "name": "Paladin Sword",
+      "variant": 1,
+      "total": 4950,
+      "sum": 4850
+    },
+    {
+      "name": "Wand of the Brine",
+      "variant": 1,
+      "total": 5500,
+      "sum": 5400
+    },
+    {
+      "name": "Telescope",
+      "variant": 1,
+      "total": 5675,
+      "sum": 5500
+    },
+    {
+      "name": "Slippers of the Abyss",
+      "variant": 1,
+      "total": 5800,
+      "sum": 5700
+    },
+    {
+      "name": "Keen Optic",
+      "variant": 1,
+      "total": 600,
+      "sum": 515
+    }
+  ]
+}
