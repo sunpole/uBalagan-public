@@ -314,18 +314,27 @@
       "name": "Wand of the Brine",
       "kind": "relic",
       "recipe_gold": 600,
-      "total_gold": 5500,
+      "total_gold": 5400,
       "alternatives": [
         [
           "Mystic Staff",
           "Kaya"
         ]
       ],
-      "effect_ru": "Интеллект и усиление магии; временная неуязвимость и лечение союзника.",
+      "effect_ru": "Интеллект +50, урон заклинаний +10%, усиление восстановления маны +20%. Brinefoam: союзный герой на 3 сек. получает неуязвимость и лечение 130 здоровья каждую секунду. Дальность 700, мана 150, перезарядка 20 сек.",
       "image_url": "https://dotaantiques.com/images/items/wand-of-the-brine.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "price_source": "Подсказка игрового клиента 31.12.2026; ранее каталог указывал 5500",
+      "previous_catalog_total_gold": 5500,
+      "tooltip_verified": {
+        "date": "2026-12-31",
+        "source": "Подсказка предмета в игровом клиенте Dota 2",
+        "base_gold": 5400,
+        "stats_ru": "Интеллект +50, урон заклинаний +10%, усиление восстановления маны +20%. Brinefoam: союзный герой на 3 сек. получает неуязвимость и лечение 130 здоровья каждую секунду. Дальность 700, мана 150, перезарядка 20 сек.",
+        "price_basis": "base_without_augments"
+      }
     },
     {
       "name": "Timeless Relic",
@@ -1316,7 +1325,14 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/necronomicon-level-2.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "tooltip_verified": {
+        "date": "2026-12-31",
+        "source": "Подсказка предмета в игровом клиенте Dota 2",
+        "base_gold": 3950,
+        "stats_ru": "Сила +14, интеллект +22 (по уровням: +8/14/20 и +16/22/28). Demonic Summoning: воин и лучник на 60 сек., мана 125, перезарядка 30 сек. Уровень 2: воин 1200 HP, 45 урона, сжигание 40 маны, 700 урона убийце; лучник 1200 HP, 57 урона, +7 скорости перемещения в ауре радиусом 1200. На 3-м уровне воин раскрывает невидимость, лучник получает развеивание положительных эффектов врага.",
+        "price_basis": "base_without_augments"
+      }
     },
     {
       "name": "Necronomicon (Level 3)",
@@ -1575,9 +1591,16 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "total_gold": 2000,
-      "price_source": "https://dotaantiques.com/items/hyperstone",
-      "price_status": "published",
-      "source": "https://dotaantiques.com/items/hyperstone"
+      "price_source": "Подсказка предмета в игровом клиенте 31.12.2026",
+      "price_status": "verified_in_game",
+      "source": "https://dotaantiques.com/items/hyperstone",
+      "tooltip_verified": {
+        "date": "2026-12-31",
+        "source": "Подсказка предмета в игровом клиенте Dota 2",
+        "base_gold": 2000,
+        "stats_ru": "Скорость атаки +60.",
+        "price_basis": "base_without_augments"
+      }
     },
     {
       "name": "Mantle of Intelligence",
@@ -1892,12 +1915,6 @@
       "variant": 1,
       "total": 4950,
       "sum": 4850
-    },
-    {
-      "name": "Wand of the Brine",
-      "variant": 1,
-      "total": 5500,
-      "sum": 5400
     },
     {
       "name": "Telescope",

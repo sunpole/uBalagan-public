@@ -266,9 +266,9 @@
 
 ### Wand of the Brine
 
-Интеллект и усиление магии; временная неуязвимость и лечение союзника.
+Интеллект +50, урон заклинаний +10%, усиление восстановления маны +20%. Brinefoam: союзный герой на 3 сек. получает неуязвимость и лечение 130 здоровья каждую секунду. Дальность 700, мана 150, перезарядка 20 сек.
 
-- <img src="https://dotaantiques.com/images/items/wand-of-the-brine.webp" alt="Wand of the Brine" width="36" height="27" /> **Wand of the Brine** — 5 500 <img src="https://dotaantiques.com/images/gold.webp" alt="золота" width="16" height="16" />
+- <img src="https://dotaantiques.com/images/items/wand-of-the-brine.webp" alt="Wand of the Brine" width="36" height="27" /> **Wand of the Brine** — 5 400 <img src="https://dotaantiques.com/images/gold.webp" alt="золота" width="16" height="16" />
     - <img src="https://dotaantiques.com/images/items/mystic-staff.webp" alt="Mystic Staff" width="36" height="27" /> **Mystic Staff** — 2 800 <img src="https://dotaantiques.com/images/gold.webp" alt="золота" width="16" height="16" />
     - <img src="https://dotaantiques.com/images/items/kaya.webp" alt="Kaya" width="36" height="27" /> **Kaya** — 2 000 <img src="https://dotaantiques.com/images/gold.webp" alt="золота" width="16" height="16" />
         - <img src="https://dotaantiques.com/images/items/staff-of-wizardry.webp" alt="Staff of Wizardry" width="36" height="27" /> **Staff of Wizardry** — 1 000 <img src="https://dotaantiques.com/images/gold.webp" alt="золота" width="16" height="16" />
@@ -686,7 +686,6 @@
 |---|---:|---:|---:|
 | Prince's Knife | 1 | 4700 | 4975 |
 | Paladin Sword | 1 | 4950 | 4850 |
-| Wand of the Brine | 1 | 5500 | 5400 |
 | Telescope | 1 | 5675 | 5500 |
 | Slippers of the Abyss | 1 | 5800 | 5700 |
 | Keen Optic | 1 | 600 | 515 |
