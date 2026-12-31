@@ -335,7 +335,7 @@
 
 ### Trident
 
-Универсальные атрибуты и бонусы урона, скорости, лечения и магии.
+Сила, ловкость, интеллект и урон +30; сопротивление эффектам +30%, сопротивление замедлению +30%, пополнение здоровья +30%, скорость атаки +30, скорость передвижения +15%, урон заклинаниями +15%, усиление восстановления маны +30%, скорость применения заклинаний +30%.
 
 - <img src="https://dotaantiques.com/images/items/trident.webp" alt="Trident" width="36" height="27" /> **Trident** — 7 000 <img src="https://dotaantiques.com/images/gold.webp" alt="золота" width="16" height="16" />
     - Вариант 1
@@ -643,7 +643,7 @@
 
 ### Pelt of the Old Wolf
 
-Броня, скорость движения и уклонение.
+Броня +4, скорость передвижения +25, уклонение +16%.
 
 - <img src="https://dotaantiques.com/images/items/pelt-of-the-old-wolf.webp" alt="Pelt of the Old Wolf" width="36" height="27" /> **Pelt of the Old Wolf** — 1 700 <img src="https://dotaantiques.com/images/gold.webp" alt="золота" width="16" height="16" />
     - <img src="https://dotaantiques.com/images/items/wind-lace.webp" alt="Wind Lace" width="36" height="27" /> **Wind Lace** — 225 <img src="https://dotaantiques.com/images/gold.webp" alt="золота" width="16" height="16" />

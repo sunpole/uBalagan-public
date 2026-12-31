@@ -438,11 +438,18 @@
           "Sange"
         ]
       ],
-      "effect_ru": "Универсальные атрибуты и бонусы урона, скорости, лечения и магии.",
+      "effect_ru": "Сила, ловкость, интеллект и урон +30; сопротивление эффектам +30%, сопротивление замедлению +30%, пополнение здоровья +30%, скорость атаки +30, скорость передвижения +15%, урон заклинаниями +15%, усиление восстановления маны +30%, скорость применения заклинаний +30%.",
       "image_url": "https://dotaantiques.com/images/items/trident.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "tooltip_verified": {
+        "date": "2026-12-31",
+        "source": "Подсказка предмета в игровом клиенте Dota 2",
+        "base_gold": 7000,
+        "stats_ru": "Сила, ловкость, интеллект и урон +30; сопротивление эффектам +30%, сопротивление замедлению +30%, пополнение здоровья +30%, скорость атаки +30, скорость передвижения +15%, урон заклинаниями +15%, усиление восстановления маны +30%, скорость применения заклинаний +30%.",
+        "price_basis": "base_without_augments"
+      }
     },
     {
       "name": "Apex",
@@ -607,11 +614,18 @@
           "Talisman of Evasion"
         ]
       ],
-      "effect_ru": "Броня, скорость движения и уклонение.",
+      "effect_ru": "Броня +4, скорость передвижения +25, уклонение +16%.",
       "image_url": "https://dotaantiques.com/images/items/pelt-of-the-old-wolf.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "tooltip_verified": {
+        "date": "2026-12-31",
+        "source": "Подсказка предмета в игровом клиенте Dota 2",
+        "base_gold": 1700,
+        "stats_ru": "Броня +4, скорость передвижения +25, уклонение +16%.",
+        "price_basis": "base_without_augments"
+      }
     },
     {
       "name": "Keen Optic",
