@@ -176,7 +176,7 @@
 
 ### Trickster Cloak
 
-Барьер, ускорение и невидимость для владельца и выбранного союзника.
+Броня +10, скорость передвижения +35, сопротивление магии +25%, здоровье +225, мана +225. Активное: владельцу и выбранному союзнику +5,5 брони, +60 скорости атаки, +25% скорости передвижения и барьер 550 от любого урона на 7 сек.; через 0,5 сек. невидимость и дополнительно +20 скорости движения. Не прерывает поддерживаемые заклинания. Дальность 800, мана 150, перезарядка 16 сек.
 
 - <img src="https://dotaantiques.com/images/items/trickster-cloak.webp" alt="Trickster Cloak" width="36" height="27" /> **Trickster Cloak** — 5 925 <img src="https://dotaantiques.com/images/gold.webp" alt="золота" width="16" height="16" />
     - <img src="https://dotaantiques.com/images/items/solar-crest.webp" alt="Solar Crest" width="36" height="27" /> **Solar Crest** — 2 575 <img src="https://dotaantiques.com/images/gold.webp" alt="золота" width="16" height="16" />
@@ -231,7 +231,7 @@
 
 ### Devil's Will
 
-Целевой магический удар, усиливающийся при убийстве капитанов. Esports.gg уточняет Dagon 5-го уровня.
+Дальность заклинаний +210, все атрибуты +11, здоровье +250, мана +475. Energy Burst: 900 магического урона, дальность 640, мана 220, перезарядка 12 сек. Profane Power: если капитан погибает в течение 3 сек. после применения, прогрессирует усиление; каждый уровень +100 урона и +30 дальности заклинаний. Для первого повышения нужен 1 капитан, требования растут на 1 за уровень.
 
 - <img src="https://dotaantiques.com/images/items/devil-s-will.webp" alt="Devil&#x27;s Will" width="36" height="27" /> **Devil's Will** — 8 500 <img src="https://dotaantiques.com/images/gold.webp" alt="золота" width="16" height="16" />
     - <img src="https://dotaantiques.com/images/items/dagon-level-5.webp" alt="Dagon (Level 5)" width="36" height="27" /> **Dagon (Level 5)** — 7 400 <img src="https://dotaantiques.com/images/gold.webp" alt="золота" width="16" height="16" />
@@ -320,7 +320,7 @@
 
 ### Force Boots
 
-Ускорение движения, дальность заклинаний; толчок цели с очищением союзника.
+Скорость передвижения +115, восстановление здоровья +30, здоровье +175, интеллект +10, мана +300, восстановление маны +2,5. Force: перемещает цель на 750 по направлению её взгляда, снимает отрицательные эффекты с союзника; дальность 750, мана 75, перезарядка 8 сек. Aether: дальность заклинаний +200.
 
 - <img src="https://dotaantiques.com/images/items/force-boots.webp" alt="Force Boots" width="36" height="27" /> **Force Boots** — 4 800 <img src="https://dotaantiques.com/images/gold.webp" alt="золота" width="16" height="16" />
     - <img src="https://dotaantiques.com/images/items/boots-of-speed.webp" alt="Boots of Speed" width="36" height="27" /> **Boots of Speed** — 500 <img src="https://dotaantiques.com/images/gold.webp" alt="золота" width="16" height="16" />

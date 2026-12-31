@@ -205,11 +205,18 @@
           "Glimmer Cape"
         ]
       ],
-      "effect_ru": "Барьер, ускорение и невидимость для владельца и выбранного союзника.",
+      "effect_ru": "Броня +10, скорость передвижения +35, сопротивление магии +25%, здоровье +225, мана +225. Активное: владельцу и выбранному союзнику +5,5 брони, +60 скорости атаки, +25% скорости передвижения и барьер 550 от любого урона на 7 сек.; через 0,5 сек. невидимость и дополнительно +20 скорости движения. Не прерывает поддерживаемые заклинания. Дальность 800, мана 150, перезарядка 16 сек.",
       "image_url": "https://dotaantiques.com/images/items/trickster-cloak.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "tooltip_verified": {
+        "date": "2026-12-31",
+        "source": "Подсказка предмета в игровом клиенте Dota 2; сверка базовой цены с каталогом",
+        "base_gold": 5925,
+        "stats_ru": "Броня +10, скорость передвижения +35, сопротивление магии +25%, здоровье +225, мана +225. Активное: владельцу и выбранному союзнику +5,5 брони, +60 скорости атаки, +25% скорости передвижения и барьер 550 от любого урона на 7 сек.; через 0,5 сек. невидимость и дополнительно +20 скорости движения. Не прерывает поддерживаемые заклинания. Дальность 800, мана 150, перезарядка 16 сек.",
+        "price_basis": "base_without_augments"
+      }
     },
     {
       "name": "Elven Tunic",
@@ -274,11 +281,18 @@
           "Dagon (Level 5)"
         ]
       ],
-      "effect_ru": "Целевой магический удар, усиливающийся при убийстве капитанов. Esports.gg уточняет Dagon 5-го уровня.",
+      "effect_ru": "Дальность заклинаний +210, все атрибуты +11, здоровье +250, мана +475. Energy Burst: 900 магического урона, дальность 640, мана 220, перезарядка 12 сек. Profane Power: если капитан погибает в течение 3 сек. после применения, прогрессирует усиление; каждый уровень +100 урона и +30 дальности заклинаний. Для первого повышения нужен 1 капитан, требования растут на 1 за уровень.",
       "image_url": "https://dotaantiques.com/images/items/devil-s-will.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "tooltip_verified": {
+        "date": "2026-12-31",
+        "source": "Подсказка предмета в игровом клиенте Dota 2; сверка базовой цены с каталогом",
+        "base_gold": 8500,
+        "stats_ru": "Дальность заклинаний +210, все атрибуты +11, здоровье +250, мана +475. Energy Burst: 900 магического урона, дальность 640, мана 220, перезарядка 12 сек. Profane Power: если капитан погибает в течение 3 сек. после применения, прогрессирует усиление; каждый уровень +100 урона и +30 дальности заклинаний. Для первого повышения нужен 1 капитан, требования растут на 1 за уровень.",
+        "price_basis": "base_without_augments"
+      }
     },
     {
       "name": "Book of the Dead",
@@ -378,11 +392,18 @@
           "Aether Lens"
         ]
       ],
-      "effect_ru": "Ускорение движения, дальность заклинаний; толчок цели с очищением союзника.",
+      "effect_ru": "Скорость передвижения +115, восстановление здоровья +30, здоровье +175, интеллект +10, мана +300, восстановление маны +2,5. Force: перемещает цель на 750 по направлению её взгляда, снимает отрицательные эффекты с союзника; дальность 750, мана 75, перезарядка 8 сек. Aether: дальность заклинаний +200.",
       "image_url": "https://dotaantiques.com/images/items/force-boots.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "tooltip_verified": {
+        "date": "2026-12-31",
+        "source": "Подсказка предмета в игровом клиенте Dota 2; сверка базовой цены с каталогом",
+        "base_gold": 4800,
+        "stats_ru": "Скорость передвижения +115, восстановление здоровья +30, здоровье +175, интеллект +10, мана +300, восстановление маны +2,5. Force: перемещает цель на 750 по направлению её взгляда, снимает отрицательные эффекты с союзника; дальность 750, мана 75, перезарядка 8 сек. Aether: дальность заклинаний +200.",
+        "price_basis": "base_without_augments"
+      }
     },
     {
       "name": "Trident",
@@ -984,7 +1005,14 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/aether-lens.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "tooltip_verified": {
+        "date": "2026-12-31",
+        "source": "Подсказка предмета в игровом клиенте Dota 2; сверка базовой цены с каталогом",
+        "base_gold": 2100,
+        "stats_ru": "Мана +300, восстановление маны +2,5, дальность заклинаний +200. В патче 7.42 цена свитка уменьшена с 775 до 600, общая цена с 2275 до 2100; дальность снижена с 225 до 200.",
+        "price_basis": "base_without_augments"
+      }
     },
     {
       "name": "Force Staff",
@@ -1132,7 +1160,14 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/kaya-and-sange.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "tooltip_verified": {
+        "date": "2026-12-31",
+        "source": "Подсказка предмета в игровом клиенте Dota 2; сверка базовой цены с каталогом",
+        "base_gold": 4000,
+        "stats_ru": "Сила +16, интеллект +16, сопротивление замедлению +25%, усиление восстановления маны +25%, урон от заклинаний +10%, пополнение здоровья +20%, уменьшение расхода и потери маны +25%. В патче 7.42 цена уменьшена с 4200 до 4000; урон заклинаний с 12% до 10%, усиление восстановления маны с 30% до 25%, пополнение здоровья с 16% до 20%.",
+        "price_basis": "base_without_augments"
+      }
     },
     {
       "name": "Sange and Yasha",
