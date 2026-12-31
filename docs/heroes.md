@@ -1,10 +1,12 @@
 # Герои и сборки
 
-[Справочник](guide.md) · [JSON со всеми пулами и примочками](../data/hero-guide.json)
+[Справочник](guide.md) · [JSON со всеми пулами и примочками](../data/hero-guide.json) · [Портреты: Valve CDN / OpenDota](https://github.com/odota/dotaconstants/blob/master/build/heroes.json)
 
 Статистика Sweet Hub, 31.12.2026. Предметы — доля победителей с предметом в финальном инвентаре. Порядки прокачки — статистика, а не гарантированный оптимум.
 
 ## Legion Commander
+
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/legion_commander.png" alt="Legion Commander" width="100" />
 
 [Статистика героя](https://sweetdotahub.com/balagan/legion-commander/) · Победы: 49% · Забеги: 9682026
 
@@ -18,6 +20,8 @@
 
 ## Hoodwink
 
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/hoodwink.png" alt="Hoodwink" width="100" />
+
 [Статистика героя](https://sweetdotahub.com/balagan/hoodwink/) · Победы: 44% · Забеги: 5674826
 
 - Первый уровень: Acorn Shot (69%), Bushwhack (15%).
@@ -29,6 +33,8 @@
 - Примочки способностей: 19; [значения в JSON](../data/augments.json).
 
 ## Muerta
+
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/muerta.png" alt="Muerta" width="100" />
 
 [Статистика героя](https://sweetdotahub.com/balagan/muerta/) · Победы: 41% · Забеги: 5103962
 
@@ -42,6 +48,8 @@
 
 ## Techies
 
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/techies.png" alt="Techies" width="100" />
+
 [Статистика героя](https://sweetdotahub.com/balagan/techies/) · Победы: 42% · Забеги: 2009125
 
 - Первый уровень: Sticky Bomb (42%).
@@ -53,6 +61,8 @@
 - Примочки способностей: 17; [значения в JSON](../data/augments.json).
 
 ## Kez
+
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/kez.png" alt="Kez" width="100" />
 
 [Статистика героя](https://sweetdotahub.com/balagan/kez/) · Победы: 44% · Забеги: 2810930
 
@@ -66,6 +76,8 @@
 
 ## Venomancer
 
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/venomancer.png" alt="Venomancer" width="100" />
+
 [Статистика героя](https://sweetdotahub.com/balagan/venomancer/) · Победы: 44% · Забеги: 3774103
 
 - Первый уровень: Plague Ward (42%), Venomous Gale (33%).
@@ -77,6 +89,8 @@
 - Примочки способностей: 16; [значения в JSON](../data/augments.json).
 
 ## Largo
+
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/largo.png" alt="Largo" width="100" />
 
 [Статистика героя](https://sweetdotahub.com/balagan/largo/) · Победы: 48% · Забеги: 2204997
 
@@ -90,6 +104,8 @@
 
 ## Snapfire
 
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/snapfire.png" alt="Snapfire" width="100" />
+
 [Статистика героя](https://sweetdotahub.com/balagan/snapfire/) · Победы: 42% · Забеги: 4531910
 
 - Первый уровень: Scatterblast (56%), Lil' Shredder (32%).
@@ -101,6 +117,8 @@
 - Примочки способностей: 18; [значения в JSON](../data/augments.json).
 
 ## Mirana
+
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/mirana.png" alt="Mirana" width="100" />
 
 [Статистика героя](https://sweetdotahub.com/balagan/mirana/) · Победы: 44% · Забеги: 2415433
 
@@ -114,6 +132,8 @@
 
 ## Lina
 
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lina.png" alt="Lina" width="100" />
+
 [Статистика героя](https://sweetdotahub.com/balagan/lina/) · Победы: 41% · Забеги: 8549252
 
 - Первый уровень: Dragon Slave (82%), Light Strike Array (11%).
@@ -125,6 +145,8 @@
 - Примочки способностей: 17; [значения в JSON](../data/augments.json).
 
 ## Crystal Maiden
+
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/crystal_maiden.png" alt="Crystal Maiden" width="100" />
 
 [Статистика героя](https://sweetdotahub.com/balagan/crystal-maiden/) · Победы: 41% · Забеги: 4464516
 
@@ -138,6 +160,8 @@
 
 ## Sniper
 
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/sniper.png" alt="Sniper" width="100" />
+
 [Статистика героя](https://sweetdotahub.com/balagan/sniper/) · Победы: 42% · Забеги: 10973750
 
 - Первый уровень: Shrapnel (66%), Assassinate (16%).
@@ -149,6 +173,8 @@
 - Примочки способностей: 16; [значения в JSON](../data/augments.json).
 
 ## Timbersaw
+
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/shredder.png" alt="Timbersaw" width="100" />
 
 [Статистика героя](https://sweetdotahub.com/balagan/timbersaw/) · Победы: 45% · Забеги: 5522132
 
@@ -162,6 +188,8 @@
 
 ## Gyrocopter
 
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/gyrocopter.png" alt="Gyrocopter" width="100" />
+
 [Статистика героя](https://sweetdotahub.com/balagan/gyrocopter/) · Победы: 43% · Забеги: 8013091
 
 - Первый уровень: Flak Cannon (62%), Rocket Barrage (23%).
@@ -173,6 +201,8 @@
 - Примочки способностей: 19; [значения в JSON](../data/augments.json).
 
 ## Troll Warlord
+
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/troll_warlord.png" alt="Troll Warlord" width="100" />
 
 [Статистика героя](https://sweetdotahub.com/balagan/troll-warlord/) · Победы: 41% · Забеги: 5613883
 
@@ -186,6 +216,8 @@
 
 ## Kunkka
 
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/kunkka.png" alt="Kunkka" width="100" />
+
 [Статистика героя](https://sweetdotahub.com/balagan/kunkka/) · Победы: 43% · Забеги: 7280464
 
 - Первый уровень: Tidebringer (77%), Ghostship (11%).
@@ -197,6 +229,8 @@
 - Примочки способностей: 20; [значения в JSON](../data/augments.json).
 
 ## Dark Seer
+
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/dark_seer.png" alt="Dark Seer" width="100" />
 
 [Статистика героя](https://sweetdotahub.com/balagan/dark-seer/) · Победы: 45% · Забеги: 4283513
 
@@ -210,6 +244,8 @@
 
 ## Axe
 
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/axe.png" alt="Axe" width="100" />
+
 [Статистика героя](https://sweetdotahub.com/balagan/axe/) · Победы: 42% · Забеги: 6070905
 
 - Первый уровень: Counter Helix (95%).
@@ -221,6 +257,8 @@
 - Примочки способностей: 17; [значения в JSON](../data/augments.json).
 
 ## Void Spirit
+
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/void_spirit.png" alt="Void Spirit" width="100" />
 
 [Статистика героя](https://sweetdotahub.com/balagan/void-spirit/) · Победы: 43% · Забеги: 2990784
 
@@ -234,6 +272,8 @@
 
 ## Invoker
 
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/invoker.png" alt="Invoker" width="100" />
+
 [Статистика героя](https://sweetdotahub.com/balagan/invoker/) · Победы: 34% · Забеги: 2458863
 
 - Первый уровень: Exort (55%), Wex (30%).
@@ -245,6 +285,8 @@
 - Примочки способностей: 25; [значения в JSON](../data/augments.json).
 
 ## Marci
+
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/marci.png" alt="Marci" width="100" />
 
 [Статистика героя](https://sweetdotahub.com/balagan/marci/) · Победы: 47% · Забеги: 2250413
 
@@ -258,6 +300,8 @@
 
 ## Arc Warden
 
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/arc_warden.png" alt="Arc Warden" width="100" />
+
 [Статистика героя](https://sweetdotahub.com/balagan/arc-warden/) · Победы: 41% · Забеги: 1784497
 
 - Первый уровень: Spark Wraith (54%), Flux (19%).
@@ -269,6 +313,8 @@
 - Примочки способностей: 17; [значения в JSON](../data/augments.json).
 
 ## Dazzle
+
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/dazzle.png" alt="Dazzle" width="100" />
 
 [Статистика героя](https://sweetdotahub.com/balagan/dazzle/) · Победы: 39% · Забеги: 1933613
 
@@ -282,6 +328,8 @@
 
 ## Spirit Breaker
 
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/spirit_breaker.png" alt="Spirit Breaker" width="100" />
+
 [Статистика героя](https://sweetdotahub.com/balagan/spirit-breaker/) · Победы: 32% · Забеги: 2882107
 
 - Первый уровень: Greater Bash (48%), Charge of Darkness (39%).
@@ -293,6 +341,8 @@
 - Примочки способностей: 17; [значения в JSON](../data/augments.json).
 
 ## Ursa
+
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/ursa.png" alt="Ursa" width="100" />
 
 [Статистика героя](https://sweetdotahub.com/balagan/ursa/) · Победы: 37% · Забеги: 2500747
 
@@ -306,6 +356,8 @@
 
 ## Oracle
 
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/oracle.png" alt="Oracle" width="100" />
+
 [Статистика героя](https://sweetdotahub.com/balagan/oracle/) · Победы: 44% · Забеги: 1484678
 
 - Первый уровень: Fortune's End (68%), Purifying Flames (16%).
@@ -317,6 +369,8 @@
 - Примочки способностей: 19; [значения в JSON](../data/augments.json).
 
 ## Keeper of the Light
+
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/keeper_of_the_light.png" alt="Keeper of the Light" width="100" />
 
 [Статистика героя](https://sweetdotahub.com/balagan/keeper-of-the-light/) · Победы: 42% · Забеги: 1668782
 
@@ -330,6 +384,8 @@
 
 ## Windranger
 
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/windrunner.png" alt="Windranger" width="100" />
+
 [Статистика героя](https://sweetdotahub.com/balagan/windranger/) · Победы: 42% · Забеги: 3618136
 
 - Первый уровень: Powershot (88%), Windrun (8%).
@@ -341,6 +397,8 @@
 - Примочки способностей: 18; [значения в JSON](../data/augments.json).
 
 ## Mars
+
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/mars.png" alt="Mars" width="100" />
 
 [Статистика героя](https://sweetdotahub.com/balagan/mars/) · Победы: 38% · Забеги: 3304105
 
@@ -354,6 +412,8 @@
 
 ## Dawnbreaker
 
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/dawnbreaker.png" alt="Dawnbreaker" width="100" />
+
 [Статистика героя](https://sweetdotahub.com/balagan/dawnbreaker/) · Победы: 39% · Забеги: 2324910
 
 - Первый уровень: Starbreaker (42%), Celestial Hammer (37%).
@@ -365,6 +425,8 @@
 - Примочки способностей: 17; [значения в JSON](../data/augments.json).
 
 ## Bex & Bogg
+
+<img src="https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/bex.png" alt="Bex &amp; Bogg" width="100" />
 
 [Статистика героя](https://sweetdotahub.com/balagan/bex-bogg/) · Победы: 36% · Забеги: 3007552
 

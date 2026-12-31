@@ -36,7 +36,14 @@ function icon(name,size='') {
   return add(wrapper,img);
 }
 function gold() { const img=el('img','gold-icon');img.alt='золота';img.src=catalog.gold_icon_url;img.referrerPolicy='no-referrer';img.addEventListener('error',()=>img.replaceWith(document.createTextNode(' зол.')),{once:true});return img; }
-function heroSymbol(name){return el('span','hero-symbol',name.split(/[ &]+/).map(v=>v[0]).filter(Boolean).slice(0,2).join(''))}
+function heroSymbol(name,size=''){
+  const wrapper=el('span','hero-symbol '+size),h=heroes?.get(name);
+  wrapper.setAttribute('aria-hidden','true');
+  const fallback=el('span','fallback',name.split(/[ &]+/).map(v=>v[0]).filter(Boolean).slice(0,2).join(''));
+  const urls=[...new Set([safeURL(h?.image_url),safeURL(h?.image_fallback_url)].filter(Boolean))];
+  const next=()=>{const url=urls.shift();if(!url){wrapper.replaceChildren(fallback);return;}const img=el('img');img.alt='';img.loading='lazy';img.decoding='async';img.referrerPolicy='no-referrer';img.addEventListener('error',next,{once:true});img.src=url;wrapper.replaceChildren(img);};
+  next();return wrapper;
+}
 function descend(name, trail=new Set()){
   if(trail.has(name)) throw Error('Цикл рецепта: '+name);
   if(descendants.has(name)) return descendants.get(name);
@@ -55,7 +62,7 @@ function buildIndexes(){
   for(const [name,item] of nodes) {
     const deps=[...descend(name)].flatMap(n=>[n,aliases[n]]);
     const heroTerms=[...(heroByRelic.get(name)??[])].flatMap(n=>[n,aliases[n]]);
-    indexes.set(name,[name,aliases[name],item.effect_ru,...deps,...heroTerms].filter(Boolean).join(' '));
+    indexes.set(name,[name,aliases[name],item.effect_ru,...(item.details_ru??[]),...deps,...heroTerms].filter(Boolean).join(' '));
   }
   for(const [name,h] of heroes) indexes.set('hero:'+name,[name,aliases[name],h.attribute,h.attack,...h.available_relics,...h.available_relics.flatMap(n=>[...descend(n)])].filter(Boolean).join(' '));
 }
@@ -164,12 +171,12 @@ async function copyRecipe(name,b){
 }
 function heading(title,extra=null){return add(el('div','section-heading'),el('h3','',title),extra)}
 function useButtons(names){const w=el('div','use-list'); for(const name of names){const item=nodes.get(name);if(item)add(w,add(button('',()=>selection(name,nodeTab(item)),'use-link'),icon(name,'small'),el('span','',name)));}return w}
-function heroButtons(names){const w=el('div','hero-list');for(const name of names)add(w,button(name,()=>selection(name,'heroes'),'hero-link'));return w}
+function heroButtons(names){const w=el('div','hero-list');for(const name of names)add(w,add(button('',()=>selection(name,'heroes'),'hero-link'),heroSymbol(name,'small'),el('span','',name)));return w}
 function metric(label,amount){const n=el('div','metric');const strong=el('strong','',money(amount));if(Number.isFinite(amount))add(strong,gold());return add(n,el('span','',label),strong)}
 function showItem(n){
   const detail=$('detail'),head=add(el('div','detail-heading'),icon(n.name,'large'),add(el('div'),el('p','kind-label',sectionTitles[n.kind]),el('h2','',n.name)));
   add(detail,head);
-  if(n.effect_ru)add(detail,el('p','effect',n.effect_ru));
+  if(n.effect_ru&&!n.details_ru?.length)add(detail,el('p','effect',n.effect_ru));
   const mr=add(el('div','metric-row'),metric(n.alternatives?'Полная цена':'Цена в лавке',n.total_gold));
   if(n.alternatives)add(mr,metric('Доплата',n.recipe_gold));
   if(n.kind==='relic'||n.kind==='component'){
@@ -180,6 +187,10 @@ function showItem(n){
     },'collection');mark.setAttribute('aria-pressed',String(state.checked.has(n.name)));add(mr,mark);
   }
   add(detail,mr);
+  if(n.details_ru?.length){
+    const info=el('section','item-description');add(info,heading('Что делает предмет'),...n.details_ru.map(s=>el('p','description-line',s)));
+    const scope=el('p','note',n.details_scope||'');if(n.details_source)add(scope,' · ',link('Источник характеристик',n.details_source));add(info,scope);add(detail,info);
+  }
   if(!state.storageOK)add(detail,el('p','warning','Браузер не разрешил постоянное хранение отметок. Они действуют до перезагрузки.'));
   const warning=(catalog.price_discrepancies??[]).filter(x=>x.name===n.name);
   if(warning.length)add(detail,el('p','warning','Цена в источниках расходится: '+warning.map(w=>money(w.total)+' и '+money(w.sum)).join('; ')+'. Уточните в лавке.'))
@@ -199,7 +210,7 @@ function showItem(n){
 }
 function showHero(h){
   const attributes={Strength:'Сила',Agility:'Ловкость',Intelligence:'Интеллект',Universal:'Универсальный'};
-  add($('detail'),add(el('div','detail-heading'),heroSymbol(h.name),add(el('div'),el('p','kind-label','Герой · '+(attributes[h.attribute]??'')+' · '+(h.attack==='Melee'?'ближний бой':h.attack==='Ranged'?'дальний бой':'тип не указан')),el('h2','',h.name))));
+  add($('detail'),add(el('div','detail-heading'),heroSymbol(h.name,'large'),add(el('div'),el('p','kind-label','Герой · '+(attributes[h.attribute]??'')+' · '+(h.attack==='Melee'?'ближний бой':h.attack==='Ranged'?'дальний бой':'тип не указан')),el('h2','',h.name))));
   const available=h.available_relics.slice().sort();add($('detail'),heading('Реликвии в обычном пуле · '+available.length),useButtons(available),el('p','note','Это предметы, которые лавка предлагает герою самостоятельно. Остальные могут стать улучшением предмета, уже находящегося у героя.'));
   const missing=catalog.items.filter(x=>x.kind==='relic'&&!available.includes(x.name)).map(x=>x.name).sort();
   add($('detail'),heading('Остальные реликвии · '+missing.length),useButtons(missing),el('p','note','Они не входят в обычный пул. Проверяй возможность улучшения непосредственно в игре.'));
@@ -232,7 +243,7 @@ $('sort').addEventListener('change',e=>{state.sort=e.target.value;render()});
 $('unopened').addEventListener('change',e=>{state.unopened=e.target.checked;render()});
 async function load(){
   try {
-    const r=await Promise.all([fetch('data/relics.json'),fetch('data/heroes.json')]);
+    const r=await Promise.all([fetch('data/relics.json?v=2'),fetch('data/heroes.json?v=2')]);
     if(r.some(v=>!v.ok))throw Error('Каталог не загрузился');
     [catalog,heroData]=await Promise.all(r.map(v=>v.json()));
     buildIndexes();

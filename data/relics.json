@@ -17,7 +17,15 @@
       "image_url": "https://media.esports.gg/uploads/2026/12/watchers-gaze-antique-dota-2-midway-of-madness.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://esports.gg/guides/dota-2/midway-of-madness-dota-2-antiques/"
+      "image_source": "https://esports.gg/guides/dota-2/midway-of-madness-dota-2-antiques/",
+      "details_ru": [
+        "+80 к урону; +8 к броне; +8 к восстановлению здоровья.",
+        "Пассивное — Corruption: атаки уменьшают броню цели на 8 на 7 сек.",
+        "Пассивное — Soul Stealer: за убийство поражённого врага +2 урона, за помощь +1, до +35 (правила зачёта отдельных врагов проверять в игре).",
+        "Активное — Stone Gaze: окаменяет врагов в конусе 60° радиусом 800 на 4 сек.; они получают на 25% больше физического урона. Мана 75, перезарядка 45 сек."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Penta-Edged Sword",
@@ -35,24 +43,38 @@
       "image_url": "https://dotaantiques.com/images/items/penta-edged-sword.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "+87 к урону; +7 к броне; +100 к дальности ближней атаки.",
+        "Пассивное — Maiming Strike: раз в 5 сек. следующая атака критическая (185%), на 3 сек. уменьшает скорость движения цели на 40% и скорость атаки на 60."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Prince's Knife",
       "kind": "relic",
       "recipe_gold": 750,
-      "total_gold": 4700,
+      "total_gold": 4975,
       "alternatives": [
         [
           "Falcon Blade",
           "Mage Slayer"
         ]
       ],
-      "effect_ru": "Периодическое превращение цели атаки; атаки наносят дополнительный урон и снижают урон заклинаний врага.",
+      "effect_ru": "+200 к здоровью; +18% сопротивления магии; +5,5 восстановления здоровья; +4,3 восстановления маны; +26 урона. Пассивное — Hex: следующая атака раз в 10 сек. превращает поражённых врагов на 1,5 сек.; при одновременной атаке нескольких целей эффект получают все. Невосприимчивые к контролю цели вместо этого получают 200 магического урона. Пассивное — Mage Slayer: атаки на 3 сек. накладывают 35 магического и 35 физического урона в секунду и уменьшают урон заклинаниями цели на 40%.",
       "image_url": "https://dotaantiques.com/images/items/prince-s-knife.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "+200 к здоровью; +18% сопротивления магии; +5,5 восстановления здоровья; +4,3 восстановления маны; +26 урона.",
+        "Пассивное — Hex: следующая атака раз в 10 сек. превращает поражённых врагов на 1,5 сек.; при одновременной атаке нескольких целей эффект получают все. Невосприимчивые к контролю цели вместо этого получают 200 магического урона.",
+        "Пассивное — Mage Slayer: атаки на 3 сек. накладывают 35 магического и 35 физического урона в секунду и уменьшают урон заклинаниями цели на 40%."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json",
+      "price_note": "4 975 — игровая подсказка и сумма компонентов; внешний каталог DotaTrack указывает 4 700."
     },
     {
       "name": "Khanda",
@@ -65,11 +87,24 @@
           "Crystalys"
         ]
       ],
-      "effect_ru": "Дополнительный магический урон целевых способностей; возможен критический эффект.",
+      "effect_ru": "+6 ко всем атрибутам; +5,5 восстановления здоровья; +2,25 восстановления маны; +32 урона. Пассивное — Empower Spell: раз в 8 сек. следующая направленная на врага способность дополнительно наносит 150 + 60% от урона атаки владельца магического урона. Часть от атаки с вероятностью 30% критует на 200%.",
       "image_url": "https://dotaantiques.com/images/items/khanda.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "+6 ко всем атрибутам; +5,5 восстановления здоровья; +2,25 восстановления маны; +32 урона.",
+        "Пассивное — Empower Spell: раз в 8 сек. следующая направленная на врага способность дополнительно наносит 150 + 60% от урона атаки владельца магического урона. Часть от атаки с вероятностью 30% критует на 200%."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json",
+      "tooltip_verified": {
+        "date": "2026-12-31",
+        "source": "Подсказка предмета в игровом клиенте Dota 2; сверка с каталогом",
+        "base_gold": 4600,
+        "stats_ru": "Все атрибуты +6, восстановление здоровья +5,5, восстановление маны +2,25, урон +32. Empower Spell (перезарядка 8 сек.): следующая способность, направленная на врага, отдельно наносит 150 + 60% от атаки владельца магического урона; доля от атаки с вероятностью 30% становится критической (200% урона).",
+        "price_basis": "base_without_augments"
+      }
     },
     {
       "name": "Ballista",
@@ -86,7 +121,14 @@
       "image_url": "https://dotaantiques.com/images/items/ballista.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "+15 к урону; +15 ловкости; +10 силы; +10 интеллекта; +400 дальности дистанционной атаки.",
+        "Пассивное — Certain Strike: каждые 4 сек. следующая атака не промахивается, наносит 250 дополнительного магического урона; дальнобойные герои получают +350 дальности именно для усиленной атаки.",
+        "Пассивное — Siege Shot: атаки отталкивают цель на 50 (0,2 сек.) и наносят 65 магического урона."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Paladin Sword",
@@ -103,7 +145,13 @@
       "image_url": "https://dotaantiques.com/images/items/paladin-sword.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "+45 к урону; +20 к силе; +30% сопротивления замедлению; +15% усиления восстановления здоровья; +20% вампиризма атак; +10% вампиризма заклинаний.",
+        "Пассивные бонусы помогают восстанавливать здоровье при нанесении урона. Отдельной активной способности нет."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Vindicator's Axe",
@@ -117,11 +165,25 @@
           "Yasha"
         ]
       ],
-      "effect_ru": "Ускорение атак с самобезмолвием; дополнительный урон при безмолвии и броня при оглушении.",
+      "effect_ru": "+60 к урону; +30 к скорости атаки; +22% вампиризма; +20 к ловкости; +9% скорости движения. Активное — Berserk: на 6 сек. даёт +100 скорости атаки, +6%/+12% скорости движения и +15%/+30% сопротивления замедлению (дальний/ближний бой), одновременно накладывает безмолвие. Мана 25, перезарядка 16 сек. Пассивное — Vengeance: +30 урона при безмолвии; +20 брони при оглушении. Вампиризм лечит от физического урона атак.",
       "image_url": "https://dotaantiques.com/images/items/vindicator-s-axe.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "+60 к урону; +30 к скорости атаки; +22% вампиризма; +20 к ловкости; +9% скорости движения.",
+        "Активное — Berserk: на 6 сек. даёт +100 скорости атаки, +6%/+12% скорости движения и +15%/+30% сопротивления замедлению (дальний/ближний бой), одновременно накладывает безмолвие. Мана 25, перезарядка 16 сек.",
+        "Пассивное — Vengeance: +30 урона при безмолвии; +20 брони при оглушении. Вампиризм лечит от физического урона атак."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json",
+      "tooltip_verified": {
+        "date": "2026-12-31",
+        "source": "Подсказка предмета в игровом клиенте Dota 2; сверка с каталогом",
+        "base_gold": 6250,
+        "stats_ru": "Урон +60, скорость атаки +30, вампиризм +22%, ловкость +20, скорость передвижения +9%. Berserk: +100 скорости атаки, +6%/+12% скорости передвижения и +15%/+30% сопротивления замедлениям (дальний/ближний бой), накладывает на владельца безмолвие на 6 сек.; мана 25, перезарядка 16 сек., развеивается. Vengeance: +30 урона при безмолвии, +20 брони при оглушении. Lifesteal: лечение от физического урона атак владельца.",
+        "price_basis": "base_without_augments"
+      }
     },
     {
       "name": "Arcanist's Armor",
@@ -139,7 +201,15 @@
       "image_url": "https://dotaantiques.com/images/items/arcanist-s-armor.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "+250 здоровья; +5 ко всем атрибутам; +5 брони; +15 восстановления здоровья; +30% сопротивления магии.",
+        "Активное — Mega Shield: на 8 сек. даёт ближайшим союзникам барьер на 425 чистого урона и возвращает атакующему 25% получаемого урона; радиус 1200. Мана 150, перезарядка 50 сек.",
+        "Пассивное — Shield: союзникам +5 брони и +10% сопротивления магии в радиусе 1200.",
+        "Пассивное — Consecrated: после получения урона расходует все накопленные заряды на барьер 120 за заряд на 5 сек. До 3 зарядов, восстанавливается по одному каждые 4 сек. без урона. Восстановление заряда даёт +15% скорости движения на 5 сек."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Vermillion Robe",
@@ -156,7 +226,15 @@
       "image_url": "https://dotaantiques.com/images/items/vermillion-robe.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "+300 здоровья; +10 восстановления здоровья; +6 брони; +60 урона; +25% уклонения.",
+        "Активное — True Flame: на 7 сек. союзные герои и строения в радиусе 1200 блокируют каждую входящую атаку на 70 + 2% максимального здоровья владельца. Вспышка наносит врагам рядом 200 + 10% максимального здоровья владельца магического урона. Мана 75, перезарядка 30 сек.",
+        "Пассивное — Burn: 75 магического урона в секунду (иллюзии — 35), радиус 650.",
+        "Пассивное — Damage Block: 60% шанс блокировать 75/50 урона от атаки (ближний/дальний бой). Buckler Aura: +2 брони союзникам в радиусе 1200."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Minotaur Horn",
@@ -174,7 +252,13 @@
       "image_url": "https://dotaantiques.com/images/items/minotaur-horn.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "+20 силы; +25% сопротивления замедлению; +350 здоровья; +6 восстановления здоровья; +25 скорости движения.",
+        "Активное — Stampede: разбег к цели с +900 скорости движения; оглушение на 1,5 сек. Враги на пути отбрасываются и получают магический урон, равный 25% скорости движения. Иммунитет к отрицательным эффектам при разбеге и ещё 3 сек. после него. Перезарядка 16 сек."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Giant's Ring",
@@ -192,7 +276,13 @@
       "image_url": "https://dotaantiques.com/images/items/giant-s-ring.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "+40 силы; +5 восстановления здоровья.",
+        "Пассивное — Giant's Foot: размер героя увеличивается на 70%; герой проходит поверх существ, нанося врагам под собой магический урон в секунду, равный 100% силы. Радиус 100."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Trickster Cloak",
@@ -216,7 +306,13 @@
         "base_gold": 5925,
         "stats_ru": "Броня +10, скорость передвижения +35, сопротивление магии +25%, здоровье +225, мана +225. Активное: владельцу и выбранному союзнику +5,5 брони, +60 скорости атаки, +25% скорости передвижения и барьер 550 от любого урона на 7 сек.; через 0,5 сек. невидимость и дополнительно +20 скорости движения. Не прерывает поддерживаемые заклинания. Дальность 800, мана 150, перезарядка 16 сек.",
         "price_basis": "base_without_augments"
-      }
+      },
+      "details_ru": [
+        "+10 брони; +35 скорости движения; +25% сопротивления магии; +225 здоровья; +225 маны.",
+        "Активное — Glimmering Crest: владелец и выбранный союзник на 7 сек. получают +5,5 брони, +60 скорости атаки, +25% скорости движения и барьер 550 от любого урона. Через 0,5 сек. становятся невидимыми и получают ещё +20 скорости движения, пока невидимы. Не прерывает поддерживаемые заклинания. Дальность 800, мана 150, перезарядка 16 сек."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Elven Tunic",
@@ -234,7 +330,13 @@
       "image_url": "https://dotaantiques.com/images/items/elven-tunic.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "+6 брони; +30 скорости движения; +30% уклонения; +60 скорости атаки.",
+        "Пассивные бонусы: предмет повышает физическую выживаемость и частоту атак. Активной способности нет."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Spell Prism",
@@ -251,7 +353,13 @@
       "image_url": "https://dotaantiques.com/images/items/spell-prism.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "+15 ко всем атрибутам; +8 восстановления здоровья; +4 восстановления маны; +20% сокращения перезарядок.",
+        "Пассивное — Cooldown Reduction: уменьшает время перезарядки способностей и предметов; сочетается с Octarine Core."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Havoc Hammer",
@@ -269,7 +377,13 @@
       "image_url": "https://dotaantiques.com/images/items/havoc-hammer.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "+35 урона; +35 силы; +60 к области действия.",
+        "Активное — Havoc: притягивает врагов в радиусе 400, на 3 сек. замедляет их на 55% и наносит магический урон 195 + 1,65 × сила владельца. Перезарядка 10 сек."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Devil's Will",
@@ -292,7 +406,14 @@
         "base_gold": 8500,
         "stats_ru": "Дальность заклинаний +210, все атрибуты +11, здоровье +250, мана +475. Energy Burst: 900 магического урона, дальность 640, мана 220, перезарядка 12 сек. Profane Power: если капитан погибает в течение 3 сек. после применения, прогрессирует усиление; каждый уровень +100 урона и +30 дальности заклинаний. Для первого повышения нужен 1 капитан, требования растут на 1 за уровень.",
         "price_basis": "base_without_augments"
-      }
+      },
+      "details_ru": [
+        "+11 ко всем атрибутам; +250 здоровья; +475 маны; +210 дальности заклинаний.",
+        "Активное — Energy Burst: 900 магического урона врагу; дальность 640, мана 220, перезарядка 12 сек.",
+        "Пассивное — Profane Power: гибель капитана в течение 3 сек. после попадания улучшает предмет. За уровень +100 урона и +30 дальности заклинаний. Первое повышение требует 1 капитана, каждое следующее — на одного больше."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Book of the Dead",
@@ -304,11 +425,26 @@
           "Necronomicon (Level 3)"
         ]
       ],
-      "effect_ru": "Призыв двух воинов и двух лучников. Esports.gg уточняет Necronomicon 3-го уровня.",
+      "effect_ru": "+35 силы; +45 интеллекта. Активное — Greater Demonic Summoning: на 65 сек. призывает двух воинов и двух лучников. Мана 150, перезарядка 30 сек. Воин: 1600 здоровья, 134 урона, сжигание 50 маны за атаку, 800 магического урона убившему его врагу. Лучник: 1300 здоровья, 131 урона; аура +9 скорости движения в радиусе 1200; активное замедление и нормальное развеивание врага.",
       "image_url": "https://dotaantiques.com/images/items/book-of-the-dead.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "+35 силы; +45 интеллекта.",
+        "Активное — Greater Demonic Summoning: на 65 сек. призывает двух воинов и двух лучников. Мана 150, перезарядка 30 сек.",
+        "Воин: 1600 здоровья, 134 урона, сжигание 50 маны за атаку, 800 магического урона убившему его врагу.",
+        "Лучник: 1300 здоровья, 131 урона; аура +9 скорости движения в радиусе 1200; активное замедление и нормальное развеивание врага."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json",
+      "tooltip_verified": {
+        "date": "2026-12-31",
+        "source": "Подсказка предмета в игровом клиенте Dota 2; сверка с каталогом",
+        "base_gold": 6450,
+        "stats_ru": "Сила +35, интеллект +45. Greater Demonic Summoning: призывает двух подконтрольных воинов и двух лучников на 65 сек.; мана 150, перезарядка 30 сек. Воин: 1600 здоровья, 134 урона от атак, сжигает 50 маны каждой атакой, наносит 800 магического урона убившему его противнику. Лучник: 1300 здоровья, 131 урона, аура +9 дополнительной скорости передвижения союзников радиусом 1200, активная способность замедляет врага и применяет нормальное развеивание.",
+        "price_basis": "base_without_augments"
+      }
     },
     {
       "name": "Wand of the Brine",
@@ -334,7 +470,13 @@
         "base_gold": 5400,
         "stats_ru": "Интеллект +50, урон заклинаний +10%, усиление восстановления маны +20%. Brinefoam: союзный герой на 3 сек. получает неуязвимость и лечение 130 здоровья каждую секунду. Дальность 700, мана 150, перезарядка 20 сек.",
         "price_basis": "base_without_augments"
-      }
+      },
+      "details_ru": [
+        "+50 интеллекта; +10% урона от заклинаний; +20% усиления восстановления маны.",
+        "Активное — Brinefoam: помещает союзника в пузырь на 3 сек.; даёт неуязвимость и лечит по 130 здоровья каждую секунду. Дальность 700, мана 150, перезарядка 20 сек."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Timeless Relic",
@@ -351,7 +493,13 @@
       "image_url": "https://dotaantiques.com/images/items/timeless-relic.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "+225 здоровья; +35 интеллекта; +15% урона заклинаний; +15% длительности отрицательных эффектов; −5% расхода маны.",
+        "Пассивные бонусы для героев, применяющих магию и контроль; активной способности нет."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Telescope",
@@ -369,7 +517,13 @@
       "image_url": "https://dotaantiques.com/images/items/telescope.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "+325 маны; +4 восстановления маны; +20 интеллекта; +15 ловкости; +15 силы; +150 дальности заклинаний.",
+        "Пассивное — Prescient Aura: союзникам в радиусе 1200 +150 дальности заклинаний и +150 дальности атаки для дальнобойных героев."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Slippers of the Abyss",
@@ -387,7 +541,13 @@
       "image_url": "https://dotaantiques.com/images/items/slippers-of-the-abyss.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "+65 скорости движения; +50/+25 урона (ближний/дальний бой); +6 брони; +25% вампиризма; +20% уклонения.",
+        "Активное — Aqueous Rush: на 4 сек. позволяет проходить сквозь существ, даёт +110 скорости атаки и +30%/+15% скорости движения и сопротивления замедлению (ближний/дальний бой). Мана 20, перезарядка 8 сек."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Force Boots",
@@ -412,7 +572,14 @@
         "base_gold": 4800,
         "stats_ru": "Скорость передвижения +115, восстановление здоровья +30, здоровье +175, интеллект +10, мана +300, восстановление маны +2,5. Force: перемещает цель на 750 по направлению её взгляда, снимает отрицательные эффекты с союзника; дальность 750, мана 75, перезарядка 8 сек. Aether: дальность заклинаний +200.",
         "price_basis": "base_without_augments"
-      }
+      },
+      "details_ru": [
+        "+115 скорости движения; +30 восстановления здоровья; +175 здоровья; +10 интеллекта; +300 маны; +2,5 восстановления маны.",
+        "Активное — Force: толкает цель на 750 по направлению взгляда; при применении на союзника развеивает отрицательные эффекты. Дальность 750, мана 75, перезарядка 8 сек.",
+        "Пассивное — Aether: +200 дальности заклинаний и предметов."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Trident",
@@ -449,7 +616,13 @@
         "base_gold": 7000,
         "stats_ru": "Сила, ловкость, интеллект и урон +30; сопротивление эффектам +30%, сопротивление замедлению +30%, пополнение здоровья +30%, скорость атаки +30, скорость передвижения +15%, урон заклинаниями +15%, усиление восстановления маны +30%, скорость применения заклинаний +30%.",
         "price_basis": "base_without_augments"
-      }
+      },
+      "details_ru": [
+        "+30 силы, ловкости, интеллекта и урона; +30% сопротивления эффектам и замедлениям; +30% усиления восстановления здоровья; +30 скорости атаки; +15% скорости движения; +15% урона заклинаний; +30% усиления восстановления маны; +30% скорости применения заклинаний.",
+        "Все бонусы пассивные; активной способности нет."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Apex",
@@ -474,7 +647,13 @@
       "image_url": "https://dotaantiques.com/images/items/apex.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "Пассивное — Apex: +75 основного атрибута; универсальным героям вместо этого +40 каждого атрибута.",
+        "Активное — Switch Attributes: даёт +15 выбранного атрибута и +10 каждого из двух остальных. В режиме силы +175 здоровья и +3 восстановления здоровья; ловкости +6 брони и +20 скорости атаки; интеллекта +10% максимальной маны и +3 восстановления маны. Начальный режим зависит от использованного компонента."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Treads of Ermacor",
@@ -491,7 +670,13 @@
       "image_url": "https://dotaantiques.com/images/items/treads-of-ermacor.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "+70 скорости движения; +30 скорости атаки.",
+        "Активное — Switch Attribute: +30 выбранного атрибута, +12 каждого другого. Сила: +275 здоровья, +5 восстановления здоровья. Ловкость: +8 брони, +40 скорости атаки. Интеллект: +12% максимальной маны, +5 восстановления маны. Скорость от нескольких пар ботинок не суммируется."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Quickening Charm",
@@ -507,7 +692,13 @@
       "image_url": "https://dotaantiques.com/images/items/quickening-charm.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "+12% сокращения перезарядок; +7,5 восстановления здоровья; +2,75 восстановления маны.",
+        "Пассивное — Cooldown Reduction: сокращает перезарядки способностей и предметов."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Fairy's Trinket",
@@ -524,7 +715,12 @@
       "image_url": "https://dotaantiques.com/images/items/fairy-s-trinket.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "+175 здоровья; +5 интеллекта; +5% урона заклинаний; −5% расхода маны."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Enchanted Quiver",
@@ -541,7 +737,13 @@
       "image_url": "https://dotaantiques.com/images/items/enchanted-quiver.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "+16 урона атаки; +12 интеллекта; +85 дальности атаки.",
+        "Пассивное — Certain Strike: каждые 4 сек. следующая атака не промахивается и наносит 275 дополнительного магического урона; у дальнобойных героев для неё +385 дальности."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Broom Handle",
@@ -558,7 +760,12 @@
       "image_url": "https://dotaantiques.com/images/items/broom-handle.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "+50 дальности ближней атаки; +8 урона; +4 брони."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Vampire Fangs",
@@ -575,7 +782,13 @@
       "image_url": "https://dotaantiques.com/images/items/vampire-fangs.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "Вампиризм атак: 12/16/20%; вампиризм заклинаний: 8/12/16% (варианты значений в выгрузке; условие выбора уровня не подтверждено).",
+        "Пассивное восстановление здоровья при нанесении урона."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Vambrace",
@@ -600,7 +813,12 @@
       "image_url": "https://dotaantiques.com/images/items/vambrace.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "Активное — Switch Attributes: +15 выбранного атрибута и +10 остальных. Сила: +175 здоровья и +3 восстановления здоровья; ловкость: +6 брони и +20 скорости атаки; интеллект: +10% максимальной маны и +3 восстановления маны."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Pelt of the Old Wolf",
@@ -625,7 +843,12 @@
         "base_gold": 1700,
         "stats_ru": "Броня +4, скорость передвижения +25, уклонение +16%.",
         "price_basis": "base_without_augments"
-      }
+      },
+      "details_ru": [
+        "+4 брони; +25 скорости движения; +16% уклонения."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Keen Optic",
@@ -642,7 +865,12 @@
       "image_url": "https://dotaantiques.com/images/items/keen-optic.webp",
       "image_access": "verified",
       "source": "https://dotaantiques.com/antiques",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "+1,4 восстановления маны; +5 интеллекта; +85 дальности заклинаний."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Imp Claw",
@@ -660,7 +888,13 @@
       "source": "https://dotaantiques.com/antiques",
       "image_url": "https://dotaantiques.com/images/items/imp-claw.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "+45 урона.",
+        "Пассивное: раз в 5 сек. усиленная атака с критическим уроном 185%. Предмет вне обычных пулов."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Grove Bow",
@@ -678,7 +912,13 @@
       "source": "https://dotaantiques.com/antiques/grove-bow",
       "image_url": "https://dotaantiques.com/images/items/grove-bow.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "+55 скорости атаки; +75 дальности атаки; +6 ловкости; +0,7 восстановления маны.",
+        "Пассивное: атаки уменьшают сопротивление магии цели на 20% на 6 сек. Предмет вне обычных пулов."
+      ],
+      "details_scope": "Балаган безумия, выгрузка игры 7.42b; без примочек",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     }
   ],
   "regular_items": [
@@ -698,7 +938,14 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/desolator.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "урон +55.",
+        "Пассивное — Corruption: атаки уменьшают броню на 6 на 7 сек.",
+        "Пассивное — Soul Stealer: +2 урона за гибель поражённого вражеского героя (до +30); в данных также указан +1 за помощь."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Falcon Blade",
@@ -716,7 +963,12 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/falcon-blade.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "здоровье +200; восстановление маны +1,8; урон +14."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Mage Slayer",
@@ -735,7 +987,13 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/mage-slayer.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "сопротивление магии +18%; восстановление здоровья +5,5; восстановление маны +2,5; урон +12.",
+        "Пассивное — атаки на 3 сек. уменьшают урон заклинаний цели на 40%, наносят 35 физического урона в секунду."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Phylactery",
@@ -752,7 +1010,13 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/phylactery.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "все атрибуты +6; восстановление здоровья +5,5; восстановление маны +2,25.",
+        "Пассивное — Empower Spell: следующая направленная на врага способность дополнительно наносит 130 урона и замедляет на 40% на 2 сек. Перезарядка 8 сек."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Crystalys",
@@ -769,7 +1033,13 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/crystalys.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "урон +32.",
+        "Пассивное — Critical Strike: 30% шанс нанести атакой 160% урона."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Dragon Lance",
@@ -786,7 +1056,12 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/dragon-lance.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "ловкость +15; сила +10; дальность атаки (дальний бой) +130; дальность атаки (ближний бой) +25."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Sange",
@@ -803,7 +1078,12 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/sange.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "сила +16; сопротивление замедлению +25%; усиление восстановления здоровья +16%."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Yasha",
@@ -820,7 +1100,12 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/yasha.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "ловкость +16; скорость атаки +15; скорость движения +6%."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Kaya",
@@ -837,7 +1122,12 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/kaya.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "интеллект +16; урон заклинаний +6%; усиление восстановления маны +20%."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Mask of Madness",
@@ -854,7 +1144,14 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/mask-of-madness.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "урон +15; скорость атаки +10; вампиризм атак +22%.",
+        "Активное — Berserk: на 6 сек. +100 скорости атаки, +6%/+12% скорости движения и +15%/+30% сопротивления замедлению (дальний/ближний бой), −7 брони и безмолвие. Мана 25, перезарядка 16 сек.",
+        "Пассивное — Lifesteal: лечение от физического урона атак."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Consecrated Wraps",
@@ -872,7 +1169,13 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/consecrated-wraps.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "сопротивление магии +12%; все атрибуты +5; здоровье +250.",
+        "Пассивное — Hallowed: до 3 зарядов, по одному каждые 4 сек. Заряд даёт +15% скорости движения на 5 сек.; получение урона от определённых источников расходует заряды и даёт барьер 120 за заряд (до 360) на 5 сек. Условия срабатывания в событии могут отличаться."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Pipe of Insight",
@@ -890,7 +1193,14 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/pipe-of-insight.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "восстановление здоровья +14; сопротивление магии +20%.",
+        "Активное — Barrier: барьер от магического урона на 425 ближайшим союзникам на 8 сек., радиус 1200. Мана 150, перезарядка 50 сек.",
+        "Пассивное — Insight Aura: +8% сопротивления магии союзникам в радиусе 1200."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Buckler",
@@ -906,7 +1216,13 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/buckler.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "броня +2.",
+        "Пассивное — Buckler Aura: +1 к броне союзников в радиусе 1200."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Radiance",
@@ -923,7 +1239,13 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/radiance.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "урон +55; уклонение +25%.",
+        "Переключаемое — Burn: 60 магического урона в секунду вокруг владельца, у иллюзий 35; радиус 650."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Crimson Guard",
@@ -941,7 +1263,14 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/crimson-guard.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "здоровье +250; восстановление здоровья +9; броня +5.",
+        "Активное — Guard: на 7 сек. блок каждой входящей атаки союзным героям и строениям на 70 + 2% максимального здоровья владельца в радиусе 1200. Мана 75, перезарядка 40 сек.",
+        "Пассивное — Damage Block: 60% шанс заблокировать 75/50 урона (ближний/дальний бой). Buckler Aura: +2 брони союзникам в радиусе 1200."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Vanguard",
@@ -958,7 +1287,13 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/vanguard.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "здоровье +250; восстановление здоровья +4,5.",
+        "Пассивное — Damage Block: 60% шанс блокировать 50/25 урона от атаки (ближний/дальний бой)."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Solar Crest",
@@ -976,7 +1311,13 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/solar-crest.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "броня +7; скорость движения +25; мана +200; здоровье +200.",
+        "Активное — Shine: союзнику +5 брони, +60 скорости атаки, +15% скорости движения, барьер от 350 физического урона на 7 сек. При применении на себя бонусы брони и скорости вдвое слабее. Мана 100, перезарядка 16 сек."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Pavise",
@@ -994,7 +1335,13 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/pavise.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "броня +3; мана +175; здоровье +175.",
+        "Активное — Protect: барьер на 250 физического урона союзнику на 7 сек. Мана 60, перезарядка 16 сек."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Glimmer Cape",
@@ -1011,7 +1358,13 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/glimmer-cape.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "сопротивление магии +20%.",
+        "Активное — Glimmer: через 0,5 сек. невидимость, +20 скорости движения и барьер от 375 магического урона владельцу или союзнику на 5 сек.; можно применять при поддержании заклинания. Мана 125, перезарядка 15 сек."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Aether Lens",
@@ -1035,7 +1388,12 @@
         "base_gold": 2100,
         "stats_ru": "Мана +300, восстановление маны +2,5, дальность заклинаний +200. В патче 7.42 цена свитка уменьшена с 775 до 600, общая цена с 2275 до 2100; дальность снижена с 225 до 200.",
         "price_basis": "base_without_augments"
-      }
+      },
+      "details_ru": [
+        "Мана +300, восстановление маны +2,5, дальность заклинаний +200. В патче 7.42 цена свитка уменьшена с 775 до 600, общая цена с 2275 до 2100; дальность снижена с 225 до 200."
+      ],
+      "details_scope": "Балаган безумия — проверено по подсказке игрового клиента; без примочек",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Force Staff",
@@ -1052,7 +1410,13 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/force-staff.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "интеллект +10; здоровье +175.",
+        "Активное — Force: перемещает цель на 600 в направлении взгляда. Мана 150, перезарядка 19 сек."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Phase Boots",
@@ -1070,7 +1434,13 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/phase-boots.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "скорость движения (дальний бой) +45; скорость движения (ближний бой) +55; урон +15; броня +4.",
+        "Активное — Phase: +20%/+10% скорости движения (ближний/дальний бой), проход сквозь существ и быстрый поворот на 3 сек. Перезарядка 8 сек."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Power Treads",
@@ -1098,7 +1468,13 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/power-treads.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "скорость движения (дальний бой) +45; скорость движения (ближний бой) +55; выбранный атрибут +10; скорость атаки +25.",
+        "Активное — Switch Attribute: переключает +10 силы, ловкости или интеллекта. Скорость от разных пар ботинок не складывается."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Perseverance",
@@ -1115,7 +1491,12 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/perseverance.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "восстановление здоровья +5,5; восстановление маны +2,25."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Bracer",
@@ -1132,7 +1513,12 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/bracer.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "сила +5; ловкость +2; интеллект +2; восстановление здоровья +0,75; здоровье +50."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Null Talisman",
@@ -1149,7 +1535,12 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/null-talisman.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "интеллект +5; сила +2; ловкость +2; мана +60; восстановление маны +1,0."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Wraith Band",
@@ -1166,7 +1557,12 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/wraith-band.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "ловкость +5; сила +2; интеллект +2; скорость атаки +10; броня +1,75."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Kaya and Sange",
@@ -1190,7 +1586,12 @@
         "base_gold": 4000,
         "stats_ru": "Сила +16, интеллект +16, сопротивление замедлению +25%, усиление восстановления маны +25%, урон от заклинаний +10%, пополнение здоровья +20%, уменьшение расхода и потери маны +25%. В патче 7.42 цена уменьшена с 4200 до 4000; урон заклинаний с 12% до 10%, усиление восстановления маны с 30% до 25%, пополнение здоровья с 16% до 20%.",
         "price_basis": "base_without_augments"
-      }
+      },
+      "details_ru": [
+        "Сила +16, интеллект +16, сопротивление замедлению +25%, усиление восстановления маны +25%, урон от заклинаний +10%, пополнение здоровья +20%, уменьшение расхода и потери маны +25%. В патче 7.42 цена уменьшена с 4200 до 4000; урон заклинаний с 12% до 10%, усиление восстановления маны с 30% до 25%, пополнение здоровья с 16% до 20%."
+      ],
+      "details_scope": "Балаган безумия — проверено по подсказке игрового клиента; без примочек",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Sange and Yasha",
@@ -1207,7 +1608,12 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/sange-and-yasha.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "сила +16; ловкость +16; сопротивление эффектам +16%; скорость атаки +20; скорость движения +10%; усиление восстановления здоровья +20%; сопротивление замедлению +30%."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Yasha and Kaya",
@@ -1224,7 +1630,12 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/yasha-and-kaya.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "ловкость +16; интеллект +16; скорость атаки +20; усиление восстановления маны +25%; скорость движения +10%; урон заклинаний +10%; скорость применения заклинаний +25%."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Dagon (Level 1)",
@@ -1242,7 +1653,13 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/dagon-level-1.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "все атрибуты +6; здоровье +200; мана +350; дальность заклинаний +60.",
+        "Активное — Energy Burst: 400 магического урона выбранному врагу; мана 120. Улучшается свитком до 5-го уровня, после него в режиме события можно собрать Devil's Will. Время перезарядки уровня в режиме не подтверждено."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Dagon (Level 2)",
@@ -1258,7 +1675,13 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/dagon-level-2.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "все атрибуты +7; здоровье +210; мана +375; дальность заклинаний +90.",
+        "Активное — Energy Burst: 500 магического урона выбранному врагу; мана 140. Улучшается свитком до 5-го уровня, после него в режиме события можно собрать Devil's Will. Время перезарядки уровня в режиме не подтверждено."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Dagon (Level 3)",
@@ -1274,7 +1697,13 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/dagon-level-3.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "все атрибуты +8; здоровье +220; мана +400; дальность заклинаний +120.",
+        "Активное — Energy Burst: 600 магического урона выбранному врагу; мана 160. Улучшается свитком до 5-го уровня, после него в режиме события можно собрать Devil's Will. Время перезарядки уровня в режиме не подтверждено."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Dagon (Level 4)",
@@ -1290,7 +1719,13 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/dagon-level-4.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "все атрибуты +9; здоровье +230; мана +425; дальность заклинаний +150.",
+        "Активное — Energy Burst: 700 магического урона выбранному врагу; мана 180. Улучшается свитком до 5-го уровня, после него в режиме события можно собрать Devil's Will. Время перезарядки уровня в режиме не подтверждено."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Dagon (Level 5)",
@@ -1306,7 +1741,13 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/dagon-level-5.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "все атрибуты +10; здоровье +240; мана +450; дальность заклинаний +180.",
+        "Активное — Energy Burst: 800 магического урона выбранному врагу; мана 200. Улучшается свитком до 5-го уровня, после него в режиме события можно собрать Devil's Will. Время перезарядки уровня в режиме не подтверждено."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Necronomicon (Level 1)",
@@ -1323,7 +1764,15 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/necronomicon-level-1.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "+8 силы, +16 интеллекта.",
+        "Активное — Demonic Summoning: воин и лучник на 60 сек. Мана 125, перезарядка 30 сек.",
+        "Воин: 800 здоровья, 25 урона; сжигание 30 маны; 600 магического урона убившему его врагу.",
+        "Лучник: 800 здоровья, 37 урона; аура +5 скорости движения союзников в радиусе 1200."
+      ],
+      "details_scope": "Балаган безумия — параметры уровней из подсказки игрового клиента",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Necronomicon (Level 2)",
@@ -1346,7 +1795,15 @@
         "base_gold": 3950,
         "stats_ru": "Сила +14, интеллект +22 (по уровням: +8/14/20 и +16/22/28). Demonic Summoning: воин и лучник на 60 сек., мана 125, перезарядка 30 сек. Уровень 2: воин 1200 HP, 45 урона, сжигание 40 маны, 700 урона убийце; лучник 1200 HP, 57 урона, +7 скорости перемещения в ауре радиусом 1200. На 3-м уровне воин раскрывает невидимость, лучник получает развеивание положительных эффектов врага.",
         "price_basis": "base_without_augments"
-      }
+      },
+      "details_ru": [
+        "+14 силы, +22 интеллекта.",
+        "Активное — Demonic Summoning: воин и лучник на 60 сек. Мана 125, перезарядка 30 сек.",
+        "Воин: 1200 здоровья, 45 урона; сжигание 40 маны; 700 магического урона убившему его врагу.",
+        "Лучник: 1200 здоровья, 57 урона; аура +7 скорости движения союзников в радиусе 1200."
+      ],
+      "details_scope": "Балаган безумия — параметры уровней из подсказки игрового клиента",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     },
     {
       "name": "Necronomicon (Level 3)",
@@ -1362,7 +1819,16 @@
       "recipe_cost_source": "https://midwaybuilds.me/items/ (индивидуальные страницы, цены ступеней Dagon/Necronomicon — разность подтверждённых полных цен)",
       "image_url": "https://dotaantiques.com/images/items/necronomicon-level-3.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "+20 силы, +28 интеллекта.",
+        "Активное — Demonic Summoning: воин и лучник на 60 сек. Мана 125, перезарядка 30 сек.",
+        "Воин: 1600 здоровья, 65 урона; сжигание 50 маны; 800 магического урона убившему его врагу.",
+        "Лучник: 1600 здоровья, 75 урона; аура +9 скорости движения союзников в радиусе 1200.",
+        "Воин раскрывает невидимость, лучник получает способность развеивать положительные эффекты врага."
+      ],
+      "details_scope": "Балаган безумия — параметры уровней из подсказки игрового клиента",
+      "details_source": "https://github.com/stasjan11/midway-of-madness-wiki/blob/main/data.json"
     }
   ],
   "regular_sources": [
@@ -1384,7 +1850,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "published",
-      "source": "https://dotaantiques.com/items/power-treads"
+      "source": "https://dotaantiques.com/items/power-treads",
+      "details_ru": [
+        "ловкость +6."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Belt of Strength",
@@ -1395,7 +1866,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "published",
-      "source": "https://dotaantiques.com/items/power-treads"
+      "source": "https://dotaantiques.com/items/power-treads",
+      "details_ru": [
+        "сила +6."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Blade of Alacrity",
@@ -1406,7 +1882,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "published",
-      "source": "https://dotaantiques.com/items/yasha"
+      "source": "https://dotaantiques.com/items/yasha",
+      "details_ru": [
+        "ловкость +10."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Blades of Attack",
@@ -1417,7 +1898,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "published",
-      "source": "https://dotaantiques.com/items/crystalys"
+      "source": "https://dotaantiques.com/items/crystalys",
+      "details_ru": [
+        "урон +9."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Blitz Knuckles",
@@ -1428,7 +1914,12 @@
       "price_status": "published",
       "image_url": "https://dotaantiques.com/images/items/blitz-knuckles.webp",
       "image_access": "verified",
-      "image_source": "https://dotaantiques.com/antiques"
+      "image_source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "скорость атаки +35."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Boots of Speed",
@@ -1439,7 +1930,13 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "published",
-      "source": "https://dotaantiques.com/items/power-treads"
+      "source": "https://dotaantiques.com/items/power-treads",
+      "details_ru": [
+        "скорость движения +45.",
+        "Бонусы скорости от нескольких пар ботинок не складываются."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Broadsword",
@@ -1450,7 +1947,12 @@
       "total_gold": 1000,
       "price_source": "https://dotaantiques.com/antiques/penta-edged-sword",
       "price_status": "published",
-      "source": "https://dotaantiques.com/antiques/penta-edged-sword"
+      "source": "https://dotaantiques.com/antiques/penta-edged-sword",
+      "details_ru": [
+        "урон +15."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Chainmail",
@@ -1461,7 +1963,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "published_snapshot",
-      "source": "https://dotaantiques.com/antiques"
+      "source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "броня +4."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Chasm Stone",
@@ -1472,7 +1979,13 @@
       "total_gold": 900,
       "price_source": "https://dotaantiques.com/items/chasm-stone",
       "price_status": "published",
-      "source": "https://dotaantiques.com/items/chasm-stone"
+      "source": "https://dotaantiques.com/items/chasm-stone",
+      "details_ru": [
+        "область действия +40.",
+        "Бонус радиуса не складывается с несколькими копиями или их улучшениями."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Circlet",
@@ -1483,7 +1996,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "published",
-      "source": "https://dotaantiques.com/items/wraith-band"
+      "source": "https://dotaantiques.com/items/wraith-band",
+      "details_ru": [
+        "все атрибуты +2."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Claymore",
@@ -1494,7 +2012,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "published",
-      "source": "https://dotaantiques.com/items/crystalys"
+      "source": "https://dotaantiques.com/items/crystalys",
+      "details_ru": [
+        "урон +20."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Cloak",
@@ -1503,7 +2026,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "unknown",
-      "source": "https://dotaantiques.com/antiques"
+      "source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "сопротивление магии +18%."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Crown",
@@ -1514,7 +2042,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "published_snapshot",
-      "source": "https://dotaantiques.com/antiques"
+      "source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "все атрибуты +4."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Demon Edge",
@@ -1525,7 +2058,12 @@
       "total_gold": 2200,
       "price_source": "https://dotaantiques.com/items/demon-edge",
       "price_status": "published",
-      "source": "https://dotaantiques.com/items/demon-edge"
+      "source": "https://dotaantiques.com/items/demon-edge",
+      "details_ru": [
+        "урон +40."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Diadem",
@@ -1534,7 +2072,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "unknown",
-      "source": "https://dotaantiques.com/antiques"
+      "source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "все атрибуты +6."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Eaglesong",
@@ -1545,7 +2088,12 @@
       "total_gold": 2800,
       "price_source": "https://dotaantiques.com/items/eaglesong",
       "price_status": "published",
-      "source": "https://dotaantiques.com/items/eaglesong"
+      "source": "https://dotaantiques.com/items/eaglesong",
+      "details_ru": [
+        "ловкость +25."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Energy Booster",
@@ -1554,7 +2102,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "unknown",
-      "source": "https://dotaantiques.com/antiques"
+      "source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "мана +250."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Fluffy Hat",
@@ -1563,7 +2116,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "unknown",
-      "source": "https://dotaantiques.com/antiques"
+      "source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "здоровье +125."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Gauntlets of Strength",
@@ -1574,7 +2132,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "published",
-      "source": "https://dotaantiques.com/items/bracer"
+      "source": "https://dotaantiques.com/items/bracer",
+      "details_ru": [
+        "сила +3."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Gloves of Haste",
@@ -1585,7 +2148,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "published",
-      "source": "https://dotaantiques.com/items/power-treads"
+      "source": "https://dotaantiques.com/items/power-treads",
+      "details_ru": [
+        "скорость атаки +20."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Helm of Iron Will",
@@ -1596,7 +2164,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "published",
-      "source": "https://dotaantiques.com/items/crimson-guard"
+      "source": "https://dotaantiques.com/items/crimson-guard",
+      "details_ru": [
+        "броня +4; восстановление здоровья +4."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Hyperstone",
@@ -1614,7 +2187,12 @@
         "base_gold": 2000,
         "stats_ru": "Скорость атаки +60.",
         "price_basis": "base_without_augments"
-      }
+      },
+      "details_ru": [
+        "Скорость атаки +60."
+      ],
+      "details_scope": "Балаган безумия — проверено по подсказке игрового клиента; без примочек",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Mantle of Intelligence",
@@ -1625,7 +2203,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "published",
-      "source": "https://dotaantiques.com/items/null-talisman"
+      "source": "https://dotaantiques.com/items/null-talisman",
+      "details_ru": [
+        "интеллект +3."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Mithril Hammer",
@@ -1636,7 +2219,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "published_snapshot",
-      "source": "https://dotaantiques.com/antiques"
+      "source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "урон +24."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Morbid Mask",
@@ -1647,7 +2235,13 @@
       "total_gold": 900,
       "price_source": "https://dotaantiques.com/antiques/vampire-fangs",
       "price_status": "published",
-      "source": "https://dotaantiques.com/antiques/vampire-fangs"
+      "source": "https://dotaantiques.com/antiques/vampire-fangs",
+      "details_ru": [
+        "вампиризм атак +18%.",
+        "Пассивное — Lifesteal: восстанавливает здоровье от физического урона атак."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Mystic Staff",
@@ -1658,7 +2252,12 @@
       "total_gold": 2800,
       "price_source": "https://dotaantiques.com/items/mystic-staff",
       "price_status": "published",
-      "source": "https://dotaantiques.com/items/mystic-staff"
+      "source": "https://dotaantiques.com/items/mystic-staff",
+      "details_ru": [
+        "интеллект +25."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Ogre Axe",
@@ -1669,7 +2268,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "published",
-      "source": "https://dotaantiques.com/items/sange"
+      "source": "https://dotaantiques.com/items/sange",
+      "details_ru": [
+        "сила +10."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Orb of Blight",
@@ -1678,7 +2282,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "unknown",
-      "source": "https://dotaantiques.com/antiques"
+      "source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "Пассивное — Lesser Corruption: атаки уменьшают броню на 2 на 3 сек."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Orb of Venom",
@@ -1689,7 +2298,12 @@
       "total_gold": 350,
       "price_source": "https://dotaantiques.com/items/orb-of-venom",
       "price_status": "published",
-      "source": "https://dotaantiques.com/items/orb-of-venom"
+      "source": "https://dotaantiques.com/items/orb-of-venom",
+      "details_ru": [
+        "Пассивное — Poison Attack: яд наносит 12 магического урона в секунду на протяжении 3 сек. Перезарядка 9 сек."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Point Booster",
@@ -1700,7 +2314,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "published_snapshot",
-      "source": "https://dotaantiques.com/antiques"
+      "source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "мана +175; здоровье +175."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Quarterstaff",
@@ -1709,7 +2328,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "unknown",
-      "source": "https://dotaantiques.com/antiques"
+      "source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "скорость атаки +10; урон +10."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Quelling Blade",
@@ -1720,7 +2344,13 @@
       "total_gold": 100,
       "price_source": "https://dotaantiques.com/antiques/broom-handle",
       "price_status": "published",
-      "source": "https://dotaantiques.com/antiques/broom-handle"
+      "source": "https://dotaantiques.com/antiques/broom-handle",
+      "details_ru": [
+        "Активное — Chop Tree: уничтожает дерево, перезарядка 4 сек.",
+        "Пассивное — Quell: +8/+4 урона атаки по существам, не являющимся героями (ближний/дальний бой)."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Reaver",
@@ -1731,7 +2361,12 @@
       "total_gold": 2800,
       "price_source": "https://dotaantiques.com/items/reaver",
       "price_status": "published",
-      "source": "https://dotaantiques.com/items/reaver"
+      "source": "https://dotaantiques.com/items/reaver",
+      "details_ru": [
+        "сила +25."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Ring of Health",
@@ -1742,7 +2377,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "published",
-      "source": "https://dotaantiques.com/items/vanguard"
+      "source": "https://dotaantiques.com/items/vanguard",
+      "details_ru": [
+        "восстановление здоровья +4,5."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Ring of Protection",
@@ -1753,7 +2393,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "published",
-      "source": "https://dotaantiques.com/antiques/broom-handle"
+      "source": "https://dotaantiques.com/antiques/broom-handle",
+      "details_ru": [
+        "броня +2."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Ring of Tarrasque",
@@ -1764,7 +2409,12 @@
       "total_gold": 1700,
       "price_source": "https://dotaantiques.com/items/ring-of-tarrasque",
       "price_status": "published",
-      "source": "https://dotaantiques.com/items/ring-of-tarrasque"
+      "source": "https://dotaantiques.com/items/ring-of-tarrasque",
+      "details_ru": [
+        "восстановление здоровья +12."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Robe of the Magi",
@@ -1775,7 +2425,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "published",
-      "source": "https://dotaantiques.com/items/power-treads"
+      "source": "https://dotaantiques.com/items/power-treads",
+      "details_ru": [
+        "интеллект +6."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Sacred Relic",
@@ -1786,7 +2441,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "published",
-      "source": "https://dotaantiques.com/antiques/penta-edged-sword"
+      "source": "https://dotaantiques.com/antiques/penta-edged-sword",
+      "details_ru": [
+        "урон +55."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Sage's Mask",
@@ -1797,7 +2457,12 @@
       "total_gold": 175,
       "price_source": "https://dotaantiques.com/antiques/grove-bow",
       "price_status": "published",
-      "source": "https://dotaantiques.com/antiques/grove-bow"
+      "source": "https://dotaantiques.com/antiques/grove-bow",
+      "details_ru": [
+        "восстановление маны +0,7."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Shadow Amulet",
@@ -1806,7 +2471,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "unknown",
-      "source": "https://dotaantiques.com/antiques"
+      "source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "Активное — Fade: невидимость владельца или союзника на 3,5 сек. после задержки 1,25 сек.; скорость движения в невидимости −35%. Перезарядка 18 сек."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Shawl",
@@ -1815,7 +2485,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "unknown",
-      "source": "https://dotaantiques.com/antiques"
+      "source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "сопротивление магии +10%."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Slippers of Agility",
@@ -1826,7 +2501,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "published",
-      "source": "https://dotaantiques.com/items/wraith-band"
+      "source": "https://dotaantiques.com/items/wraith-band",
+      "details_ru": [
+        "ловкость +3."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Staff of Wizardry",
@@ -1837,7 +2517,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "published",
-      "source": "https://dotaantiques.com/items/kaya"
+      "source": "https://dotaantiques.com/items/kaya",
+      "details_ru": [
+        "интеллект +10."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Talisman of Evasion",
@@ -1848,7 +2533,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "published",
-      "source": "https://dotaantiques.com/items/radiance"
+      "source": "https://dotaantiques.com/items/radiance",
+      "details_ru": [
+        "уклонение +15%."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Ultimate Orb",
@@ -1859,7 +2549,12 @@
       "total_gold": 2800,
       "price_source": "https://dotaantiques.com/items/ultimate-orb",
       "price_status": "published",
-      "source": "https://dotaantiques.com/items/ultimate-orb"
+      "source": "https://dotaantiques.com/items/ultimate-orb",
+      "details_ru": [
+        "все атрибуты +15."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Vitality Booster",
@@ -1870,7 +2565,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "published",
-      "source": "https://dotaantiques.com/items/vanguard"
+      "source": "https://dotaantiques.com/items/vanguard",
+      "details_ru": [
+        "здоровье +250."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Void Stone",
@@ -1879,7 +2579,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "unknown",
-      "source": "https://dotaantiques.com/antiques"
+      "source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "восстановление маны +1,75."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Voodoo Mask",
@@ -1890,7 +2595,13 @@
       "total_gold": 650,
       "price_source": "https://dotaantiques.com/antiques/vampire-fangs",
       "price_status": "published",
-      "source": "https://dotaantiques.com/antiques/vampire-fangs"
+      "source": "https://dotaantiques.com/antiques/vampire-fangs",
+      "details_ru": [
+        "вампиризм заклинаний +15%.",
+        "Пассивное — Spell Lifesteal: лечит владельца на долю урона от заклинаний."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Wind Lace",
@@ -1901,7 +2612,12 @@
       "total_gold": 225,
       "price_source": "https://dotaantiques.com/items/wind-lace",
       "price_status": "published",
-      "source": "https://dotaantiques.com/items/wind-lace"
+      "source": "https://dotaantiques.com/items/wind-lace",
+      "details_ru": [
+        "скорость движения +15."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     },
     {
       "name": "Wizard Hat",
@@ -1910,7 +2626,12 @@
       "image_access": "verified",
       "image_source": "https://dotaantiques.com/antiques",
       "price_status": "unknown",
-      "source": "https://dotaantiques.com/antiques"
+      "source": "https://dotaantiques.com/antiques",
+      "details_ru": [
+        "мана +125."
+      ],
+      "details_scope": "Обычные предметы Dota 2 — справочные параметры OpenDota; в Балагане могут отличаться",
+      "details_source": "https://github.com/odota/dotaconstants/blob/master/build/items.json"
     }
   ],
   "recipe_notes": "Данные режима события, не базовой Dota 2. Полные цены и первые варианты 70 из 71 исходных сборных узлов сверены по каталогу; Buckler по отдельной странице предмета. Варианты и доплаты сверены с индивидуальными справочниками. Цены неизвестных базовых покупок не выдуманы. Две дополнительные записи не входят в обычные пулы героев. Цена доплаты Imp Claw вычислена как разница общего итога и компонентов. Описания — краткие пересказы; сверять игру.",
@@ -1918,12 +2639,6 @@
   "recipe_icon_url": "https://dotaantiques.com/images/items/recipe.webp",
   "gold_icon_url": "https://dotaantiques.com/images/gold.webp",
   "price_discrepancies": [
-    {
-      "name": "Prince's Knife",
-      "variant": 1,
-      "total": 4700,
-      "sum": 4975
-    },
     {
       "name": "Paladin Sword",
       "variant": 1,

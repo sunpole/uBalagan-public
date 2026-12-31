@@ -22,7 +22,11 @@
         "Prince's Knife",
         "Timeless Relic",
         "Khanda"
-      ]
+      ],
+      "hero_id": "arc_warden",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/arc_warden.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/arc_warden.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Axe",
@@ -42,7 +46,11 @@
         "Paladin Sword",
         "Timeless Relic",
         "Minotaur Horn"
-      ]
+      ],
+      "hero_id": "axe",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/axe.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/axe.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Bex & Bogg",
@@ -64,7 +72,11 @@
         "Paladin Sword",
         "Force Boots",
         "Timeless Relic"
-      ]
+      ],
+      "hero_id": "bex",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/bex.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/bex.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Crystal Maiden",
@@ -83,7 +95,11 @@
         "Paladin Sword",
         "Force Boots",
         "Timeless Relic"
-      ]
+      ],
+      "hero_id": "crystal_maiden",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/crystal_maiden.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/crystal_maiden.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Dark Seer",
@@ -104,7 +120,11 @@
         "Force Boots",
         "Timeless Relic",
         "Minotaur Horn"
-      ]
+      ],
+      "hero_id": "dark_seer",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/dark_seer.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/dark_seer.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Dawnbreaker",
@@ -126,7 +146,11 @@
         "Paladin Sword",
         "Timeless Relic",
         "Minotaur Horn"
-      ]
+      ],
+      "hero_id": "dawnbreaker",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/dawnbreaker.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/dawnbreaker.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Dazzle",
@@ -146,7 +170,11 @@
         "Treads of Ermacor",
         "Force Boots",
         "Timeless Relic"
-      ]
+      ],
+      "hero_id": "dazzle",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/dazzle.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/dazzle.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Gyrocopter",
@@ -165,7 +193,11 @@
         "Paladin Sword",
         "Prince's Knife",
         "Timeless Relic"
-      ]
+      ],
+      "hero_id": "gyrocopter",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/gyrocopter.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/gyrocopter.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Hoodwink",
@@ -186,7 +218,11 @@
         "Prince's Knife",
         "Timeless Relic",
         "Khanda"
-      ]
+      ],
+      "hero_id": "hoodwink",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/hoodwink.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/hoodwink.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Invoker",
@@ -205,7 +241,11 @@
         "Paladin Sword",
         "Force Boots",
         "Timeless Relic"
-      ]
+      ],
+      "hero_id": "invoker",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/invoker.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/invoker.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Keeper of the Light",
@@ -225,7 +265,11 @@
         "Paladin Sword",
         "Force Boots",
         "Timeless Relic"
-      ]
+      ],
+      "hero_id": "keeper_of_the_light",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/keeper_of_the_light.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/keeper_of_the_light.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Kez",
@@ -244,7 +288,11 @@
         "Treads of Ermacor",
         "Paladin Sword",
         "Prince's Knife"
-      ]
+      ],
+      "hero_id": "kez",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/kez.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/kez.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Kunkka",
@@ -264,7 +312,11 @@
         "Paladin Sword",
         "Timeless Relic",
         "Minotaur Horn"
-      ]
+      ],
+      "hero_id": "kunkka",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/kunkka.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/kunkka.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Largo",
@@ -286,7 +338,11 @@
         "Force Boots",
         "Timeless Relic",
         "Khanda"
-      ]
+      ],
+      "hero_id": "largo",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/largo.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/largo.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Legion Commander",
@@ -308,7 +364,11 @@
         "Havoc Hammer",
         "Paladin Sword",
         "Minotaur Horn"
-      ]
+      ],
+      "hero_id": "legion_commander",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/legion_commander.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/legion_commander.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Lina",
@@ -331,7 +391,11 @@
         "Force Boots",
         "Timeless Relic",
         "Khanda"
-      ]
+      ],
+      "hero_id": "lina",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/lina.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/lina.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Marci",
@@ -352,7 +416,11 @@
         "Paladin Sword",
         "Prince's Knife",
         "Minotaur Horn"
-      ]
+      ],
+      "hero_id": "marci",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/marci.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/marci.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Mars",
@@ -372,7 +440,11 @@
         "Paladin Sword",
         "Timeless Relic",
         "Minotaur Horn"
-      ]
+      ],
+      "hero_id": "mars",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/mars.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/mars.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Mirana",
@@ -392,7 +464,11 @@
         "Paladin Sword",
         "Force Boots",
         "Timeless Relic"
-      ]
+      ],
+      "hero_id": "mirana",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/mirana.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/mirana.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Muerta",
@@ -412,7 +488,11 @@
         "Paladin Sword",
         "Prince's Knife",
         "Timeless Relic"
-      ]
+      ],
+      "hero_id": "muerta",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/muerta.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/muerta.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Oracle",
@@ -433,7 +513,11 @@
         "Force Boots",
         "Timeless Relic",
         "Khanda"
-      ]
+      ],
+      "hero_id": "oracle",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/oracle.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/oracle.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Snapfire",
@@ -457,7 +541,11 @@
         "Paladin Sword",
         "Force Boots",
         "Timeless Relic"
-      ]
+      ],
+      "hero_id": "snapfire",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/snapfire.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/snapfire.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Sniper",
@@ -477,7 +565,11 @@
         "Paladin Sword",
         "Timeless Relic",
         "Khanda"
-      ]
+      ],
+      "hero_id": "sniper",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/sniper.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/sniper.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Spirit Breaker",
@@ -500,7 +592,11 @@
         "Prince's Knife",
         "Timeless Relic",
         "Minotaur Horn"
-      ]
+      ],
+      "hero_id": "spirit_breaker",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/spirit_breaker.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/spirit_breaker.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Techies",
@@ -521,7 +617,11 @@
         "Havoc Hammer",
         "Force Boots",
         "Timeless Relic"
-      ]
+      ],
+      "hero_id": "techies",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/techies.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/techies.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Timbersaw",
@@ -542,7 +642,11 @@
         "Force Boots",
         "Timeless Relic",
         "Minotaur Horn"
-      ]
+      ],
+      "hero_id": "shredder",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/shredder.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/shredder.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Troll Warlord",
@@ -562,7 +666,11 @@
         "Treads of Ermacor",
         "Paladin Sword",
         "Prince's Knife"
-      ]
+      ],
+      "hero_id": "troll_warlord",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/troll_warlord.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/troll_warlord.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Ursa",
@@ -581,7 +689,11 @@
         "Treads of Ermacor",
         "Paladin Sword",
         "Prince's Knife"
-      ]
+      ],
+      "hero_id": "ursa",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/ursa.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/ursa.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Venomancer",
@@ -605,7 +717,11 @@
         "Force Boots",
         "Prince's Knife",
         "Timeless Relic"
-      ]
+      ],
+      "hero_id": "venomancer",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/venomancer.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/venomancer.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Void Spirit",
@@ -626,7 +742,11 @@
         "Paladin Sword",
         "Prince's Knife",
         "Timeless Relic"
-      ]
+      ],
+      "hero_id": "void_spirit",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/void_spirit.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/void_spirit.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     },
     {
       "name": "Windranger",
@@ -645,7 +765,11 @@
         "Treads of Ermacor",
         "Paladin Sword",
         "Prince's Knife"
-      ]
+      ],
+      "hero_id": "windrunner",
+      "image_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/windrunner.png",
+      "image_fallback_url": "https://raw.githubusercontent.com/stasjan11/midway-of-madness-wiki/main/assets/heroes/windrunner.png",
+      "image_source": "https://github.com/odota/dotaconstants/blob/master/build/heroes.json"
     }
   ]
 }

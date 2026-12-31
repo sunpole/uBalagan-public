@@ -1,6 +1,6 @@
 # Рецепты Балагана безумия
 
-[Интерактивный каталог](https://sunpole.github.io/uBalagan-public/) · [Официальное событие Valve](https://www.dota2.com/cosmicchaos?l=russian) · [Источники и проверка](sources.md)
+[Интерактивный каталог](https://sunpole.github.io/uBalagan-public/) · [Официальное событие Valve](https://www.dota2.com/cosmicchaos?l=russian) · [Источники и проверка](sources.md) · [Характеристики и эффекты](item-descriptions.md)
 
 25 реликвий, 8 заготовок и 2 дополнительные записи вне обычных пулов героев. Деревья раскрыты до базовых покупок. Варианты не суммируются. Цена — без скидок; рецепт — доплата. Иконки — внешние ссылки на арт Valve.
 
@@ -33,9 +33,9 @@
 
 ### Prince's Knife
 
-Периодическое превращение цели атаки; атаки наносят дополнительный урон и снижают урон заклинаний врага.
++200 к здоровью; +18% сопротивления магии; +5,5 восстановления здоровья; +4,3 восстановления маны; +26 урона. Пассивное — Hex: следующая атака раз в 10 сек. превращает поражённых врагов на 1,5 сек.; при одновременной атаке нескольких целей эффект получают все. Невосприимчивые к контролю цели вместо этого получают 200 магического урона. Пассивное — Mage Slayer: атаки на 3 сек. накладывают 35 магического и 35 физического урона в секунду и уменьшают урон заклинаниями цели на 40%.
 
-- <img src="https://dotaantiques.com/images/items/prince-s-knife.webp" alt="Prince&#x27;s Knife" width="36" height="27" /> **Prince's Knife** — 4 700 <img src="https://dotaantiques.com/images/gold.webp" alt="золота" width="16" height="16" />
+- <img src="https://dotaantiques.com/images/items/prince-s-knife.webp" alt="Prince&#x27;s Knife" width="36" height="27" /> **Prince's Knife** — 4 975 <img src="https://dotaantiques.com/images/gold.webp" alt="золота" width="16" height="16" />
     - <img src="https://dotaantiques.com/images/items/falcon-blade.webp" alt="Falcon Blade" width="36" height="27" /> **Falcon Blade** — 1 125 <img src="https://dotaantiques.com/images/gold.webp" alt="золота" width="16" height="16" />
         - <img src="https://dotaantiques.com/images/items/blades-of-attack.webp" alt="Blades of Attack" width="36" height="27" /> **Blades of Attack** — 450 <img src="https://dotaantiques.com/images/gold.webp" alt="золота" width="16" height="16" />
         - <img src="https://dotaantiques.com/images/items/fluffy-hat.webp" alt="Fluffy Hat" width="36" height="27" /> **Fluffy Hat** — цена не подтверждена
@@ -52,7 +52,7 @@
 
 ### Khanda
 
-Дополнительный магический урон целевых способностей; возможен критический эффект.
++6 ко всем атрибутам; +5,5 восстановления здоровья; +2,25 восстановления маны; +32 урона. Пассивное — Empower Spell: раз в 8 сек. следующая направленная на врага способность дополнительно наносит 150 + 60% от урона атаки владельца магического урона. Часть от атаки с вероятностью 30% критует на 200%.
 
 - <img src="https://dotaantiques.com/images/items/khanda.webp" alt="Khanda" width="36" height="27" /> **Khanda** — 4 600 <img src="https://dotaantiques.com/images/gold.webp" alt="золота" width="16" height="16" />
     - <img src="https://dotaantiques.com/images/items/phylactery.webp" alt="Phylactery" width="36" height="27" /> **Phylactery** — 2 600 <img src="https://dotaantiques.com/images/gold.webp" alt="золота" width="16" height="16" />
@@ -98,7 +98,7 @@
 
 ### Vindicator's Axe
 
-Ускорение атак с самобезмолвием; дополнительный урон при безмолвии и броня при оглушении.
++60 к урону; +30 к скорости атаки; +22% вампиризма; +20 к ловкости; +9% скорости движения. Активное — Berserk: на 6 сек. даёт +100 скорости атаки, +6%/+12% скорости движения и +15%/+30% сопротивления замедлению (дальний/ближний бой), одновременно накладывает безмолвие. Мана 25, перезарядка 16 сек. Пассивное — Vengeance: +30 урона при безмолвии; +20 брони при оглушении. Вампиризм лечит от физического урона атак.
 
 - <img src="https://dotaantiques.com/images/items/vindicator-s-axe.webp" alt="Vindicator&#x27;s Axe" width="36" height="27" /> **Vindicator's Axe** — 6 250 <img src="https://dotaantiques.com/images/gold.webp" alt="золота" width="16" height="16" />
     - <img src="https://dotaantiques.com/images/items/mask-of-madness.webp" alt="Mask of Madness" width="36" height="27" /> **Mask of Madness** — 1 800 <img src="https://dotaantiques.com/images/gold.webp" alt="золота" width="16" height="16" />
@@ -251,7 +251,7 @@
 
 ### Book of the Dead
 
-Призыв двух воинов и двух лучников. Esports.gg уточняет Necronomicon 3-го уровня.
++35 силы; +45 интеллекта. Активное — Greater Demonic Summoning: на 65 сек. призывает двух воинов и двух лучников. Мана 150, перезарядка 30 сек. Воин: 1600 здоровья, 134 урона, сжигание 50 маны за атаку, 800 магического урона убившему его врагу. Лучник: 1300 здоровья, 131 урона; аура +9 скорости движения в радиусе 1200; активное замедление и нормальное развеивание врага.
 
 - <img src="https://dotaantiques.com/images/items/book-of-the-dead.webp" alt="Book of the Dead" width="36" height="27" /> **Book of the Dead** — 6 450 <img src="https://dotaantiques.com/images/gold.webp" alt="золота" width="16" height="16" />
     - <img src="https://dotaantiques.com/images/items/necronomicon-level-3.webp" alt="Necronomicon (Level 3)" width="36" height="27" /> **Necronomicon (Level 3)** — 5 200 <img src="https://dotaantiques.com/images/gold.webp" alt="золота" width="16" height="16" />
@@ -684,7 +684,6 @@
 
 | Предмет | Вариант | Указанная цена | Сумма компонентов |
 |---|---:|---:|---:|
-| Prince's Knife | 1 | 4700 | 4975 |
 | Paladin Sword | 1 | 4950 | 4850 |
 | Telescope | 1 | 5675 | 5500 |
 | Slippers of the Abyss | 1 | 5800 | 5700 |

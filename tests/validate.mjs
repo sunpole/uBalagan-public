@@ -11,6 +11,8 @@ assert.equal(d.items.filter(x=>x.kind==='extra').length,2);
 assert.equal(d.regular_items.length,38);
 assert.equal(d.base_items.length,50);
 assert.equal(h.heroes.length,31);
+for(const x of h.heroes){assert.match(x.image_url,/^https:\/\/cdn\.cloudflare\.steamstatic\.com\/apps\/dota2\/images\/dota_react\/heroes\/[a-z_]+\.png$/);assert.match(x.image_fallback_url,/^https:\/\//);assert(x.hero_id);}
+for(const x of list){assert(x.details_ru?.length,x.name+' description');assert(x.details_ru.every(s=>typeof s==='string'&&s.length>0));assert(x.details_scope);assert.match(x.details_source,/^https:\/\//);}
 assert.equal(new Set(h.heroes.map(x=>x.name)).size,31);
 assert.equal(h.heroes.reduce((s,x)=>s+x.available_relics.length,0),395);
 for(const x of h.heroes)for(const n of x.available_relics)assert.equal(map.get(n)?.kind,'relic',n);

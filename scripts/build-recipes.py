@@ -28,7 +28,7 @@ def tree(name, level=0, stack=()):
     return lines
 
 out = ["# Рецепты Балагана безумия", "",
-    "[Интерактивный каталог](https://sunpole.github.io/uBalagan-public/) · [Официальное событие Valve](https://www.dota2.com/cosmicchaos?l=russian) · [Источники и проверка](sources.md)", "",
+    "[Интерактивный каталог](https://sunpole.github.io/uBalagan-public/) · [Официальное событие Valve](https://www.dota2.com/cosmicchaos?l=russian) · [Источники и проверка](sources.md) · [Характеристики и эффекты](item-descriptions.md)", "",
     "25 реликвий, 8 заготовок и 2 дополнительные записи вне обычных пулов героев. Деревья раскрыты до базовых покупок. Варианты не суммируются. Цена — без скидок; рецепт — доплата. Иконки — внешние ссылки на арт Valve.", ""]
 for kind, label in (("relic","Реликвии"),("component","Заготовки"),("extra","Дополнительные предметы (вне обычных пулов)")):
     out += ["## "+label, ""]
