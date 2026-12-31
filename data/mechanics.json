@@ -1,0 +1,2053 @@
+{
+  "mode": {
+    "title": "The Midway of Madness",
+    "titleRu": "Балаган безумия",
+    "players": 4,
+    "lives": 2,
+    "respawnTime": 6,
+    "lifePrice": 500,
+    "lifeMaxPrice": 800,
+    "starThresholds": [
+      30,
+      60,
+      90
+    ],
+    "shopSlots": 3,
+    "rerollStart": 75,
+    "rerollBossStep": 75,
+    "rerollStep": 15,
+    "rerollQuadratic": 5,
+    "discountPct": 20,
+    "shopWeights": {
+      "antique": 0.1,
+      "upgradeItem": 12,
+      "notAffordable": 0.04,
+      "notAffordableReroll": 0.2,
+      "alreadySeen": 0.5,
+      "skippedAffordable": 0.05,
+      "lowCostUpgraded": 0.02,
+      "maxRelicOffers": 0,
+      "ltoCount": 1,
+      "ltoSouvenirChancePct": 40,
+      "ltoShardChancePct": 20,
+      "ltoTypeWeights": {
+        "Item": 63,
+        "Souvenir": 13,
+        "AugmentUpgrader": 5,
+        "AugmentCleanser": 5,
+        "Shard": 15
+      },
+      "baseLegendaryAffixChance": 0.01,
+      "escalatingLegendaryAffixChance": 0.002,
+      "rareAffixChance": 0.08,
+      "uncommonAffixChance": 0.3
+    },
+    "souvenirTimer": 30,
+    "maxEnemies": 100,
+    "startingHealthLossPerDeath": 30,
+    "maxHealthLossFromDeaths": 90,
+    "ascensionDamagePct": 6,
+    "ascensionHealthPct": 9,
+    "ticketsPerStar": 1,
+    "ticketsFirstForm": 16,
+    "ticketsSecondForm": 16,
+    "ticketsAscensionUnlock": 100,
+    "ticketsAscensionBonusPct": 10,
+    "crateChickenChanceInN": 125,
+    "crateChickenDuration": 20,
+    "crateCountDefault": 4,
+    "crateRespawnDefault": 12,
+    "optionalObjectiveSpawnDelay": 15,
+    "hiddenRoundMinAscension": 5,
+    "hiddenRoundChancePct": 25,
+    "rounds": [
+      {
+        "n": 1,
+        "name": "Раунд 1 — 1",
+        "encounters": [
+          "Вооружённая клоунада",
+          "Проблемы с пузырьками",
+          "Нечто за пределами шатра"
+        ],
+        "xp": 760,
+        "gold": 800,
+        "shopMax": 1000,
+        "chickenGold": 500,
+        "boss": false,
+        "noRewards": false,
+        "secret": false
+      },
+      {
+        "n": 2,
+        "name": "Раунд 1 — 2",
+        "encounters": [
+          "Прожарка",
+          "Глушители-лягушители",
+          "Затерянные души"
+        ],
+        "xp": 1000,
+        "gold": 1100,
+        "shopMax": 2000,
+        "chickenGold": 750,
+        "boss": false,
+        "noRewards": false,
+        "secret": false
+      },
+      {
+        "n": 3,
+        "name": "Раунд 1 — 3",
+        "encounters": [
+          "Массовая истерия",
+          "Фокус-квакус",
+          "Пронзительный перформанс",
+          "Вселенский сад"
+        ],
+        "xp": 1600,
+        "gold": 1500,
+        "shopMax": 3000,
+        "chickenGold": 1050,
+        "boss": false,
+        "noRewards": false,
+        "secret": false
+      },
+      {
+        "n": 4,
+        "name": "Раунд 1: финал",
+        "encounters": [
+          "Спасайте душу",
+          "Бросатель якорей",
+          "Демоны внутри"
+        ],
+        "xp": 2100,
+        "gold": 2000,
+        "shopMax": 3000,
+        "chickenGold": 1300,
+        "boss": true,
+        "noRewards": false,
+        "secret": false
+      },
+      {
+        "n": 5,
+        "name": "Сайдшоу 1",
+        "encounters": [
+          "Одноколёсное дерби",
+          "Поиск баланса",
+          "Катание на мяче"
+        ],
+        "xp": 0,
+        "gold": 0,
+        "shopMax": 4000,
+        "chickenGold": 0,
+        "boss": false,
+        "noRewards": false,
+        "secret": false
+      },
+      {
+        "n": 6,
+        "name": "Раунд 2 — 1",
+        "encounters": [
+          "Раз макака, два макака",
+          "Потрясные прыгуны",
+          "Умножение ужаса"
+        ],
+        "xp": 2200,
+        "gold": 2000,
+        "shopMax": 6000,
+        "chickenGold": 1850,
+        "boss": false,
+        "noRewards": false,
+        "secret": false
+      },
+      {
+        "n": 7,
+        "name": "Раунд 2 — 2",
+        "encounters": [
+          "Смерть от мучного",
+          "Шарнирные шелкопряды",
+          "Плюхиши"
+        ],
+        "xp": 2600,
+        "gold": 2250,
+        "shopMax": 10000,
+        "chickenGold": 2100,
+        "boss": false,
+        "noRewards": false,
+        "secret": false
+      },
+      {
+        "n": 8,
+        "name": "Раунд 2 — 3",
+        "encounters": [
+          "Колкие шутки",
+          "Тёмные жабряды",
+          "Катитесь, кости"
+        ],
+        "xp": 3000,
+        "gold": 2500,
+        "shopMax": 10000,
+        "chickenGold": 2400,
+        "boss": false,
+        "noRewards": false,
+        "secret": false
+      },
+      {
+        "n": 9,
+        "name": "Раунд 2: финал",
+        "encounters": [
+          "Снежки со смертью",
+          "Заводной задира",
+          "Жидкий металл"
+        ],
+        "xp": 3400,
+        "gold": 3000,
+        "shopMax": 10000,
+        "chickenGold": 2650,
+        "boss": true,
+        "noRewards": false,
+        "secret": false
+      },
+      {
+        "n": 10,
+        "name": "Сайдшоу 2",
+        "encounters": [
+          "Цирковое побоище",
+          "Геройский залп",
+          "Игра в ящики"
+        ],
+        "xp": 0,
+        "gold": 0,
+        "shopMax": 10000,
+        "chickenGold": 0,
+        "boss": false,
+        "noRewards": false,
+        "secret": false
+      },
+      {
+        "n": 11,
+        "name": "Раунд 3 — 1",
+        "encounters": [
+          "Замогильный хохот",
+          "Львиная доля",
+          "Прудовое побоище"
+        ],
+        "xp": 5600,
+        "gold": 3000,
+        "shopMax": 10000,
+        "chickenGold": 3200,
+        "boss": false,
+        "noRewards": false,
+        "secret": false
+      },
+      {
+        "n": 12,
+        "name": "Раунд 3 — 2",
+        "encounters": [
+          "Клоунский кавардак",
+          "Убийцы времени",
+          "Тюремный попрыг"
+        ],
+        "xp": 6500,
+        "gold": 3500,
+        "shopMax": 10000,
+        "chickenGold": 3450,
+        "boss": false,
+        "noRewards": false,
+        "secret": false
+      },
+      {
+        "n": 13,
+        "name": "Раунд 3 — 3",
+        "encounters": [
+          "Бойня в балагане"
+        ],
+        "xp": 7500,
+        "gold": 4000,
+        "shopMax": 10000,
+        "chickenGold": 3750,
+        "boss": false,
+        "noRewards": false,
+        "secret": false
+      },
+      {
+        "n": 14,
+        "name": "Финал шоу",
+        "encounters": [
+          "Король кукол"
+        ],
+        "xp": 0,
+        "gold": 0,
+        "shopMax": 10000,
+        "chickenGold": 4000,
+        "boss": false,
+        "noRewards": true,
+        "secret": false
+      },
+      {
+        "n": 15,
+        "name": "Выход на бис",
+        "encounters": [
+          "Выход на бис"
+        ],
+        "xp": 0,
+        "gold": 0,
+        "shopMax": 0,
+        "chickenGold": 0,
+        "boss": false,
+        "noRewards": true,
+        "secret": false
+      },
+      {
+        "n": 16,
+        "name": "The Apex Mage",
+        "encounters": [
+          "Высший маг"
+        ],
+        "xp": 0,
+        "gold": 0,
+        "shopMax": 0,
+        "chickenGold": 0,
+        "boss": false,
+        "noRewards": true,
+        "secret": true
+      }
+    ],
+    "difficulties": [
+      {
+        "level": 1,
+        "name": "Клоун",
+        "damageBonusPct": 0,
+        "healthBonusPct": 0
+      },
+      {
+        "level": 2,
+        "name": "Остряк",
+        "damageBonusPct": 6,
+        "healthBonusPct": 9
+      },
+      {
+        "level": 3,
+        "name": "Шут",
+        "damageBonusPct": 12,
+        "healthBonusPct": 18
+      },
+      {
+        "level": 4,
+        "name": "Арлекин",
+        "damageBonusPct": 18,
+        "healthBonusPct": 27
+      },
+      {
+        "level": 5,
+        "name": "Король кукол",
+        "damageBonusPct": 24,
+        "healthBonusPct": 36
+      },
+      {
+        "level": 6,
+        "name": "Безумие",
+        "damageBonusPct": 30,
+        "healthBonusPct": 45
+      }
+    ],
+    "optionalObjectives": [
+      {
+        "key": "capture_point",
+        "name": "Защита (Defend)",
+        "linear": true,
+        "chanceIfEligible": 33.3
+      },
+      {
+        "key": "escort",
+        "name": "Сопровождение (Escort)",
+        "linear": false,
+        "chanceIfEligible": 33.3
+      },
+      {
+        "key": "rescue",
+        "name": "Спасение (Rescue)",
+        "linear": true,
+        "chanceIfEligible": 33.3
+      },
+      {
+        "key": "retrieval",
+        "name": "Доставка (Retrieval)",
+        "linear": false,
+        "chanceIfEligible": 33.3
+      },
+      {
+        "key": "channel",
+        "name": "Захват аванпостов (Channel)",
+        "linear": true,
+        "chanceIfEligible": 33.3
+      },
+      {
+        "key": "press",
+        "name": "Кнопки (Press)",
+        "linear": false,
+        "chanceIfEligible": 33.3
+      }
+    ]
+  },
+  "blessings": {
+    "edges": [
+      {
+        "a": "starting_gold_1",
+        "b": "shop_reroll_cost_1",
+        "color": [
+          218,
+          165,
+          32
+        ]
+      },
+      {
+        "a": "shop_reroll_cost_1",
+        "b": "starting_gold_2",
+        "color": [
+          218,
+          165,
+          32
+        ]
+      },
+      {
+        "a": "starting_gold_2",
+        "b": "lto_slot_1",
+        "color": [
+          218,
+          165,
+          32
+        ]
+      },
+      {
+        "a": "lto_slot_1",
+        "b": "free_reroll_2",
+        "color": [
+          218,
+          165,
+          32
+        ]
+      },
+      {
+        "a": "free_reroll_2",
+        "b": "starting_gold_3",
+        "color": [
+          218,
+          165,
+          32
+        ]
+      },
+      {
+        "a": "starting_gold_3",
+        "b": "free_reroll_3",
+        "color": [
+          218,
+          165,
+          32
+        ]
+      },
+      {
+        "a": "free_reroll_3",
+        "b": "shop_slot_1",
+        "color": [
+          218,
+          165,
+          32
+        ]
+      },
+      {
+        "a": "health_per_level_1",
+        "b": "mana_per_level_1",
+        "color": [
+          50,
+          205,
+          50
+        ]
+      },
+      {
+        "a": "mana_per_level_1",
+        "b": "potion_recovery_1",
+        "color": [
+          50,
+          205,
+          50
+        ]
+      },
+      {
+        "a": "potion_recovery_1",
+        "b": "starting_life_1",
+        "color": [
+          50,
+          205,
+          50
+        ]
+      },
+      {
+        "a": "starting_life_1",
+        "b": "potion_recovery_2",
+        "color": [
+          50,
+          205,
+          50
+        ]
+      },
+      {
+        "a": "potion_recovery_2",
+        "b": "mana_per_level_2",
+        "color": [
+          50,
+          205,
+          50
+        ]
+      },
+      {
+        "a": "mana_per_level_2",
+        "b": "health_per_level_2",
+        "color": [
+          50,
+          205,
+          50
+        ]
+      },
+      {
+        "a": "health_per_level_2",
+        "b": "max_life_1",
+        "color": [
+          50,
+          205,
+          50
+        ]
+      },
+      {
+        "a": "primary_stat_1",
+        "b": "primary_stat_2",
+        "color": [
+          255,
+          140,
+          0
+        ]
+      },
+      {
+        "a": "primary_stat_2",
+        "b": "all_stat_1",
+        "color": [
+          255,
+          140,
+          0
+        ]
+      },
+      {
+        "a": "all_stat_1",
+        "b": "starting_augment_1",
+        "color": [
+          255,
+          140,
+          0
+        ]
+      },
+      {
+        "a": "starting_augment_1",
+        "b": "primary_stat_3",
+        "color": [
+          255,
+          140,
+          0
+        ]
+      },
+      {
+        "a": "primary_stat_3",
+        "b": "starting_augment_2",
+        "color": [
+          255,
+          140,
+          0
+        ]
+      },
+      {
+        "a": "starting_augment_2",
+        "b": "all_stat_2",
+        "color": [
+          255,
+          140,
+          0
+        ]
+      },
+      {
+        "a": "all_stat_2",
+        "b": "starting_augment_3",
+        "color": [
+          255,
+          140,
+          0
+        ]
+      },
+      {
+        "a": "discount_amount_1",
+        "b": "augment_cost_1",
+        "color": [
+          100,
+          149,
+          237
+        ]
+      },
+      {
+        "a": "augment_cost_1",
+        "b": "discount_amount_2",
+        "color": [
+          100,
+          149,
+          237
+        ]
+      },
+      {
+        "a": "discount_amount_2",
+        "b": "life_cost_1",
+        "color": [
+          100,
+          149,
+          237
+        ]
+      },
+      {
+        "a": "life_cost_1",
+        "b": "augment_cost_2",
+        "color": [
+          100,
+          149,
+          237
+        ]
+      },
+      {
+        "a": "augment_cost_2",
+        "b": "discount_amount_3",
+        "color": [
+          100,
+          149,
+          237
+        ]
+      },
+      {
+        "a": "discount_amount_3",
+        "b": "augment_cost_3",
+        "color": [
+          100,
+          149,
+          237
+        ]
+      },
+      {
+        "a": "augment_cost_3",
+        "b": "discount_item_1",
+        "color": [
+          100,
+          149,
+          237
+        ]
+      },
+      {
+        "a": "luck_1",
+        "b": "luck_2",
+        "color": [
+          0,
+          206,
+          209
+        ]
+      },
+      {
+        "a": "luck_2",
+        "b": "luck_3",
+        "color": [
+          0,
+          206,
+          209
+        ]
+      },
+      {
+        "a": "luck_3",
+        "b": "legendary_augment_chance_1",
+        "color": [
+          0,
+          206,
+          209
+        ]
+      },
+      {
+        "a": "legendary_augment_chance_1",
+        "b": "luck_4",
+        "color": [
+          0,
+          206,
+          209
+        ]
+      },
+      {
+        "a": "luck_4",
+        "b": "luck_5",
+        "color": [
+          0,
+          206,
+          209
+        ]
+      },
+      {
+        "a": "luck_5",
+        "b": "luck_6",
+        "color": [
+          0,
+          206,
+          209
+        ]
+      },
+      {
+        "a": "luck_6",
+        "b": "augment_frequency_1",
+        "color": [
+          0,
+          206,
+          209
+        ]
+      },
+      {
+        "a": "magic_resistance_1",
+        "b": "movement_speed_1",
+        "color": [
+          192,
+          192,
+          192
+        ]
+      },
+      {
+        "a": "movement_speed_1",
+        "b": "armor_1",
+        "color": [
+          192,
+          192,
+          192
+        ]
+      },
+      {
+        "a": "armor_1",
+        "b": "evasion_1",
+        "color": [
+          192,
+          192,
+          192
+        ]
+      },
+      {
+        "a": "evasion_1",
+        "b": "movement_speed_2",
+        "color": [
+          192,
+          192,
+          192
+        ]
+      },
+      {
+        "a": "movement_speed_2",
+        "b": "magic_resistance_2",
+        "color": [
+          192,
+          192,
+          192
+        ]
+      },
+      {
+        "a": "magic_resistance_2",
+        "b": "movement_speed_3",
+        "color": [
+          192,
+          192,
+          192
+        ]
+      },
+      {
+        "a": "movement_speed_3",
+        "b": "movement_speed_pct_1",
+        "color": [
+          192,
+          192,
+          192
+        ]
+      },
+      {
+        "a": "attack_damage_1",
+        "b": "attack_speed_1",
+        "color": [
+          220,
+          20,
+          60
+        ]
+      },
+      {
+        "a": "attack_speed_1",
+        "b": "attack_damage_2",
+        "color": [
+          220,
+          20,
+          60
+        ]
+      },
+      {
+        "a": "attack_damage_2",
+        "b": "attack_range_1",
+        "color": [
+          220,
+          20,
+          60
+        ]
+      },
+      {
+        "a": "attack_range_1",
+        "b": "attack_speed_2",
+        "color": [
+          220,
+          20,
+          60
+        ]
+      },
+      {
+        "a": "attack_speed_2",
+        "b": "attack_damage_3",
+        "color": [
+          220,
+          20,
+          60
+        ]
+      },
+      {
+        "a": "attack_damage_3",
+        "b": "attack_speed_pct_1",
+        "color": [
+          220,
+          20,
+          60
+        ]
+      },
+      {
+        "a": "attack_speed_pct_1",
+        "b": "lifesteal_1",
+        "color": [
+          220,
+          20,
+          60
+        ]
+      },
+      {
+        "a": "cast_range_1",
+        "b": "spell_amp_1",
+        "color": [
+          186,
+          85,
+          211
+        ]
+      },
+      {
+        "a": "spell_amp_1",
+        "b": "cast_range_2",
+        "color": [
+          186,
+          85,
+          211
+        ]
+      },
+      {
+        "a": "cast_range_2",
+        "b": "cooldown_1",
+        "color": [
+          186,
+          85,
+          211
+        ]
+      },
+      {
+        "a": "cooldown_1",
+        "b": "spell_amp_2",
+        "color": [
+          186,
+          85,
+          211
+        ]
+      },
+      {
+        "a": "spell_amp_2",
+        "b": "aoe_bonus_1",
+        "color": [
+          186,
+          85,
+          211
+        ]
+      },
+      {
+        "a": "aoe_bonus_1",
+        "b": "spell_amp_3",
+        "color": [
+          186,
+          85,
+          211
+        ]
+      },
+      {
+        "a": "spell_amp_3",
+        "b": "spell_lifesteal_1",
+        "color": [
+          186,
+          85,
+          211
+        ]
+      }
+    ],
+    "heroUnlocks": [
+      {
+        "hero": "kez",
+        "cost": 100,
+        "chapter2": false
+      },
+      {
+        "hero": "muerta",
+        "cost": 100,
+        "chapter2": false
+      },
+      {
+        "hero": "mirana",
+        "cost": 100,
+        "chapter2": false
+      },
+      {
+        "hero": "troll_warlord",
+        "cost": 100,
+        "chapter2": false
+      },
+      {
+        "hero": "snapfire",
+        "cost": 100,
+        "chapter2": false
+      },
+      {
+        "hero": "techies",
+        "cost": 100,
+        "chapter2": false
+      },
+      {
+        "hero": "venomancer",
+        "cost": 100,
+        "chapter2": false
+      },
+      {
+        "hero": "invoker",
+        "cost": 100,
+        "chapter2": true
+      },
+      {
+        "hero": "marci",
+        "cost": 100,
+        "chapter2": false
+      },
+      {
+        "hero": "sniper",
+        "cost": 100,
+        "chapter2": false
+      },
+      {
+        "hero": "void_spirit",
+        "cost": 100,
+        "chapter2": false
+      },
+      {
+        "hero": "axe",
+        "cost": 100,
+        "chapter2": false
+      },
+      {
+        "hero": "largo",
+        "cost": 100,
+        "chapter2": false
+      },
+      {
+        "hero": "ursa",
+        "cost": 100,
+        "chapter2": true
+      },
+      {
+        "hero": "dazzle",
+        "cost": 100,
+        "chapter2": true
+      },
+      {
+        "hero": "spirit_breaker",
+        "cost": 100,
+        "chapter2": true
+      },
+      {
+        "hero": "arc_warden",
+        "cost": 100,
+        "chapter2": true
+      },
+      {
+        "hero": "oracle",
+        "cost": 100,
+        "chapter2": true
+      },
+      {
+        "hero": "keeper_of_the_light",
+        "cost": 100,
+        "chapter2": true
+      },
+      {
+        "hero": "windrunner",
+        "cost": 100,
+        "chapter2": true
+      },
+      {
+        "hero": "mars",
+        "cost": 100,
+        "chapter2": true
+      },
+      {
+        "hero": "dawnbreaker",
+        "cost": 100,
+        "chapter2": true
+      },
+      {
+        "hero": "bex",
+        "cost": 0,
+        "chapter2": false
+      }
+    ],
+    "startHeroes": [
+      "dark_seer",
+      "legion_commander",
+      "shredder",
+      "kunkka",
+      "lina",
+      "crystal_maiden",
+      "gyrocopter",
+      "hoodwink"
+    ],
+    "levelCost": {
+      "base": 20,
+      "perLevel": 2,
+      "partyBonusPct": 5
+    },
+    "maxLevel": 80,
+    "totalNodeCost": 146,
+    "cogsToMaxLevel": 7920,
+    "cogsForAllNodes": 24090,
+    "nodes": [
+      {
+        "key": "starting_gold_1",
+        "id": 7,
+        "type": "bonus_starting_gold",
+        "name": "Стартовое золото",
+        "cost": 1,
+        "value": 25,
+        "start": true,
+        "category": "Лавка"
+      },
+      {
+        "key": "shop_reroll_cost_1",
+        "id": 11,
+        "type": "shop_reroll_cost",
+        "name": "Замены дешевле",
+        "cost": 1,
+        "value": 5,
+        "start": false,
+        "category": "Лавка"
+      },
+      {
+        "key": "starting_gold_2",
+        "id": 8,
+        "type": "bonus_starting_gold",
+        "name": "Стартовое золото",
+        "cost": 1,
+        "value": 25,
+        "start": false,
+        "category": "Лавка"
+      },
+      {
+        "key": "lto_slot_1",
+        "id": 23,
+        "type": "limited_time_offer_slot",
+        "name": "Ограниченное предложение",
+        "cost": 3,
+        "value": 1,
+        "start": false,
+        "category": "Лавка"
+      },
+      {
+        "key": "free_reroll_2",
+        "id": 12,
+        "type": "shop_free_reroll",
+        "name": "Бесплатная замена",
+        "cost": 2,
+        "value": 1,
+        "start": false,
+        "category": "Лавка"
+      },
+      {
+        "key": "starting_gold_3",
+        "id": 9,
+        "type": "bonus_starting_gold",
+        "name": "Стартовое золото",
+        "cost": 2,
+        "value": 50,
+        "start": false,
+        "category": "Лавка"
+      },
+      {
+        "key": "free_reroll_3",
+        "id": 111,
+        "type": "shop_free_reroll",
+        "name": "Бесплатная замена",
+        "cost": 2,
+        "value": 1,
+        "start": false,
+        "category": "Лавка"
+      },
+      {
+        "key": "shop_slot_1",
+        "id": 22,
+        "type": "shop_item_slot",
+        "name": "Ячейка в лавке",
+        "cost": 6,
+        "value": 1,
+        "start": false,
+        "category": "Лавка"
+      },
+      {
+        "key": "health_per_level_1",
+        "id": 29,
+        "type": "max_health_per_level",
+        "name": "Жизненная сила",
+        "cost": 1,
+        "value": 3,
+        "start": true,
+        "category": "Ресурсы"
+      },
+      {
+        "key": "mana_per_level_1",
+        "id": 32,
+        "type": "max_mana_per_level",
+        "name": "Энергия",
+        "cost": 1,
+        "value": 3,
+        "start": false,
+        "category": "Ресурсы"
+      },
+      {
+        "key": "potion_recovery_1",
+        "id": 34,
+        "type": "potion_effectiveness",
+        "name": "Заряженные зелья",
+        "cost": 1,
+        "value": 5,
+        "start": false,
+        "category": "Ресурсы"
+      },
+      {
+        "key": "starting_life_1",
+        "id": 41,
+        "type": "starting_life",
+        "name": "Дополнительная жизнь",
+        "cost": 3,
+        "value": 1,
+        "start": false,
+        "category": "Ресурсы"
+      },
+      {
+        "key": "potion_recovery_2",
+        "id": 35,
+        "type": "potion_effectiveness",
+        "name": "Заряженные зелья",
+        "cost": 2,
+        "value": 10,
+        "start": false,
+        "category": "Ресурсы"
+      },
+      {
+        "key": "mana_per_level_2",
+        "id": 33,
+        "type": "max_mana_per_level",
+        "name": "Энергия",
+        "cost": 2,
+        "value": 6,
+        "start": false,
+        "category": "Ресурсы"
+      },
+      {
+        "key": "health_per_level_2",
+        "id": 30,
+        "type": "max_health_per_level",
+        "name": "Жизненная сила",
+        "cost": 2,
+        "value": 6,
+        "start": false,
+        "category": "Ресурсы"
+      },
+      {
+        "key": "max_life_1",
+        "id": 46,
+        "type": "max_life_starting_life",
+        "name": "Повышенный запас жизней",
+        "cost": 6,
+        "value": 1,
+        "start": false,
+        "category": "Ресурсы"
+      },
+      {
+        "key": "primary_stat_1",
+        "id": 48,
+        "type": "bonus_primary_stat",
+        "name": "Атрибуты",
+        "cost": 1,
+        "value": 3,
+        "start": true,
+        "category": "Мощь"
+      },
+      {
+        "key": "primary_stat_2",
+        "id": 49,
+        "type": "bonus_primary_stat",
+        "name": "Атрибуты",
+        "cost": 1,
+        "value": 3,
+        "start": false,
+        "category": "Мощь"
+      },
+      {
+        "key": "all_stat_1",
+        "id": 112,
+        "type": "bonus_all_stat",
+        "name": "Все атрибуты",
+        "cost": 1,
+        "value": 2,
+        "start": false,
+        "category": "Мощь"
+      },
+      {
+        "key": "starting_augment_1",
+        "id": 19,
+        "type": "starting_enchantment_scroll",
+        "name": "Стартовая примочка",
+        "cost": 3,
+        "value": 1,
+        "start": false,
+        "category": "Мощь"
+      },
+      {
+        "key": "primary_stat_3",
+        "id": 93,
+        "type": "bonus_primary_stat",
+        "name": "Атрибуты",
+        "cost": 2,
+        "value": 3,
+        "start": false,
+        "category": "Мощь"
+      },
+      {
+        "key": "starting_augment_2",
+        "id": 20,
+        "type": "starting_enchantment_scroll_upgrade",
+        "name": "Улучшение стартовой примочки",
+        "cost": 2,
+        "value": 1,
+        "start": false,
+        "category": "Мощь"
+      },
+      {
+        "key": "all_stat_2",
+        "id": 129,
+        "type": "bonus_all_stat",
+        "name": "Все атрибуты",
+        "cost": 2,
+        "value": 3,
+        "start": false,
+        "category": "Мощь"
+      },
+      {
+        "key": "starting_augment_3",
+        "id": 21,
+        "type": "starting_enchantment_scroll_upgrade",
+        "name": "Улучшение стартовой примочки",
+        "cost": 6,
+        "value": 1,
+        "start": false,
+        "category": "Мощь"
+      },
+      {
+        "key": "discount_amount_1",
+        "id": 13,
+        "type": "shop_discount_amount",
+        "name": "Скидки крупнее",
+        "cost": 1,
+        "value": 1,
+        "start": true,
+        "category": "Скидки"
+      },
+      {
+        "key": "augment_cost_1",
+        "id": 17,
+        "type": "augment_cost",
+        "name": "Примочки дешевле",
+        "cost": 1,
+        "value": 1,
+        "start": false,
+        "category": "Скидки"
+      },
+      {
+        "key": "discount_amount_2",
+        "id": 14,
+        "type": "shop_discount_amount",
+        "name": "Скидки крупнее",
+        "cost": 1,
+        "value": 1,
+        "start": false,
+        "category": "Скидки"
+      },
+      {
+        "key": "life_cost_1",
+        "id": 24,
+        "type": "life_cost",
+        "name": "Жизни дешевле",
+        "cost": 3,
+        "value": 15,
+        "start": false,
+        "category": "Скидки"
+      },
+      {
+        "key": "augment_cost_2",
+        "id": 18,
+        "type": "augment_cost",
+        "name": "Примочки дешевле",
+        "cost": 2,
+        "value": 2,
+        "start": false,
+        "category": "Скидки"
+      },
+      {
+        "key": "discount_amount_3",
+        "id": 69,
+        "type": "shop_discount_amount",
+        "name": "Скидки крупнее",
+        "cost": 2,
+        "value": 3,
+        "start": false,
+        "category": "Скидки"
+      },
+      {
+        "key": "augment_cost_3",
+        "id": 73,
+        "type": "augment_cost",
+        "name": "Примочки дешевле",
+        "cost": 2,
+        "value": 2,
+        "start": false,
+        "category": "Скидки"
+      },
+      {
+        "key": "discount_item_1",
+        "id": 28,
+        "type": "shop_discount_item",
+        "name": "Больше скидок",
+        "cost": 6,
+        "value": 50,
+        "start": false,
+        "category": "Скидки"
+      },
+      {
+        "key": "luck_1",
+        "id": 77,
+        "type": "luck_increase",
+        "name": "Талисман удачи",
+        "cost": 1,
+        "value": 4,
+        "start": true,
+        "category": "Везение"
+      },
+      {
+        "key": "luck_2",
+        "id": 78,
+        "type": "luck_increase",
+        "name": "Талисман удачи",
+        "cost": 1,
+        "value": 4,
+        "start": false,
+        "category": "Везение"
+      },
+      {
+        "key": "luck_3",
+        "id": 79,
+        "type": "luck_increase",
+        "name": "Талисман удачи",
+        "cost": 1,
+        "value": 4,
+        "start": false,
+        "category": "Везение"
+      },
+      {
+        "key": "legendary_augment_chance_1",
+        "id": 128,
+        "type": "legendary_augment_chance",
+        "name": "Легендарные примочки",
+        "cost": 3,
+        "value": 1,
+        "start": false,
+        "category": "Везение"
+      },
+      {
+        "key": "luck_4",
+        "id": 114,
+        "type": "luck_increase",
+        "name": "Талисман удачи",
+        "cost": 2,
+        "value": 8,
+        "start": false,
+        "category": "Везение"
+      },
+      {
+        "key": "luck_5",
+        "id": 115,
+        "type": "luck_increase",
+        "name": "Талисман удачи",
+        "cost": 2,
+        "value": 8,
+        "start": false,
+        "category": "Везение"
+      },
+      {
+        "key": "luck_6",
+        "id": 116,
+        "type": "luck_increase",
+        "name": "Талисман удачи",
+        "cost": 2,
+        "value": 8,
+        "start": false,
+        "category": "Везение"
+      },
+      {
+        "key": "augment_frequency_1",
+        "id": 75,
+        "type": "augment_frequency",
+        "name": "Дополнительные примочки",
+        "cost": 6,
+        "value": 1,
+        "start": false,
+        "category": "Везение"
+      },
+      {
+        "key": "magic_resistance_1",
+        "id": 125,
+        "type": "bonus_magic_resistance",
+        "name": "Сопротивление магии",
+        "cost": 1,
+        "value": 2,
+        "start": true,
+        "category": "Выживание"
+      },
+      {
+        "key": "movement_speed_1",
+        "id": 42,
+        "type": "bonus_movement_speed",
+        "name": "Проворство",
+        "cost": 1,
+        "value": 4,
+        "start": false,
+        "category": "Выживание"
+      },
+      {
+        "key": "armor_1",
+        "id": 124,
+        "type": "bonus_armor",
+        "name": "Броня",
+        "cost": 1,
+        "value": 2,
+        "start": false,
+        "category": "Выживание"
+      },
+      {
+        "key": "evasion_1",
+        "id": 126,
+        "type": "bonus_evasion",
+        "name": "Уклонение",
+        "cost": 3,
+        "value": 4,
+        "start": false,
+        "category": "Выживание"
+      },
+      {
+        "key": "movement_speed_2",
+        "id": 43,
+        "type": "bonus_movement_speed",
+        "name": "Проворство",
+        "cost": 2,
+        "value": 4,
+        "start": false,
+        "category": "Выживание"
+      },
+      {
+        "key": "magic_resistance_2",
+        "id": 127,
+        "type": "bonus_magic_resistance",
+        "name": "Сопротивление магии",
+        "cost": 2,
+        "value": 4,
+        "start": false,
+        "category": "Выживание"
+      },
+      {
+        "key": "movement_speed_3",
+        "id": 92,
+        "type": "bonus_movement_speed",
+        "name": "Проворство",
+        "cost": 2,
+        "value": 4,
+        "start": false,
+        "category": "Выживание"
+      },
+      {
+        "key": "movement_speed_pct_1",
+        "id": 44,
+        "type": "bonus_movement_speed_pct",
+        "name": "Больше проворства",
+        "cost": 6,
+        "value": 5,
+        "start": false,
+        "category": "Выживание"
+      },
+      {
+        "key": "attack_damage_1",
+        "id": 121,
+        "type": "bonus_attack_damage",
+        "name": "Урон от атак",
+        "cost": 1,
+        "value": 4,
+        "start": true,
+        "category": "Атака"
+      },
+      {
+        "key": "attack_speed_1",
+        "id": 51,
+        "type": "bonus_attack_speed",
+        "name": "Скорость атаки",
+        "cost": 1,
+        "value": 5,
+        "start": false,
+        "category": "Атака"
+      },
+      {
+        "key": "attack_damage_2",
+        "id": 122,
+        "type": "bonus_attack_damage",
+        "name": "Урон от атак",
+        "cost": 1,
+        "value": 3,
+        "start": false,
+        "category": "Атака"
+      },
+      {
+        "key": "attack_range_1",
+        "id": 54,
+        "type": "bonus_attack_range",
+        "name": "Дальность атаки",
+        "cost": 3,
+        "value": 80,
+        "start": false,
+        "category": "Атака"
+      },
+      {
+        "key": "attack_speed_2",
+        "id": 52,
+        "type": "bonus_attack_speed",
+        "name": "Скорость атаки",
+        "cost": 2,
+        "value": 10,
+        "start": false,
+        "category": "Атака"
+      },
+      {
+        "key": "attack_damage_3",
+        "id": 123,
+        "type": "bonus_attack_damage",
+        "name": "Урон от атак",
+        "cost": 2,
+        "value": 8,
+        "start": false,
+        "category": "Атака"
+      },
+      {
+        "key": "attack_speed_pct_1",
+        "id": 96,
+        "type": "bonus_attack_speed_pct",
+        "name": "Больше скорости атаки",
+        "cost": 2,
+        "value": 5,
+        "start": false,
+        "category": "Атака"
+      },
+      {
+        "key": "lifesteal_1",
+        "id": 62,
+        "type": "bonus_lifesteal",
+        "name": "Вампиризм",
+        "cost": 6,
+        "value": 8,
+        "start": false,
+        "category": "Атака"
+      },
+      {
+        "key": "cast_range_1",
+        "id": 58,
+        "type": "bonus_cast_range",
+        "name": "Дальность заклинаний",
+        "cost": 1,
+        "value": 40,
+        "start": true,
+        "category": "Заклинания"
+      },
+      {
+        "key": "spell_amp_1",
+        "id": 60,
+        "type": "bonus_spell_amp",
+        "name": "Урон от заклинаний",
+        "cost": 1,
+        "value": 2,
+        "start": false,
+        "category": "Заклинания"
+      },
+      {
+        "key": "cast_range_2",
+        "id": 59,
+        "type": "bonus_cast_range",
+        "name": "Дальность заклинаний",
+        "cost": 1,
+        "value": 40,
+        "start": false,
+        "category": "Заклинания"
+      },
+      {
+        "key": "cooldown_1",
+        "id": 108,
+        "type": "cooldown_reduction",
+        "name": "Уменьшение перезарядок",
+        "cost": 3,
+        "value": 5,
+        "start": false,
+        "category": "Заклинания"
+      },
+      {
+        "key": "spell_amp_2",
+        "id": 61,
+        "type": "bonus_spell_amp",
+        "name": "Урон от заклинаний",
+        "cost": 2,
+        "value": 2,
+        "start": false,
+        "category": "Заклинания"
+      },
+      {
+        "key": "aoe_bonus_1",
+        "id": 56,
+        "type": "bonus_aoe",
+        "name": "Радиус заклинаний",
+        "cost": 4,
+        "value": 50,
+        "start": false,
+        "category": "Заклинания"
+      },
+      {
+        "key": "spell_amp_3",
+        "id": 100,
+        "type": "bonus_spell_amp",
+        "name": "Урон от заклинаний",
+        "cost": 2,
+        "value": 2,
+        "start": false,
+        "category": "Заклинания"
+      },
+      {
+        "key": "spell_lifesteal_1",
+        "id": 64,
+        "type": "bonus_spell_lifesteal",
+        "name": "Вампиризм заклинаниями",
+        "cost": 6,
+        "value": 8,
+        "start": false,
+        "category": "Заклинания"
+      }
+    ]
+  },
+  "achievements": [
+    {
+      "id": 1,
+      "key": "play_the_mode",
+      "name": "Сыграйте в «Балаган безумия»",
+      "reward": "5× Dark Carnival Candy Sack",
+      "rewardKey": "dark_carnival_ach_play_the_mode_reward",
+      "chapter2": false,
+      "hidden": false,
+      "minAscension": null,
+      "target": 1,
+      "type": "EDarkCarnivalAchievementRequirement_Stat"
+    },
+    {
+      "id": 2,
+      "key": "beat_ascension_0",
+      "name": "Одолейте Кольяччи на сложности «Клоун»",
+      "reward": "Cogliacci Bundle (Ringmaster)",
+      "rewardKey": "dark_carnival_ach_beat_ascension_0_reward",
+      "chapter2": false,
+      "hidden": false,
+      "minAscension": 0,
+      "target": null,
+      "type": "EDarkCarnivalAchievementRequirement_EventAction"
+    },
+    {
+      "id": 3,
+      "key": "beat_ascension_1",
+      "name": "Одолейте Кольяччи на сложности «Остряк»",
+      "reward": "Эмотикон: Cogliacci (шок)",
+      "rewardKey": "dark_carnival_ach_beat_ascension_1_reward",
+      "chapter2": false,
+      "hidden": false,
+      "minAscension": 1,
+      "target": null,
+      "type": "EDarkCarnivalAchievementRequirement_EventAction"
+    },
+    {
+      "id": 4,
+      "key": "beat_ascension_2",
+      "name": "Одолейте Кольяччи на сложности «Шут»",
+      "reward": "Эмотикон: Cogliacci (смех)",
+      "rewardKey": "dark_carnival_ach_beat_ascension_2_reward",
+      "chapter2": false,
+      "hidden": false,
+      "minAscension": 2,
+      "target": null,
+      "type": "EDarkCarnivalAchievementRequirement_EventAction"
+    },
+    {
+      "id": 5,
+      "key": "beat_ascension_3",
+      "name": "Одолейте Кольяччи на сложности «Арлекин»",
+      "reward": "Эмотикон: Cogliacci (apex)",
+      "rewardKey": "dark_carnival_ach_beat_ascension_3_reward",
+      "chapter2": true,
+      "hidden": false,
+      "minAscension": 3,
+      "target": null,
+      "type": "EDarkCarnivalAchievementRequirement_EventAction"
+    },
+    {
+      "id": 6,
+      "key": "beat_ascension_4",
+      "name": "Одолейте Кольяччи на сложности «Король кукол»",
+      "reward": "The Cosmic King (Ringmaster)",
+      "rewardKey": "dark_carnival_ach_beat_ascension_4_reward",
+      "chapter2": true,
+      "hidden": false,
+      "minAscension": 4,
+      "target": null,
+      "type": "EDarkCarnivalAchievementRequirement_EventAction"
+    },
+    {
+      "id": 7,
+      "key": "beat_ascension_5",
+      "name": "Одолейте Кольяччи на сложности «Безумие»",
+      "reward": "Чат-колесо: «Don't pick fights with a god.»",
+      "rewardKey": "dark_carnival_ach_beat_ascension_5_reward",
+      "chapter2": true,
+      "hidden": false,
+      "minAscension": 5,
+      "target": null,
+      "type": "EDarkCarnivalAchievementRequirement_EventAction"
+    },
+    {
+      "id": 8,
+      "key": "beat_ascension_3_all_heroes",
+      "name": "Одолейте Кольяччи на «Короле кукол» каждым героем",
+      "reward": "Cosmic Chaos Baby Roshan",
+      "rewardKey": "dark_carnival_ach_beat_ascension_3_all_heroes_reward",
+      "chapter2": true,
+      "hidden": false,
+      "minAscension": 4,
+      "target": null,
+      "type": "EDarkCarnivalAchievementRequirement_EventActionCollection"
+    },
+    {
+      "id": 10,
+      "key": "unlock_a_hero",
+      "name": "Разблокируйте любого героя",
+      "reward": "Чат-колесо: «Well done! I love it!»",
+      "rewardKey": "dark_carnival_ach_unlock_a_hero_reward",
+      "chapter2": false,
+      "hidden": false,
+      "minAscension": null,
+      "target": 1,
+      "type": "EDarkCarnivalAchievementRequirement_EventActionCollection"
+    },
+    {
+      "id": 11,
+      "key": "unlock_all_heroes",
+      "name": "Разблокируйте всех героев",
+      "reward": "Чат-колесо: «You killed me! Oh no! Wait, I'm unkillable.»",
+      "rewardKey": "dark_carnival_ach_unlock_all_heroes_reward",
+      "chapter2": true,
+      "hidden": false,
+      "minAscension": null,
+      "target": null,
+      "type": "EDarkCarnivalAchievementRequirement_EventActionCollection"
+    },
+    {
+      "id": 12,
+      "key": "upgrade_points_1",
+      "name": "Заработайте очко улучшения",
+      "reward": "Эмотикон: Cogliacci (в очках)",
+      "rewardKey": "dark_carnival_ach_upgrade_points_1_reward",
+      "chapter2": false,
+      "hidden": false,
+      "minAscension": null,
+      "target": 1,
+      "type": "EDarkCarnivalAchievementRequirement_EventAction"
+    },
+    {
+      "id": 13,
+      "key": "upgrade_points_40",
+      "name": "Заработайте 40 очков улучшения",
+      "reward": "Чат-колесо: «You're doing terribly.»",
+      "rewardKey": "dark_carnival_ach_upgrade_points_40_reward",
+      "chapter2": false,
+      "hidden": false,
+      "minAscension": null,
+      "target": 40,
+      "type": "EDarkCarnivalAchievementRequirement_EventAction"
+    },
+    {
+      "id": 14,
+      "key": "upgrade_points_80",
+      "name": "Заработайте 80 очков улучшения",
+      "reward": "Dark Carnival Ward",
+      "rewardKey": "dark_carnival_ach_upgrade_points_80_reward",
+      "chapter2": false,
+      "hidden": false,
+      "minAscension": null,
+      "target": 80,
+      "type": "EDarkCarnivalAchievementRequirement_EventAction"
+    },
+    {
+      "id": 15,
+      "key": "discover_an_antique",
+      "name": "Создайте реликвию",
+      "reward": "Эмотикон: Cogliacci (ухмылка)",
+      "rewardKey": "dark_carnival_ach_discover_an_antique_reward",
+      "chapter2": false,
+      "hidden": false,
+      "minAscension": null,
+      "target": 1,
+      "type": "EDarkCarnivalAchievementRequirement_AntiqueCollection"
+    },
+    {
+      "id": 16,
+      "key": "discover_all_antiques",
+      "name": "Соберите 22 разные реликвии",
+      "reward": "10× Dark Carnival Candy Sack",
+      "rewardKey": "dark_carnival_ach_discover_all_antiques_reward",
+      "chapter2": false,
+      "hidden": false,
+      "minAscension": null,
+      "target": 22,
+      "type": "EDarkCarnivalAchievementRequirement_AntiqueCollection"
+    },
+    {
+      "id": 17,
+      "key": "win_with_all_souvenirs",
+      "name": "Соберите всю коллекцию сувениров",
+      "reward": "10× Dark Carnival Candy Sack",
+      "rewardKey": "dark_carnival_ach_win_with_all_souvenirs_reward",
+      "chapter2": true,
+      "hidden": false,
+      "minAscension": null,
+      "target": null,
+      "type": "EDarkCarnivalAchievementRequirement_SouvenirCollection"
+    },
+    {
+      "id": 18,
+      "key": "beat_ascension_3_no_lives",
+      "name": "Одолейте Кольяччи, не покупая жизни, на сложности «Шут» или выше",
+      "reward": "5× Dark Carnival Candy Sack",
+      "rewardKey": "dark_carnival_ach_beat_ascension_3_no_lives_reward",
+      "chapter2": false,
+      "hidden": false,
+      "minAscension": 2,
+      "target": null,
+      "type": "EDarkCarnivalAchievementRequirement_EventAction"
+    },
+    {
+      "id": 19,
+      "key": "million_damage",
+      "name": "Нанесите 1 000 000 урона за игру и победите Кольяччи",
+      "reward": "Чат-колесо: Cogliostro и Cogliacci (спрей/фраза)",
+      "rewardKey": "dark_carnival_ach_million_damage_reward",
+      "chapter2": false,
+      "hidden": true,
+      "minAscension": null,
+      "target": 1000000,
+      "type": "EDarkCarnivalAchievementRequirement_Stat"
+    },
+    {
+      "id": 20,
+      "key": "three_stars_all_rooms",
+      "name": "Получите 3 звезды в каждом раунде и победите Кольяччи",
+      "reward": "Эмотикон: Cogliacci (череп)",
+      "rewardKey": "dark_carnival_ach_three_stars_all_rooms_reward",
+      "chapter2": false,
+      "hidden": false,
+      "minAscension": null,
+      "target": null,
+      "type": "EDarkCarnivalAchievementRequirement_EventAction"
+    },
+    {
+      "id": 21,
+      "key": "kill_10000_enemies",
+      "name": "Убейте 10 000 врагов",
+      "reward": "Эмотикон: Cogliacci (недоумение)",
+      "rewardKey": "dark_carnival_ach_kill_10000_enemies_reward",
+      "chapter2": false,
+      "hidden": false,
+      "minAscension": null,
+      "target": 10000,
+      "type": "EDarkCarnivalAchievementRequirement_Stat"
+    },
+    {
+      "id": 22,
+      "key": "ability_level_8",
+      "name": "Повысьте уровень любой способности до 8",
+      "reward": "Чат-колесо: «Tide»",
+      "rewardKey": "dark_carnival_ach_ability_level_8_reward",
+      "chapter2": false,
+      "hidden": false,
+      "minAscension": null,
+      "target": null,
+      "type": "EDarkCarnivalAchievementRequirement_EventAction"
+    },
+    {
+      "id": 23,
+      "key": "all_achievements",
+      "name": "Получите все остальные достижения",
+      "reward": "Midway of Madness Completionist Trophy",
+      "rewardKey": "dark_carnival_ach_all_achievements_reward",
+      "chapter2": false,
+      "hidden": false,
+      "minAscension": null,
+      "target": null,
+      "type": "EDarkCarnivalAchievementRequirement_AllAchievements"
+    },
+    {
+      "id": 24,
+      "key": "heal_1000000",
+      "name": "Исцелите 1 000 000 здоровья",
+      "reward": "Чат-колесо: «I win!»",
+      "rewardKey": "dark_carnival_ach_heal_1000000_reward",
+      "chapter2": false,
+      "hidden": false,
+      "minAscension": null,
+      "target": 1000000,
+      "type": "EDarkCarnivalAchievementRequirement_Stat"
+    },
+    {
+      "id": 25,
+      "key": "earn_1000000_gold",
+      "name": "Заработайте 1 000 000 золота",
+      "reward": "Чат-колесо: Slark (спрей/фраза)",
+      "rewardKey": "dark_carnival_ach_earn_1000000_gold_reward",
+      "chapter2": false,
+      "hidden": false,
+      "minAscension": null,
+      "target": 1000000,
+      "type": "EDarkCarnivalAchievementRequirement_Stat"
+    },
+    {
+      "id": 26,
+      "key": "egg_keeper_double_or_nothing",
+      "name": "Выиграйте двойную ставку у Яйкина",
+      "reward": "Эмотикон: Cogliacci (злость)",
+      "rewardKey": "dark_carnival_ach_egg_keeper_double_or_nothing_reward",
+      "chapter2": false,
+      "hidden": false,
+      "minAscension": null,
+      "target": null,
+      "type": "EDarkCarnivalAchievementRequirement_EventAction"
+    },
+    {
+      "id": 27,
+      "key": "big_top_brawl_last_standing",
+      "name": "Останьтесь последним выжившим в «Цирковом побоище»",
+      "reward": "Эмотикон: Cogliacci (насмешка)",
+      "rewardKey": "dark_carnival_ach_big_top_brawl_last_standing_reward",
+      "chapter2": false,
+      "hidden": false,
+      "minAscension": null,
+      "target": null,
+      "type": "EDarkCarnivalAchievementRequirement_EventAction"
+    },
+    {
+      "id": 28,
+      "key": "reach_aghanim",
+      "name": "Доберитесь до Аганима",
+      "reward": "Чат-колесо: «Here I am! OR AM I HERE? I'M IN YOUR HEAD!»",
+      "rewardKey": "dark_carnival_ach_reach_aghanim_reward",
+      "chapter2": true,
+      "hidden": false,
+      "minAscension": null,
+      "target": null,
+      "type": "EDarkCarnivalAchievementRequirement_EventAction"
+    },
+    {
+      "id": 29,
+      "key": "beat_aghanim",
+      "name": "Победите Аганима",
+      "reward": "Чат-колесо: «Whew! That was hard! That's a thing I would say if it hadn't been easy!»",
+      "rewardKey": "dark_carnival_ach_beat_aghanim_reward",
+      "chapter2": true,
+      "hidden": false,
+      "minAscension": null,
+      "target": null,
+      "type": "EDarkCarnivalAchievementRequirement_EventAction"
+    }
+  ],
+  "npcs": [
+    {
+      "name": "Помятыш (Crumpy)",
+      "role": "Сувениры"
+    },
+    {
+      "name": "Яйкин (Eggmund)",
+      "role": "Яйцо / Double or Nothing"
+    },
+    {
+      "name": "Асмодель (Life Broker)",
+      "role": "Жизни"
+    },
+    {
+      "name": "Промосчик (Shifty / Augment Smith)",
+      "role": "Аугменты предметов"
+    },
+    {
+      "name": "Ковщик (Smitty / Augment Tuner)",
+      "role": "Тюнинг примочек"
+    },
+    {
+      "name": "Переработус (Scrappy)",
+      "role": "Разбор предметов"
+    },
+    {
+      "name": "Копирка (Ditto)",
+      "role": "Копирование примочек"
+    },
+    {
+      "name": "Рубик (Rubick)",
+      "role": "Секретный маршрут / обмен"
+    },
+    {
+      "name": "Торговец свитками (Scroll Dealer)",
+      "role": "Расходники"
+    }
+  ]
+}
