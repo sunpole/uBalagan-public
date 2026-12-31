@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#15111e">
+<meta name="description" content="Видеообзор каталога реликвий, героев и сборок uBalagan.">
+<title>uBalagan — видеообзор</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,sans-serif;color:#f3e9f4;background:#15111e}
+*{box-sizing:border-box}
+body{margin:0}
+main{width:min(1050px,calc(100% - 32px));margin:0 auto;padding:30px 0 46px}
+nav{display:flex;align-items:center;flex-wrap:wrap;gap:12px 22px;margin-bottom:24px}
+a{color:#e1c8f3;text-underline-offset:4px}
+a:focus-visible,video:focus-visible{outline:3px solid #e4bd7f;outline-offset:4px}
+nav a:first-child{color:#f1c583;font-weight:800;text-decoration:none;font-size:1.3rem}
+.banner{width:100%;display:block;border:1px solid #957550}
+h1{font-size:clamp(24px,4vw,36px);margin:24px 0 6px}
+p{line-height:1.6;color:#c9b9d0;margin:0 0 16px}
+video{width:100%;height:auto;display:block;background:#101018;border:1px solid #7b5e88;max-height:80vh}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.primary{display:inline-block;padding:12px 20px;background:#65392b;border:1px solid #dcb278;color:#fff2e0;font-weight:700;text-decoration:none}
+footer{padding-top:22px;border-top:1px solid #4e3d50;margin-top:30px;font-size:.86rem;color:#b6a7bf}
+</style>
+</head>
+<body><main>
+<nav aria-label="Навигация"><a href="./">uBalagan.</a><a href="./">Каталог</a><a href="guide.html">Герои и сувениры</a><a href="https://github.com/sunpole/uBalagan-public">GitHub</a></nav>
+<img class="banner" src="assets/showcase/banner.jpg" alt="Балаган безумия · uBalagan">
+<h1>Видеообзор справочника</h1>
+<p>24 секунды · реальные экраны сайта · без звука</p>
+<video controls playsinline preload="metadata" poster="assets/showcase/home.jpg" aria-label="Обзор каталога, поиска и карточек героев">
+<source src="assets/showcase/demo.mp4" type="video/mp4">
+Ваш браузер не поддерживает видео. <a href="assets/showcase/demo.mp4">Открыть MP4</a>.
+</video>
+<div class="actions"><a class="primary" href="./">Открыть каталог</a><a class="primary" href="guide.html">Герои и сборки</a><a class="primary" href="assets/showcase/demo.mp4" download>Скачать MP4</a></div>
+<footer>Независимый фанатский проект. Игровые иллюстрации принадлежат правообладателям. <a href="https://github.com/sunpole/uBalagan-public/blob/main/docs/sources.md">Источники</a>.</footer>
+</main></body>
+</html>
